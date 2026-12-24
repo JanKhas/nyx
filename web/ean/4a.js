@@ -226,7 +226,7 @@
 29003082|Cookies Soft Baked|Fair|468|5.2|59|23||23|11|0.63||210
 29026890|Silvaner Weißwein|Baron
 29057610|Lasagne|D'Antelli|354|12|72|1.2|3.5|3|0.2|0.01|80|500
-29062218|Grüner Staudensellerie verpackt Bündel 1.29€|ALDI Gemüse
+29062218|Grüner Staudensellerie verpackt Bündel|ALDI Gemüse
 29085002|Delikatess Remoulade|Delikato
 29129546|Green pesto|M&S Food|351|2.8|7.2|34.4|0.9|1.3|4.6|1.01||190
 3017620716362|Kinder Maxi|Kinder|563.8|8.7|53.5|35||53.3|22.6|0.31|21|546
@@ -517,7 +517,7 @@
 4008467033674|Garnelen Pfanne|Costa|192|8.3|4.7|15|0.7|2.6|4.2|0.9|275|275
 4008491106634|Vitamin B12 500 Depot|Tetesept|0|0|0|0||||||
 4008534050634|Streichrahm, Tomate & Basilikum|Schwälbchen|229|2.6|3.6|22.7||3.2|14.9|1.3||150
-4008577004106|Coppenrath & Wiese Schwarzwälder Kirsch Torte 1400g 8.99€ 1kg 6.42€|Conditorei Coppenrath & Wiese|272|3.9|35|13|0|21|7.6|0.17||1400
+4008577004106|Coppenrath & Wiese Schwarzwälder Kirsch Torte|Conditorei Coppenrath & Wiese|272|3.9|35|13|0|21|7.6|0.17||1400
 4008667024458|Jus de Cranberry Classic|Ocean Spray|41|0|10.4|0||9.4|0|0.01||1500
 4008671807306|Cane Sugar unrefined|Sweet Family
 4008848010058|Corn puffs|Gusto|190|2.5|27|8|1|1|3.5||40|
@@ -1421,7 +1421,7 @@
 5712872469834|Apfel-Bananen-Mark|Go Öko|64.5|0.6|14.4|0.5||12.5|0.1|0.01||360
 5712873659722|Grüne Bohnen|
 5712874923594|Sonnenblumenkerne|
-5713284490058|Aldi Bio Feinkost Käfer Flüssiger Thymian 40ml 2,35€ 1l 59.75€|Northern Greens|24|0.5|2|0.5||1.7|0|8.9||40
+5713284490058|Aldi Bio Feinkost Käfer Flüssiger Thymian|Northern Greens|24|0.5|2|0.5||1.7|0|8.9||40
 5900014014794|Okocim wiśnia % x4|
 5900020045386|Kitkat Cereal|Nestlé|430.2|8|69.7|11.7|6.7|25|3.7|0.38|30|330
 5900116053578|Krem Balsam do rąk Help|AA
@@ -1658,7 +1658,7 @@
 7610850015050|Reis|S.Andrea
 7610897002570|Paprika Edelsüss|Landolt Hauser
 7610900081738|Blueberry Yogurt|Emmi|94|4|16|1.5|0|15|0.9|0.13||1000
-7610900126026|12000381 Yogurt Strawberry|Emmi|95|4|16|1.5||15|0.9|0.1||
+7610900126026|Yogurt Strawberry|Emmi|95|4|16|1.5||15|0.9|0.1||
 7611100034890|Zürcher Geschnetzeltes|Knorr|131.2|10|4.5|8|0.6|0.9|4|0.7||36
 7611201010250|Möhl Shorley|Balance Ingwer|14.5|0.5|3.1|0|0.1|3.1|0|0.1||500
 7611357000778|Holunder Latwerge|Eisenhut Eberle
@@ -1847,7 +1847,7 @@
 8032615695946|Salme al Chianti|Bortolotti
 8032715024202|Fishburger solo filetto di salmone|Foodlab|154|23|0.5|6.7||0.1|1.6|0.85||160
 8032894021450|Tee|
-8032974007114|Pane Maxi Hamburger (|Prix|289|8.7|51|5||4.7|0.4|1.3||300
+8032974007114|Pane Maxi Hamburger|Prix|289|8.7|51|5||4.7|0.4|1.3||300
 8033267240010|Cherrytomaten|Ikeya
 8033373930058|Feta||275|16.5|0.4|23||0.4|16.1|2.4||
 8033857851466|Calamari Pasta||371|13|74.7|1.5||2.7|0.3|||
@@ -1905,8 +1905,8 @@
 8585000712266|Veto|Palma
 8586000411722|Syr na panvicu|Karička
 8586003700298|Beer steiger 10%|Steiger
-8586004536650|361079 čaj Lipový|
-8586014352714|478029 cukor vanilka CBA|
+8586004536650|Čaj lipový|
+8586014352714|Cukor vanilka CBA|
 8588000001866|Piškoty|
 8588006178890|Puten fleisch|1Kg
 8588008085066|Cabernet Sauvignon rosé|Naše Vinohrady
@@ -1919,7 +1919,7 @@
 8594004173386|Pflaume Zimt Tee|Jemča
 8594004173898|Kamillentee|K-Bio
 8594004174666|Früchtetee|
-8594005012042|Originál Tuzemák|Božkov
+8594005012042|Originál tuzemák|Božkov
 8594012792906|Žampiony krájené ve slaném nálevu|Giana
 8594053490762|Tmavá desítka|Bakalář
 8594071653194|Markenka|

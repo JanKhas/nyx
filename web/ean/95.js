@@ -1440,7 +1440,7 @@
 5900977009301|Płatki gryczane pełnoziarniste|Cenos|359|9.6|75|2.3|6.4|0.8|0.4|0.01||350
 5901061000341|Chleb słonecznikowy|Saisa|299|8.4|55|4.8||1.8|0.8|1|300|300
 5901067410069|Protein cocoa drwitt||115|11|14|1.4|1.1|9.4|0.1|0.03|200|
-5901154042005|473073Instant Cereal Drink|Inka|353|4|77|0.2|13|8.2|0.2|0.2|4|180
+5901154042005|Instant Cereal Drink|Inka|353|4|77|0.2|13|8.2|0.2|0.2|4|180
 5901330103957|Protein complex|Olimp|369.2|80.8|6.5|2.7||4.2|1.9|1.43|26|
 5901359352213|Redds żurawiną 4x|
 5901398069653|Pierogi ze szpinakiem i serem|Swojska Chata|155|5.2|25|3.4|2.6|2.4|1.3|0.95|400|400
@@ -1495,7 +1495,7 @@
 5907180324757|Fruvita jogurt pitny|
 5907222798485|Kurczak W Sosie Srodziemnomorskim|Joyfood Protein|119|7|17.9|2.1|0.5|2.8|0.2|0.37|420|
 5907222904725|Fluff marshmallow|
-5907314600085|098898 slanosticky|
+5907314600085|Slanosticky|
 5907468137109|Cwikla|
 5907632637589|Sok|Oryginalny|54|0.4|12.3|0.4||9.8|||330|
 5907666575253|Zakwas na żur|Polen
@@ -1924,7 +1924,7 @@
 8480000101525|Fruta y leche tropical|Hacendado|22|0.4|4.9|0|0.2|4.8|0|0||200
 8480000180117|Ventresca de atún claro en aceite de oliva|Hacendado|205|25|0.7|11||0.5|2.6|1.4||111
 8480000631701|Varitas de merluza|Mercadona|194.7|10|17.4|9.5||0|1.2|0.8||400
-8584444012437|Parky|
+8584444012437|Párky|
 8585002436245|Přidej vejce hovězí polévka|Maggi
 8586003168661|Vzt dsc nitria rosé|Château Topoľčianky
 8586011411605|Rasca drvená|Coop

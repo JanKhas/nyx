@@ -61,7 +61,7 @@
 0200030506224|Mliečna čokoláda|
 0200030682096|Gummies|
 0316268223472|Bihuhn Suppe mit Hühnerfleisch pikant|Satori
-0321542716144|Risotto Reis 500g 2,69€ 500g 5.38€|Edeka Gut&günstig Reis
+0321542716144|Risotto Reis|Edeka Gut&günstig Reis
 03274736|Suntrail Farms Nectarines|Tesco|45|1.4|9|0.1||9|0.09|0||
 03295984|Tomatos on the Vine|Tesco Finest|17|0.5|3|0.1|1|3|0.1|0.01||
 03419632|Chicken Kiev Style Wrap|Tesco|256.5|9.3|27.4|11.8|1.5|3.1|2.7|0.73||
@@ -353,7 +353,7 @@
 3760322501360|Whey isolat Native Saveur noisette|Nutripure|374|84.6|4|2.2|0|0.5|0.4|0.6||
 3770028796144|Aube||30|0.5|6|0.16|1.6|5.9||||
 3780286804208|Thé 5 fruits rouge|Lipton|4|0.5|0.5|0|0|0.5|0|0||
-3800233070064|17002115 Brown Rice Cakes with Pumpkin Seed|Rice Up|397|9.5|79|4.2|2.6|1|0.6|0.96|7|120
+3800233070064|Brown Rice Cakes with Pumpkin Seed|Rice Up|397|9.5|79|4.2|2.6|1|0.6|0.96|7|120
 3838700040432|Apple|Šumi|389|0|96|0||66|0|0||
 3838800067568|Jost Protein Cheese|Président|270|30|1.4|16||||||
 3850104290800|Tuna Pasteta|Eva|326|6.2|1.7|32.7||1.2|3.8|||
@@ -503,7 +503,7 @@
 4007857025008|Lasagne verdi|D'Amico
 4007951172080|Bratkartoffeln mit Schinken und Zwiebeln|Grocholl
 4007993037040|Ice Cream|Oreo|235|3.6|31|11|0.6|23|8.1|0.18||850
-4008100168688|Tomatenmark mit Basilikum 200g 1.69€ 1kg 8.45€ Gtin 4008100168688|Hengstenberg Oro di Parma|75|3.8|11|0.5|1.6|11|0.1|1.6||200
+4008100168688|Tomatenmark mit Basilikum|Hengstenberg Oro di Parma|75|3.8|11|0.5|1.6|11|0.1|1.6||200
 4008100173040|Rotkohl|Hengstenberg|56|1.1|11|0.5|1.8|11|0.1|1.1|150|150
 4008210194416|Bourbon Vanille|Mövenpick|171.2|1.6|32|4|0.4|29|3.3|0.04||900
 4008211004400|Zitronensorbet 4008211004400|Mövenpick|128|0.5|30|0.5|0.5|25|0.2|0.01||630
@@ -1553,7 +1553,7 @@
 5949000505328|Mirinda|Mirinda|31|0.5|7.8|0.5||7.8|0.1|0.03||
 5992734200304|Premium Bacon|Gierlinger|363|12|0|35|0|0|14|2.21|200|400
 5997010303984|Sos maioneza Univer|
-5997255703280|Šumivé tablety Multivitamín pomerančová příchuť|Haas
+5997255703280|Šumivé tablety multivitamín pomerančová příchuť|Haas
 5997477595120|Puffasztott rizs szezámmal és lennel||390|9.1|77.3|4.3|3|0.6|0.8|2.25|9|
 5997523317232|Coup Noodles Beef|Nissin|78|2.5|9.6|3||0.8|1.5|1.2||64
 5997659521008|Puszta saláta|Eisberg|36|1.5|5.8|0.5|1.5|3.4|0|0.05||200
@@ -1942,7 +1942,7 @@
 8480017023728|Havarti light|Día|261|29|0.2|16|0|0.2|11.5|1.9||200
 8584004010736|Kakaové řezy banánové|Sedita
 8586001079792|Pumpkin seeds bar|Ravita
-8586004530160|361058 čaj materina dúška|
+8586004530160|Čaj materina dúška|
 8588001105136|Amour cow kashkaval cheese|
 8593807543280|Florian angrešt + chia limitovaná edice|Olma
 8593893778160|Pecan,banana and dark chocolate|

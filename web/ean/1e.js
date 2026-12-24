@@ -791,7 +791,7 @@
 4061445227038|Mild Harmonisch|Eduscho
 4061458001694|Riesling-Chardonnay|
 4061458002462|Baron Amarillo|Rose
-4061458002974|Tk- Dill (lila), fein gehackt Aus der Tiefkühlung 0.85 Beutel 1kg 12.67€ 2024|All Seasons|41|4.3|3|0.5||1.2||||75
+4061458002974|Tk- Dill (lila), fein gehackt Aus der Tiefkühlung 0.85 Beutel|All Seasons|41|4.3|3|0.5||1.2||||75
 4061458003230|Premium Roasted Coffee Extra Full Aroma|Amaroy
 4061458024990|Pão francês Aldi Sonntags-Brötchen Weizen|Goldähren|245|8.1|49.7|0.9|2.9|3.7|0.3|1|70|
 4061458028318|Béarnaise Sauce|Delikato
@@ -1928,7 +1928,7 @@
 8480017257758|Nachos|Día|480|6.2|60|23||1.8|2.8|0.9||150
 8585002436382|Tempero Maggi 23,7g File Alho e cebola|Maggi
 8586020103966|Mozarella, pomidor, cebula czerwona|Tomcio Paluch
-8586022085406|397158 paprika sladká|
+8586022085406|Paprika sladká|
 8588005524254|Haselnuss Röllchen|Alaska
 8590340673054|Příkrm zelenina s krůtou a rajčaty|Hami
 85939486|Salsa barbecue||173|1|41|0.5||28|0.1|1.3||

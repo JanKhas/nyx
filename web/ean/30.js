@@ -1989,7 +1989,7 @@
 8480017314352|Pillows rellenos|Grandia
 8584014007344|Kitchen towels|Harmony
 8586000850224|Kuracia šunka 90% krájaná|Coop
-8586000920880|371274 Thymos Sezamové semienka|Marco Polo
+8586000920880|Thymos sezamové semienka|Marco Polo
 8586003162928|Frankovka modrá ľadové víno rosé|Château Topoľčianky
 8586019960112|Brazília káva zrnková|Zlate Zrnko
 8586026396720|Gluten free fine oats|GymBeam
@@ -2007,14 +2007,14 @@
 8594006391344|Beer truck 18|
 8594011984432|Vlašské ořechy natural|Albert
 8594012822832|Alus brouczech dark|
-8594021265200|Škavarkové Sádlo z Divočáka|Natura Bohemica
+8594021265200|Škavarkové sádlo z divočáka|Natura Bohemica
 8594057146672|Rosmarin|Pohoda
 8594059785008|Fleur de thé|
 8594061460016|Vejce|
 8594158580528|Marcus Torte|Medoks
 8594162853168|Gâteau au miel de Pragur|
 8594176064048|Pineapple cleansing|Nupreme
-8594176720432|Dzem|
+8594176720432|Džem|
 8594194411824|Night native protein|Survival
 8594403703344|Echt světlý ležák|Pardál
 8595004661552|De Luxe Fragola|Moscato

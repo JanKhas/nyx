@@ -515,7 +515,7 @@
 4013545186401|Senf Bruschetta|Lucullus|101|4.7|8.3|4.3||6.9|0.2|2.78||115
 4013900505953|Fondant|Friedel|378|0.7|86|3.3||79|2|0.01||150
 40144481|Knoppers|Knoppers|534|9|53|30||35|18||25|
-40144993|Karamell Riesen 1x4er 29g a 6 St. 116g 24 St. 0.55€ 1kg 4.74€|Riesen Karamell|405|0|77.4|10.3||42.5|5.8|0.3||29
+40144993|Karamell Riesen 1x4er 29g a 6 St. 116g 24 St.|Riesen Karamell|405|0|77.4|10.3||42.5|5.8|0.3||29
 4014663076193|Spiralnudeln|3 Glocken
 4014689084257|Fadennudeln|Rhönland
 4014741650017|0,0% alkoholfrei weiß|Rotkäppchen|27|0.5|6.2|0.5|0|5.7|0.1|0.01||750
@@ -643,10 +643,10 @@
 4047247432801|Aldi ROI DE Trefle Käse Ziegenkäse-Spezialität Ziegenfrischkäsetaler, 200 g Aus|Roi de trefle|270|14|1.7|23||1.7|16|1.3||200
 4047247481953|Tafelspitz fettarm|Gut drei Eichen
 4047247502689|Bio Melisse Tee - Genuss|Westminster
-4047247576673|IL Gusto Dell'italia Südtiroler Speck 400g 4.99€ 1kg 12.48€|Aldi IL Gusto Dell'italia
+4047247576673|IL Gusto Dell'italia Südtiroler Speck|Aldi IL Gusto Dell'italia
 4047247906913|Wachsbrechbohnen Dose|King's Crown|24|1.4|2.8|0.2|2.7|0.8|0|0.57||800
 4047247926881|Vakuumierfolie 28x300 cm|Ambiano
-4047247955041|Aldi Château Schoko-Rosinen 200g 1.29€ 1kg 6.45€|ALDI - Choceur|427|5|64|16|3.5|63|9.8|0.17||200
+4047247955041|Aldi Château Schoko-Rosinen|ALDI - Choceur|427|5|64|16|3.5|63|9.8|0.17||200
 4047777243489|P mini patyczki kurczak ryz|
 4048947000161|Würfel Zucker|
 4049728002657|Chefir K classic|Kaufland|59|3.2|4|3.3|0|4|2.1|0.25||
@@ -1584,7 +1584,7 @@
 7610700026465|Ricola drink cubes||0.8|0|0.1|0||0|0|||
 7610745722209|Crevetten|Ocean's best seafood
 7611075113569|Weggli|Romer's
-7611100411233|Risotto Milanese (|Knorr|164.8|3.6|26|5|0.7|0.5|3|0.88|190|250
+7611100411233|Risotto Milanese|Knorr|164.8|3.6|26|5|0.7|0.5|3|0.88|190|250
 7611369002081|Rohrvit|
 7611618040161|Halibut|
 7611654532705|Basmati Rice|Coop naturaplan
@@ -1902,9 +1902,9 @@
 8445292584289|Les Bouchées Lait Éclats de Noisettes|Les Recettes de l'Atelier|558|7.2|52|35|3.3|49.8|14.1|0.08|25|268
 8480000114273|Dormir|Mercadona
 8580182879073|Nodels Bologense|
-8585002507105|Jogurt pro Bia Biely rajo|
-8586004534113|361086 čaj pestrec mäta|
-8586009418593|361359 čaj mix Mistrál|
+8585002507105|Jogurt pro Bia biely rajo|
+8586004534113|Čaj pestrec mäta|
+8586009418593|Čaj mix Mistrál|
 8588007570273|Fitchheat|GymBeam
 8590132010081|Šafrán|Kotányi
 8590811005025|Bonne Nuit - Mélisse Tilleul Lavande|Les Jardins de Gaïa
@@ -1912,7 +1912,7 @@
 8594003431777|Bärchen Honig|Honig
 8594005160033|Císařské trojhránky|
 8594006930017|Nealko|Primator
-8594008802657|371281 mak mletý s cukrom|
+8594008802657|Mak mletý s cukrom|
 8594052745313|Lahodné 82%|
 8594173490017|Pomerančový sirup|Moštěnický sirup
 8594181012065|Protein porridge Apple and Cinnamon flavour|Keto Diet
@@ -1923,7 +1923,7 @@
 8595012251233|Marokánka balená|Pekárna Srnín
 8595139798369|Lencsefőzelék|Penny
 8595250102113|Sýrové nitě|Boni
-8595572900961|Arganové Bio Tělové Máslo|Purity Vision
+8595572900961|Arganové Bio Tělové máslo|Purity Vision
 8595582428257|Mąka ryżowa|Probio
 8595690200929|Pažítka zväzok čerstvá|Metro Chef
 8681506260321|Fava Beans|Baladna|88|4.8|13|0.9||1|0|2||

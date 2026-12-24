@@ -880,7 +880,7 @@
 4068262080457|Quinoa blanc|Fleurs des Champs|369|14|61|5.9|8|3|0.9|0.01|60|400
 4068264031945|Chicken Sticks|
 4068706333897|Grießbrei nach klassischer art|Back Family - Aldi|108|3.6|16|3|1.3|8.7|1.8|0.2||92
-4068706441417|Premium-Stieleis Mandel 6 Stück Aus der Tiefkühlung 3.29€ 600ml Packung 1-Liter|Mucci|345|5.1|31|22|1.3|27|14|0.17|75|600
+4068706441417|Premium-Stieleis Mandel 6 Stück Aus der Tiefkühlung|Mucci|345|5.1|31|22|1.3|27|14|0.17|75|600
 4069365021897|Mais|King's Crown|89|2.4|14.3|1.9|2.4|7.3|0.4|0||
 4069365045961|Karottensuppe|
 4069365575369|Zuckeraugen|Back Family
@@ -987,7 +987,7 @@
 4255719311305|Vegan Protein Bar - Peanut Butter|More Nutrition|361.8|29.1|32.7|16.7|8|1.5|6|0.86|55|
 4255719328969|Protein Iced Chai Latte Pumpkin Spice Latte|More Nutrition|380|68|14|5.1|4.3|5.3|3|||
 4260000668105|Apfelsaftschorle|Junginger
-4260011996105|Arabian Coffee Spice 100g 1.99€ 1kg 19.90€|Herrmann Gewürze Premium Qualität
+4260011996105|Arabian Coffee Spice|Herrmann Gewürze Premium Qualität
 4260012679113|Mais-Paniermehl||362|5.8|81.3|1||1|0.3|0.99||
 4260021375433|Maccheroni Calabrese|Tressini
 4260023019977|Grillreiniger Spezial|LotusGrill
@@ -1411,7 +1411,7 @@
 5290065000137|Olympus|Olympus Wineries
 5331195865545|Fusilli|K-Bio|360|12|73|1.5||3|0.3|||500
 5365036324809|Piccolinis Indiana|Buitoni|253|9.6|30|10|1.5|2|4|1.1|90|270
-5400141311433|Noix de cajou (|Boni|607|19|22|48||5.3|8.5|0.8||200
+5400141311433|Noix de cajou|Boni|607|19|22|48||5.3|8.5|0.8||200
 5400141790153|Gouda Jeune|Boni Selection|348|24|0|28|0|0|17|1.7|12|250
 5400606953673|Thai-Suppe|Our Essentials|30|1.4|2.9|1.2|0.8|0.9|0.3|1.25||400
 5410093160393|Soya A Tartiner|Alpro|349|0.5|1.8|38|0|0|9.5|0.2||500
@@ -1966,7 +1966,7 @@
 8445290844361|Eau minérale naturelle gazeuse VP|Perrier
 8445290895561|Pané façon marine|Garden Gourmet|226|13.2|14.2|12.4|2.5|1.3|0.9|1|90|180
 8445291083721|La Boîte Rouge Lait et Noir|Nestlé|551|6.7|54.1|33.6|2.9|50.9|17.3|0.15|28.7|198
-8445291183049|368063 nescafé 3v1 frape|
+8445291183049|Nescafé 3v1 frape|
 8445291332553|Shawerma Mix|Maggi|96|1.6|13.3|4.5|1.7|5|0.5|||
 8445291790537|Milo pro|Nestlé|362|27.7|57.1|5.1|0|51.7|2.5|0.48|18|18
 8445292473545|Thai Curry|Thomy|163.9|0.84|6|15.1|0.6|1.9||1.03|83|
@@ -1981,12 +1981,12 @@
 8480000829641|Potón rodajas a la gallega|Hacendado|119|10.8|5.8|5.8||0.6|1|1.03||350
 8480000860873|Yogures 0% con fruta|Mercadona|45|4.5|6.5|0.1||5.9|0|0.16|125|1000
 8585002444233|Bouillon Kub Ail et Persil 8 cubes|Maggi
-8586000921801|401689 pečené kurča|
+8586000921801|Pečené kurča|
 8586003160009|Frizzante Rosé dry vratná plechovka|Château Topoľčianky
 8586011413449|Rozmarín|Mäspoma
-8586014352073|391038 droždie sušené|
+8586014352073|Droždie sušené|
 8586020410057|Pivo 11° Sklo|Kaltenecker
-8588001521097|Krakovany Modrý strapec červené víno|Château Krakovany
+8588001521097|Krakovany modrý strapec červené víno|Château Krakovany
 8588006264265|Biala perla kids|
 8588008772041|Cafèzia|
 8588009184201|Algroo aloe Vera malina|

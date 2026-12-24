@@ -845,7 +845,7 @@
 4067700026392|Jager|Jägermeister
 4067796054040|Nurnberger Lebkuchen|dmBio|398|9.5|53|15|6.7|41|2.8|0.49||200
 4067987001624|Nusspli White|Zentis|574|5.4|54|37||53|6.8|0.22||300
-4068134093592|Rossmann enerBiO Falafel 175 g 1.29€ (1 kg = 7,37 €)|Bio Rossmann|334|17|47|5.3|14|2.6|1|2.9||175
+4068134093592|Rossmann enerBiO Falafel|Bio Rossmann|334|17|47|5.3|14|2.6|1|2.9||175
 4068261059096|Bellesan|Bellasan|350|0.5|1.9|38|0|0.5|7.7|0.1|250|250
 4068706212376|Pink Grapefruit Saft|Rio d'Oro|40|0.5|8.2|0.1|0.2|8.2|0|0||1000
 4068706358296|Gewürzgurken|Bio Aldi|30|0.6|5.2|0.1|1|4.5|0|0.88||360
@@ -1939,20 +1939,20 @@
 8480017159960|Mermelada de naranja amarga|Dia Retail España S.a.u|249|0.5|60|0.5||57|0|0.02||310
 8480024736024|Paté de atún|Alteza
 8584004304408|Chocolate|
-8586000920088|399058 čierne korenie mleté|
-8586000922136|409016 Kurkuma mletá|Thymos
-8586009415448|361340 čaj baza|
-8586009416216|233270 čaj cholesterol|
+8586000920088|Čierne korenie mleté|
+8586000922136|Kurkuma mletá|Thymos
+8586009415448|Čaj baza|
+8586009416216|Čaj cholesterol|
 8586018185240|Tekvica bezsupkova|
-8586022086168|401700 korenie gril hydina|
-8588001831448|081108 ryža dlhozrnná|
+8586022086168|Korenie gril hydina|
+8588001831448|Ryža dlhozrnná|
 8588003656216|Salmon filets in olive oil|Sokra
 8590079004440|Červená řepa|Efko
 8590421051160|Kečup jemný|Gustona
 8592890003992|Krůtí prsní řízky|Dobré Maso
 8593837270040|Erbsen Suppe|
 8594001697816|Jahoda džem|Hamé
-8594005018648|Božkov Tradiční|Božkov
+8594005018648|Božkov tradiční|Božkov
 8594008270104|Sedlčanský hermelín Mini|Sedlčanský hermelín
 8594008337944|Houby s octem|Essa
 8594043790360|Hovězí pečeně na znojemský způsob|Expres Menu

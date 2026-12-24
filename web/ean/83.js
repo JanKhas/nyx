@@ -83,7 +83,7 @@
 0091403519619|Gauda|
 0098236049795|Egg & Spinach Protein Pot|Starbucks|126.2|13.1|4|6.5||0.6|2.1|||
 0100110000003|Bratwurst|
-0161921000323|Güldenhof Putenbrust geräuchert 1kg 12.99€|ALDI Güldenhof
+0161921000323|Güldenhof Putenbrust geräuchert|ALDI Güldenhof
 0196852321667|Fermented Cod Liver Oil|Green Pasture
 0200030528387|Sušienky|
 03117187|Principi in Cucina Bratöl Bio Raps|Bordoni|828|0|0|92|0|0|6.8|0||1000
@@ -436,7 +436,7 @@
 4002334114435|Der kleine|Bauer|58|4.1|7|1.6||6.6|1|||
 4002334115203|Grünkraft Hafer trifft Kirsche|Bauer|95|0.5|19.8|1.6||14|0.2|||150
 4002400836483|Happy hippo|Kinder
-4002442810755|Champignons in Scheiben (|BelSun
+4002442810755|Champignons in Scheiben|BelSun
 4002442812803|Fruchtmix|BelSun
 4002448114307|Klosauberriechen|Cillit Bang
 40024707|ÜEI|Kinder
@@ -723,7 +723,7 @@
 4047247102339|Bohnen im Speckmantel|Farmers Land Food|112|4.2|2.3|8.9||1.1|3.6|0.58|120|360
 4047247145091|Bücklingsfilets mit Pfeffer, in Aufguss und eigenem Saft|Almare|186|16|1.1|13||0.5|2.6|0.7||130
 4047247176835|Nuss - Mix|Trader Joe|607|25|10|51||3.8|7.6|1||150
-4047247249027|Rosmarin 25g 0.99€ 1kg 39.90€ Gtin 4047247249027|ALDI Schnittkräuter
+4047247249027|Rosmarin|ALDI Schnittkräuter
 4047247524995|Minestrone|
 4047247555203|2in1-Reibemix Kräuter|Hofburger
 4047247575683|Schnitzel Paniert|
@@ -890,7 +890,7 @@
 4068706116483|Filet de thon au citron|Golden Seafood|136|26|0|3.6|0|0|0.5|0.76||115
 4068706797187|5 Fruchtcocktail|All Seasons
 4068706850691|Milchreis|High Protein|92|7.7|9.9|2.4|0.1|3.8|1.5|0.29|200|200
-4068706903427|Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG) 360g 1.49€ 720ml|ALDI King's Crown|50|1.2|9.7|0.5||9.7|0|0.93||360
+4068706903427|Delikatess-Gurkenfässchen Mit Dill ATG Abtropfgewicht (ATG)|ALDI King's Crown|50|1.2|9.7|0.5||9.7|0|0.93||360
 4068706954627|Hafersirup|
 4069365005699|Protein Flatbread-Sandwich|Goldähren|298|18.5|44.5|4.6|2.3|4.6|1.1|0.94|80|240
 4069365090947|Multispray|Workzone
@@ -2008,7 +2008,7 @@
 8593803342467|Primator|Madeta
 8593837860739|Rajská omáčka|Vitana
 8594001024643|Magnesia medium|
-8594002112387|Delikatesní Majonéza|Karlova Koruna
+8594002112387|Delikatesní majonéza|Karlova Koruna
 8594008552323|Chardonnay|Habánske Sklepy
 8594018432899|Cannabis candies with CBD|
 8594190210179|Bezcukr pomeranč|Lemonape

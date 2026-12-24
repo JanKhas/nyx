@@ -1988,11 +1988,11 @@
 8590014817630|Hruška|Vitálka
 8594043798878|Khao Pad - Gebratener Reis mit Huhn|Expess Menu
 8594044440158|Lečo s klobásou|Viva Carne
-8594073178718|Carnitine Activity Drink s kofeinem Pomeranč|Nutrend
+8594073178718|Carnitine Activity Drink s kofeinem pomeranč|Nutrend
 8594176050782|POP bílá 40% čokoláda|Jordis
 8594178581086|Olivy zelené s mandľami|Symeons
-8594188136030|Mléčný Protein Vanilka|
-8594193510238|10182 hellstork pink city|
+8594188136030|Mléčný Protein vanilka|
+8594193510238|Hellstork pink city|
 8594197511262|Chipsy bramborové s mrkví a cibulí|Joxty
 8594740105054|Čaj na močové cesty|Leros
 8595012251486|Kobliha s meruňkovou náplní|Pekárna Srnín

@@ -194,7 +194,7 @@
 21977404|Fairtrade orangensaft|Paradiso|163|2.9|36.8|0||36.8||0|250|1000
 22132284|Cremant de loire|Mack und Schüle
 22135100|Blumenkohl|Gartenkrone
-22179388|Knoblauch weiß verpackt 250g 1.49€ 1kg 5.96€|ALDI Gemüse
+22179388|Knoblauch weiß verpackt|ALDI Gemüse
 22291004|Antipasto Misto|Best Moments
 22864444|Mini Knödel mit Käse|Almtaler
 23050044|Frischcreme tomate-basilikum|Food for Future|285|2|5.7|28|1.2|1.7|28|1.38||150
@@ -904,7 +904,7 @@
 4063762547004|Original Thüringer Rostbratwurst|Zimbo|254|13|1|22|0|1|8.7|1.8||400
 4064275362108|Edel Vollmilch Trio|Hachez|586|8.5|39|43|0|37|26|0.2||150
 4064562001468|Himbeeren|Ecoterra
-4065002002748|Bayerischer Leberkäs Zum Fertigbacken Aus der Kühlung 6.49€ 1-kg-Packung 1kg|Aldi Nord Schwein Alpenschmaus
+4065002002748|Bayerischer Leberkäs Zum Fertigbacken Aus der Kühlung|Aldi Nord Schwein Alpenschmaus
 4065019005244|Ice tea green lemon|Westminster|9|0|2.3|0|0|2.2|0|0.05|250|
 4065019291708|Drinkyoghurt|MILSANI Optifit|30|2.9|3.9|0.5|0.5|3.4|0.1|0.25|200|1000
 4066447114300|Größe 3|Babylove Nature
@@ -2006,10 +2006,10 @@
 85814844|Roksy|LDC Praha
 85843004|Sweet Chilli Sauce|
 8586003166780|Semisparkling Blanc|Château Topoľčianky
-8586010870076|233502 čaj instant citron CBA|
+8586010870076|Čaj instant citron CBA|
 8586018956604|Ovesné vločky jemné|Bonitas
-8586019509564|Nasa slovenska Dusená sunka nárez|
-8586025850940|401193 zivanka korenie|
+8586019509564|Nasa slovenska dusená šunka nárez|
+8586025850940|Zivanka korenie|
 8593870000956|Budejovicke 1795 Premium Dark 4,5%|Budejovicke
 8593893306172|Klokanky|
 8594000774716|Melta|Top kávoviny
@@ -2025,7 +2025,7 @@
 8594163860028|Tretters řepa a celer s příchutí cheddar|Chips Praha
 8594166900028|Mléko|
 8594182110012|Korbáčík přírodní|Milkov
-8594404000572|Velkopopovicky Kozel Svetly|Kozel
+8594404000572|Velkopopovický Kozel světlý|Kozel
 8595010301756|Dušená šunka 70% masa|Bivoj
 8595198854204|Moravská hruška|R. Jelínek
 8606018613564|Helado Choc Topped Cone|Milka|345|3.3|38|26||26|20|0.3||72

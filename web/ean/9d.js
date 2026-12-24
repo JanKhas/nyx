@@ -764,7 +764,7 @@
 4061459824797|Mini-Bruzzlkracher - Klassik|Güldenhof|208|15|1|16||1|5|1.8||350
 4061459931037|Fruit & Chai - Passionsfrucht|Westminster|2|0|0.6|0||0.2|0|0||40
 4061461023133|Key Lime Pie Cheesecake|Backfrost Caldino|277.3|6.4|33.5|12.8|0.93|19.7|6.9|0.3|75|450
-4061461577629|Gorgonzola D.O.P. Original italienischer Blauschimmelkäse; Piccante 2.99€|Aldi Nord Käse Cucina|341|20|0.5|29|0|0.5|19|1.87||200
+4061461577629|Gorgonzola D.O.P. Original italienischer Blauschimmelkäse; Piccante|Aldi Nord Käse Cucina|341|20|0.5|29|0|0.5|19|1.87||200
 4061461749149|Meersalz mit Oregano|
 4061461849757|Latte Macchiato|Barissimo|79|2.8|7.7|4.1||7.7|2.6|0.15|370|
 4061461930141|Grüner Multi||51|0.5|11|0.5||11|0.1|0.01||
@@ -820,7 +820,7 @@
 4068134115485|Flat Bread|enerBiO|321.7|7.3|50|10||||||
 4068706920349|Natur (Garnelen)|Golden Seafood|68.1|15|0|0.9|0|0|0.2|0.8||7
 4068774004125|Mandeldrink (ungesüßt)|Transgourmet
-4069365024669|Aldi Nord Back Family Schokochunks Zartbitter 0.99€ 100-g-Beutel 1kg = 9.90€|Back Family|528|6.2|51.5|31.3|0.95|4.8|1.9|0||100
+4069365024669|Aldi Nord Back Family Schokochunks Zartbitter|Back Family|528|6.2|51.5|31.3|0.95|4.8|1.9|0||100
 4069365050781|Mich-Creme grosse Eier|Oster Phantasie|560|6.6|54.4|34.7|1.1|54|26|0.24||150
 4069365251997|Fagyasztott karfiol|All Seasons Aldi|31.5|2.9|2.1|0.9|1.6|1.8|0.2|0.01|200|
 4069366595229|Winterlicher Genuss Jalapeno|Gourmet Finest Cuisine|410|23|0.5|35||0.5|23|1.48||
@@ -1556,7 +1556,7 @@
 6416345084829|Kana Kyckling Kebab|Görans|127|17|2|5||2|1|||1000
 6421682097821|5 cereal flakes|Pronat|340|10.1|63.5|2.8|10|1.1|0.6|0||
 6421912000157|Pâine neagră cu secară|Panifcom
-6424351000221|02785 mini bagheta pui shangh|Snack 4U|218|10.1|25.5|8.4||1.9|3|1.82|180|
+6424351000221|Mini bagheta pui shangh|Snack 4U|218|10.1|25.5|8.4||1.9|3|1.82|180|
 6424842007197|Zahar de mesteacăn|Adams Vision SRL
 6425929000605|Sushi XL|My Sushi|124.5|5.5|21.6|2|0|20.2|0.27|0.78||
 65728413|Mini chocolate chip penguin buscuit|Tesco|466|7.1|67.3|17.9|3.4|19.4|7.6|0.55||
@@ -1944,16 +1944,16 @@
 8480000227997|Yogur sabor fresa sin lactosa|Mercadona|86.4|3.2|11|3.2||11|2.2|0.1|125|
 8480000561565|Pechuga de pollo finas lonchas|Hacendado|84|16.9|1.3|1.2|0|1.3|0.4|1.9||200
 8585002447005|Bouillon Boeuf|Maggi
-8586000920477|401091 hubové korenie|
+8586000920477|Hubové korenie|
 8586008102301|Kakav. sausain. Diabeta su fruktoze|
-8586009415837|233413 čaj zázvor|
-8586010423197|131448 placky mini zemiaky|
+8586009415837|Čaj zázvor|
+8586010423197|Placky mini zemiaky|
 8586020106141|Kebab - Bucată de piept de pui cu sos emulsionat cu usturoi să-i legeune|Tommy Bites
 8586021151133|Kexy kokosové|coop Tradiční kvalita
 8588002708381|Goat|Bardy
 8588004918429|Puffy Corn Fingers Filled With Milk Cream|Balila
 8588007030173|Maxsport|
-8590421046173|Smetanový jogurt Vanilka bez laktózy|Nature's Promise
+8590421046173|Smetanový jogurt vanilka bez laktózy|Nature's Promise
 8591119002013|Appel Aardbei Banaan 8+ Maanden|Olvarit
 8592601120925|Pedro jeleuri Cola|
 85926301|Paštika s bylinkami|Hamé
@@ -1964,7 +1964,7 @@
 8594030010013|Svijanský máz 11|Svijany
 8594067540125|Bramborové lupínky smažené s příchutí slaniny|teplická bramborárna Jan Zykmund
 8595012061085|Würzmischung Frülings|
-8595072631709|144135 cukor zelirovaci|
+8595072631709|Cukor želírovací|
 8595081571997|Zmes orechov|Metro Chef
 8595081572253|Lieskové jadrá múka GE|
 8595121823901|Nadýchaný jogurtový dezert malina|Krajanka

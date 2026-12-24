@@ -1462,7 +1462,7 @@
 5901028917422|Kalafior różyczki|Mroźna Kraina|21|1.7|2.7|0.2|1|2.6|0.1|0.01||450
 5901044001198|Ketchup pikantny gastronomiczny|Roleski|59|0.6|14|0.5||8.8|0.1|1.7||1000
 5901044005806|Musztarda delikatesowa jerozolimska|Roleski|104|4.1|12|3.3||11|0.2|1.9||175
-5901086067886|233202 čaj zázvor|
+5901086067886|Čaj zázvor|
 5901135063982|Musztarda bardzo ostra|Prymat
 5901171249326|Luxens farba lateksowa do ścian i sufitów fjord 4|
 5901359154862|Free yuzu i pomelo|Lech|23|0|5.8|0||4.6|0|0|330|
@@ -1958,14 +1958,14 @@
 8445290900654|Leche condensada|Nestlé|270|8|55|4|0|55|2.5|0.29|20|395
 8445292375726|Raisin Wheats|Nestlé|339|9.2|68.3|1.7|10.3|14.3|0.3|0.02|45|
 8480000105646|Leche semidesnatada|Mercadona|46|3.1|4.8|1.6|0|4.8|1.1|0.13||
-8586009412782|361324 čaj Brusnica|
-8588000993710|361610 čaj klub|
+8586009412782|Čaj Brusnica|
+8588000993710|Čaj klub|
 8588007130798|AlphaMale|
 8590421053102|Regular Energy Drink|
 8590421069486|Lahodný sýr|Albert
-8591527087022|Vino tinto|Prado Marina
+8591527087022|Víno tinto|Prado Marina
 8592890005422|Přeštické vepřové jaternice špejlovaná|
-8593837270446|401287 kor. krkovička s cesnakom|
+8593837270446|Kor. krkovička s cesnakom|
 8594006963886|Tik tak|
 8594015025070|Herkules krájený|Múúú Písek
 8594041860270|Toiler paper Jumbo 010321|

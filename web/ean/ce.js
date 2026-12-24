@@ -470,7 +470,7 @@
 4006922007246|Thunfisch Salat Milano|Hawesta|186|8|9.8|14||4.2|1.2|0.8|160|160
 4007426961102|Dessert - Dominosteine mit Vollmilchschokolade||387|3.7|70.1|9.7|2.3|57.9|4.5|0.18||
 4007519035086|Müllbeutel Extra stark|Pely
-4007993037262|Rewe EIS Mälzer & FU Chocolate Deluxe 500ml 6.49€ 11=12.98€|EIS rewe MÄLZER & FU
+4007993037262|Rewe EIS Mälzer & FU Chocolate Deluxe|EIS rewe MÄLZER & FU
 4008077741006|Mandel Sirup|Moni
 4008077741518|Sirop de Caramel|Monin|323|0|79.3|0||79.3|0|0.03||700
 4008088211918|Pinienkerne|Kluth|718|17|7.3|68||||||
@@ -1486,7 +1486,7 @@
 5903973221326|Magnat kerámiafesték foltálló beltéri falfesték picasso jáspis|
 5903973222606|Magnat kerámiafesték foltálló beltéri falfesték len nefrit|
 5904000005582|Impregnat mahoń|Dre
-5904277113294|368025 káva tradition|
+5904277113294|Káva tradition|
 5904533880014|Witbar łapka drobiowa|
 5904539000270|Kasza Manna|Kros|358|8.7|76.7|1.3||0.1|0.2|||
 5904567890126|Impact Whey Isolate Salted Caramel|MyProtein|371|86|6|0.5||6|0.29|0.75|25|1000
@@ -1931,7 +1931,7 @@
 8590421056974|Masová sekaná|Albertovo Uzenářství
 8590421563854|Salami poultry-pork|
 8594000770510|Baking Powder|
-8594001400782|Dobrá voda Jemně perlivá|Dobrá voda
+8594001400782|Dobrá voda jemně perlivá|Dobrá voda
 8594003430862|Med lipový|Medokomerc
 8594006848718|Mlsni.si kakaové s višněmi|Tatra
 8594046791630|Pre workout drink|

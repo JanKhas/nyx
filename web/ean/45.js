@@ -775,13 +775,13 @@
 4060800163141|Max a la lima|Pepsi|3|0|0|1||0|0|0||
 4061458008389|Kümmel|
 4061458012997|Kasseler|Willms|115|21|1|3||1|1.3|2.3|25|100
-4061458013765|Pute Putenbrust-Filet-Roulade, gepökelt & gegart 100g 1,49€ Packung 1kg 14,90€|Güldenhof|107|21|1|2||0.8|0.7|2.2||150
+4061458013765|Pute Putenbrust-Filet-Roulade, gepökelt & gegart|Güldenhof|107|21|1|2||0.8|0.7|2.2||150
 4061458014021|Gelbwurst|Lutz|302|12|0.5|28|0|0.5|11|2.3||100
 4061458015301|Schinken-Genuss - Kochschinken gegart & geräuchert|Gut drei Eichen|115|21|1|3||1|1.2|2.5||100
 4061458042437|Smoothie + Jasmin-Tee rote Beeren-Birne|Rio d'Oro|42|0.6|8.5|0.5||7.7|0.1|0.01||250
 4061458066501|Spaghetti in Tomatensauce|ALDI Speisezeit|287|10|55|2||7.7|1.3|2.4|133|400
 4061458093637|Frucht Buttermilch|Desira
-4061458109765|Gefüllte Lebkuchenherzen - Zartbitterschokolade 300g 2.19€ 1kg 14.80€|Wintertraum|358|4.3|66|7.7|3.8|40|4.7|0.25|15.5|300
+4061458109765|Gefüllte Lebkuchenherzen - Zartbitterschokolade|Wintertraum|358|4.3|66|7.7|3.8|40|4.7|0.25|15.5|300
 4061458120005|Feuergebrannt Mandeln|Traditionelle Genüsse|539|13|51|31|8|42|3.3|||
 4061458138949|Blätterteig-Minis - Garnele & Tomate|B+F Bakery & Food|260|6.4|20.7|16||4.3|7.2|1.4||300
 4061458171205|Hongkong Nudeln|
@@ -1061,7 +1061,7 @@
 4260453717061|Spice your Salad|Foodist
 4260473893189|Vocation brewery|
 4260480786245|Grillido rinderbratwurst||193|20|0.7|12||0.5|5.3||180|
-4260483350085|OKF Aloe Vera "Gold Kiwi Taste||48|0|12|0||11|0|0||500
+4260483350085|OKF Aloe Vera Gold Kiwi Taste||48|0|12|0||11|0|0||500
 4260491510341|Papua New Guinea Kaffee|Kaffeemanufaktur Schnibbe
 4260492950597|Low carb riegel(kakao)||583|7.1|28.5|52.5||1.8|21.6|||
 4260511690053|Proteinpulver Why Isolate|NP Nutrition|376.7|92|3.7|0.67|0|2|0.33|0|30|
@@ -1704,7 +1704,7 @@
 7613035093317|Granko|Nestlé|390|4.7|80|3.3||79|1.6|0.29||
 7613035188037|Sperziebonen Jachtsaus|Maggi|311|8.9|61|2.5|4.5|10|0.4|15.44|11|54
 7613035366725|6 lapins au chocolat au lait|Smarties|552.3|6.2|56.5|33.1|1.8|54.4|18.2|0.15|21|126
-7613035492677|Nestle Original Wagner BIG City Pizza Sydney 425g 1.99€ 1kg 4.68€|EDEKA Nestle Original Wagner|216.9|9.3|29.5|6.4|1.9|4|2.1|1.11|425|425
+7613035492677|Nestle Original Wagner BIG City Pizza Sydney|EDEKA Nestle Original Wagner|216.9|9.3|29.5|6.4|1.9|4|2.1|1.11|425|425
 7613035493957|Flan Vainilla|Nestlé|97.3|2.9|15.7|2.5||12.9|||110|110
 7613035588165|P'tit Gourmand biscuit|Bébé Nestlé|95|3.7|12.7|3.2|0.5|8.6|2|0.08||1200
 7613035670341|Soy cappuccino|Nescafé|36|1.6|5.4|0.8||3|0.1|0.04||
@@ -1983,12 +1983,12 @@
 8480000163141|Acelgas|Mercadona|10|0.7|1.1|0|1.5|0.5|0|0.88||660
 8480000667717|Shandy sabor a limón|Hacendado|37|0.1|8|0||7.3|0|0.01|330|330
 8480017243461|Yogur griego stracciatella|Día|148|2.4|15.4|8.2|0|15.2|5.4|0.1||
-8586000923461|402005 rasca mletá|
-8586009416261|233249 čaj antistres|
-8586014357573|401347 kor. šalát a zelenina|
+8586000923461|Rasca mletá|
+8586009416261|Čaj antistres|
+8586014357573|Korenie šalát a zelenina|
 8588003411013|Daniel paštéta 4 druhy korenia|Tauris
 8588005310789|Šalát ľadový 350+ I. SK čerstvý|
-8588007235141|128008 soletky|
+8588007235141|Soletky|
 8593807968069|Florian meruňka|Olma
 8593837244485|Francouzská velká rodinná|Vitana
 8593861270085|Hořčice francouzská|Kand
@@ -2000,7 +2000,7 @@
 8594221490501|King Prawns|Julia Alex
 8594739237957|Persen|
 8595582427717|Organic Fermented Granola Strawberry|Probio
-8595646200645|100% džus Multivitamín|Relax
+8595646200645|100% džus multivitamín|Relax
 8600101752901|Mléko 0.9% m . m|Meggle|38|2.9|4.5|0.9||4.5|0.6|0.15||
 8690100000837|Cebel- Čierne olivy|
 8690434985541|Kreuzkümmel|Beyco

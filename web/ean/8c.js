@@ -581,7 +581,7 @@
 4019313006476|Pink Grapefruit|Deit|3|0|0.5|0|0|0.5|0|0||
 4019339220108|Parboiled Reid|Davert|347|7|77|0.8||0.5|0.3|||500
 4019339641996|Chili Sin Carne|Davert|67|3.7|10|0.7|3.1|3.2|0.1|0|340|
-4019339643020|Quinoa Burger (|Davert|350|11|61|4.7|4.3|3.9|0.8|2.2||160
+4019339643020|Quinoa Burger|Davert|350|11|61|4.7|4.3|3.9|0.8|2.2||160
 4019736003724|Tomatensauce Toskana|Zwergenwiese|50|1.6|9.9|0.5|1.9|6.9|0.5|1.6||
 4020943139212|Tempura Fix|Arche|348|9.3|74|1.1||0.5|0.3|1.28||200
 4021155041164|Fraix||383|0|93.4|0||92.5|0|||100
@@ -617,7 +617,7 @@
 4027900443276|Murray River Salz|Fuchs
 4027987015052|Orangen Limonade||35|0.1|8.5|0.1||8.5|0.01|||
 4028286181516|Schlemmergurken|Hainich|13|0.7|1.1|0.2|0.8|1.1|0.1|1.13||670
-4028286401164|Sauerkraut Thüringer (|Hainich|27|1|3|0.5|3.9|1|0.1|1||350
+4028286401164|Sauerkraut Thüringer|Hainich|27|1|3|0.5|3.9|1|0.1|1||350
 4029616440204|Geflügel-Würstchen|Mühlenbeck
 4029800131468|Oregano (gerebelt)|Columbia|265|9|26.4|4.3|42.5|4.1|1.5|0.06||25
 4029803000204|Hohenrother Naturkäse|SOS Dorfgemeinschaft Hohenroth
@@ -1327,7 +1327,7 @@
 5052526033548|Produced IN Gold Ireland Made using EU & Non|Tesco|581|0.1|1|64.1||1|20.9|1.4|10|500
 5052542000012|Dublin|Guinness
 5053526052492|Wafer thin Wiltshire cured Irish Ham|Tesco Finest|126.7|24.7|1.1|2.4||1.1|0.8|2.4||
-5053827109772|Getreide milk choco Tresor (|Kellogg's|441|7.2|70|14||28|4|0.95||600
+5053827109772|Getreide milk choco Tresor|Kellogg's|441|7.2|70|14||28|4|0.95||600
 5053827188876|Original Cereali Integrali|W.K. Kellogg|371|14|68|2.5|10|2.4|0.3|0||300
 5053990167692|Paprika|Pringles|522|6.7|54|30|4.4|3.2|2.8|1.28||185
 5053990897292|Hot & spicy|Pringles|504|4.4|51|31||3|3.4|1.6||
@@ -2035,8 +2035,8 @@
 8480017314956|High Protein|Dia Retail España S.a.u|64|10|5.1|0.3||4.9|0.2|0.13|350|
 8585002445452|Nouilles à poêler saveur poulet à l'asiatique|Maggi
 8585002523532|Vegan krém|Rajo
-8586000920972|827011 kyselina citrónová|
-8586010423180|131432 placky mini kukuričné|
+8586000920972|Kyselina citrónová|
+8586010423180|Placky mini kukuričné|
 8588005310604|Rajčiny koktejlové SK čerstvé|
 8590132024460|Bobkový list|Kotányi
 8590421019276|Smoothie jablko, jahoda, banán|Albert
@@ -2125,13 +2125,13 @@
 8809041421452|OKF Aloe King Aloe Vera|
 88264844|Tortilla chips|Old El Paso
 8850030033804|Rinderbrühe|Larco
-8850157405836|17000790 Bento Mixed Seafood Snack||350|20|65|0||5|0|0|20|20
+8850157405836|Bento Mixed Seafood Snack||350|20|65|0||5|0|0|20|20
 8850344321420|Tamarind Paste|Suree|111|1|24|0.2||16|0|0.3||227
 8850344321932|Rice Vermicelli|Suree|97|1.6|22|0||1.2||0||
 8850389100684|Mogu lychee|Sappe Public Company Limited|53|0|13|0|0.5|12|0|0.05|320|320
 8851011322252|Lait De Coco|Twin Elephants|185|1.6|2|19||2|1|0.05||400
 8851019210124|Pocky strawberry|Glico|523|9.5|66.7|23.8|0|36.5|14.8|0.17|45|45
-8852756707212|17001167 Real strawberry corn flakes|Kellogg's|106|1.4|24.9|0.2|0.5|8.9|0.1|0.2||55
+8852756707212|Real strawberry corn flakes|Kellogg's|106|1.4|24.9|0.2|0.5|8.9|0.1|0.2||55
 8853096009868|Thai Klebereis|Tain Kim Heng
 8853662001036|Rote Curry Paste|Exotic Food|153|3.1|11|9.1||5|1.6|14.4||220
 8853662023052|Minced green chilli imp|Thai Pride

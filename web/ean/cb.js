@@ -592,7 +592,7 @@
 4013197762251|Cola BonBons - Cola Candles|Heller & Strauss|392|0.5|97|0.5||70|0.1|0.01||200
 4013200254155|Dinkelkleie|Bio rinatura|265|15|17|4.6|45|4|0.9|0.01||130
 4013200254667|Getreide Reiswaffeln||394|9.5|78|4.1|4|0.5|0.8|0.01||
-4013200256203|Velvare Feelgood Food Für Smoothies Weizenkeimöl 1l 27.96€ 250ml 6.99€|Rinatura
+4013200256203|Velvare Feelgood Food Für Smoothies Weizenkeimöl|Rinatura
 4013200256715|Protein Würze aus Würz-Hefeflocken|Rila|345|49|14|5|20|0.2|1.8|0.5||125
 4013256011979|Lichtenauer. mandrine mango|
 4013320110539|Café Bio Sereno mild und entkoffeiniert von Gepa bei Aldi|
@@ -859,7 +859,7 @@
 4061461291211|Honey aldi||306.6|0.5|75|0||75|0|0.02||
 4061461313739|Putzschwamm|
 4061461442507|Beef Chips|Snack Time|362|72|0.5|8||0.5|3.2|6.5||30
-4061461542603|Aldi Gourmet Finest Cuisine Tomatenpaste Mit Parmigiano Reggiano 1.19€|Gourmet Finest Cuisine|87|4.1|13.9|1.1|2.5|11||1.38||200
+4061461542603|Aldi Gourmet Finest Cuisine Tomatenpaste Mit Parmigiano Reggiano|Gourmet Finest Cuisine|87|4.1|13.9|1.1|2.5|11||1.38||200
 4061461636555|Kirschgeschmack Premium-Dominosteine||408|4.1|62|15||50|6.2|0.11||125
 4061461670603|Big Burrito - Chicken Texmex|Pe.we|189|7.9|22.1|7.1|2.6|3.3|1.6|1.26|300|300
 4061461715403|Gulasch vom Rind||120|21|0.5|4||0.5|1.7|0.15|500|500
@@ -1227,7 +1227,7 @@
 4335619022539|Hakket svin 14-18%|Vilstrupgård|216|18|0|16|0|0|7.2|0.15||
 4335619043275|Houdbare Magere Melk|Milbona|34|3.7|4.6|0.1|0|4.6|0.1|0.13||
 4335619046603|Rahmsoße|Kania|43|0.6|5.2|2.2|0.1|1.1|1.2|1.1||
-4335619071179|Lentil Bolognese (|Taste of|87|6.5|11.3|0.9|3.8|1.2|0.5|0.46||250
+4335619071179|Lentil Bolognese|Taste of|87|6.5|11.3|0.9|3.8|1.2|0.5|0.46||250
 4335619096523|Maxi hamburger scottona|Lidl|221|17|0|17|0|0|8.5|0.88|250|
 4335619121355|Chocolate Yule Log|Deluxe|425|3.7|58|19|3.6|41|11.9|0.34|54|
 4335619139275|Chicken Croquettes|Lidl|215|6.3|19.4|12.2|13|1.2|4.3|1.11||
@@ -1998,7 +1998,7 @@
 8480000651723|Mercadona Chicles hierbabuena|Mercadona|151|0.5|63|0.5||0|0.01|0.02||100
 8480000823243|Pan de molde blanco familiar|Hacendado|255|9|48|2.2|3.5|5|0.5|1.1|31.5|820
 8500000658635|Ron Santero|Rum
-8586000983243|Zlaty bazant|
+8586000983243|Zlatý bažant|
 8586015912139|Cream with pepper|Tami
 8586016600011|Whisky 40%|Nestville
 8588001111243|Med včelí kvetový|Natur Products
@@ -2012,11 +2012,11 @@
 8593803121611|Jihočeský Nature bílý jogurt|Madeta
 8593807600075|Cavalier citronový cheescake|Olma
 8594002839499|NY Coffee Drink Roast|
-8594003840203|Jupí Jahoda|Jupí
+8594003840203|Jupí jahoda|Jupí
 8594004473035|Tavený sýr|Globus
 8594009164747|Kypřící prášek do pečiva bez lepku|Labeta
 8594009214923|Studentenmischung|Vegana
-8594013392075|Salam Hercule feliat|
+8594013392075|Salám Hercule feliat|
 8594014990027|Praclíky s príchuťou syra|Coop
 8594023949771|Mäta prieporná čerstvá|
 8594198800075|ES Spotřebujte do: 27.1.2027|
@@ -2024,7 +2024,7 @@
 8595002109643|Activia borůvka|Danone
 8595021400011|Myšákovy sýrové tyčky|Koliba
 8595042660555|Bow woe|Kikf555a
-8595054900427|042010 sójový nápoj|
+8595054900427|Sójový nápoj|
 8595241528779|Paradajky sušené|Franz Josef
 8595602558667|Brit sustainable adult|
 8601346322379|Kakao|

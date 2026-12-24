@@ -897,7 +897,7 @@
 4061458221924|Mini-Hefeschnecken|La Fournée Dorée|281|7.9|46|6.9||13|1|0.97||
 4061458238564|Vegane Maultaschen|Settele|172|5|28|3.5|4.6|3.3|0.3|1||300
 4061458239332|Bio-Schnittlauch|
-4061458239844|Cucina Nobile Tortelloni XXL Fleisch Aus der Kühlung 2.79€ 750g Packung 1kg|Aldi Cucina Nobile|238|9.6|33.2|7|1.9|0.4|2.1|0.82||750
+4061458239844|Cucina Nobile Tortelloni XXL Fleisch Aus der Kühlung|Aldi Cucina Nobile|238|9.6|33.2|7|1.9|0.4|2.1|0.82||750
 4061458268004|Rinderroulade mit Schmorgemüse-Soße und Kartoffelpüree|Wonnemeyer Feinkost|129|10|7.3|6.4||1.6|3.8|0.8|400|400
 4061459184228|Eistee Zitrone|Westcliff
 4061459405156|Pannocchiette di mais|Nature's Gold|36|1.3|6.3|0.3||5.9|0.1|||340
@@ -1612,7 +1612,7 @@
 5941047838308|Papi capsuni|
 5941132008036|Lapte Praf|Dr. Oetker|491|25|40|26||40|16|0.88||
 5941132012132|Tofu cu marar|Inedit|133|13|1.5|7.9||0.8|1.5|3.05|300|300
-5941194000740|098127 krek. croco sunka||508|8.3|60|25.4|2.6|5.5|18|1.3|25|100
+5941194000740|Krek. croco sunka||508|8.3|60|25.4|2.6|5.5|18|1.3|25|100
 5941209009508|Casa buna smantana 12% 370 g|Danone|130|2.6|2.8|12|0|2.8|7.8|0.1||370
 5941868201060|Organic corn puffs|Gusto|476|6.1|67|20|1.9|1.8|8.3|1.5||80
 5942045127012|Pivo skol|Skol
@@ -1693,7 +1693,7 @@
 7311311024740|Belugalinser, svarta|Risenta|327|24|49|1.9|8.9|3|0|0.03||500
 7312040017508|Vodka|Absolut Vodka
 7312040350308|Vodka wild berri 38%|Absolut
-7315120000100|IKEA Vintersaga 0% vol. Fruchtgetränk, gewürzt, 750 ml 3.49€/0,75 lPreis|Glögg
+7315120000100|IKEA Vintersaga 0% vol. Fruchtgetränk, gewürzt|Glögg
 7315120018532|Belöning Milk chocolate bar with caramel, salty almonds|IKEA
 7318690519140|Smördegsplattor|ICA|365|5.7|37|21|2.6|2.2|15||45|
 7335029203556|Nuss-Mix|Alesto|650|17.2|9.3|58.8|7.5|3.9|9.1|0.02||
@@ -1719,7 +1719,7 @@
 7610352724580|Salametti - Maggia-Pfeffer (2 Stück à 100 g, 200 g; einzeln aufgeführt)|Rapelli|387|24|0.7|32|||12|3.7|24|100
 7610400079716|Lindor caramel unendlich zartschmelzend|Lindt|625|4.7|43|48||43|36|0.17||100
 7610400082532|Chocolate Lindt Caja|Lindt
-7610400083812|Truffes Assorties (|Lindt|516.2|4.8|50|33||43|21|0.11||115
+7610400083812|Truffes Assorties|Lindt|516.2|4.8|50|33||43|21|0.11||115
 7610400099172|Les Grandes 32% Almonds|Lindt|564.1|11|41.3|38.3||39.7|14.7|0.12|30|
 7610827754340|Bouillon vegetables|Coop naturaplan|225|2|45|3.5|1|8|0.5||5|250
 7610846056036|Sbrinzkäse|Sbrinz AOP|426|30|0|34|||24|1.77||
@@ -2036,7 +2036,7 @@
 8480017524836|Bacon tiras|Dia Retail España S.a.u|289|15|1|25||0.8|9|2||200
 8585002460516|Maggi vita|
 8585002479716|Zöldség-Leveskocka|Maggi
-8586000923492|400713 bazalka drvena|
+8586000923492|Bazalka drvena|
 8586009038180|Chips solené|Slovakia chips
 8588001607012|Včelí med|
 8588003256676|Kapusta biela / Zelí bílé|Slovatys

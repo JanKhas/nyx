@@ -839,7 +839,7 @@
 4064562001345|Paranüsse|Ecoterra
 4064666315713|Conditoner|
 4064700233409|InsektenStar|Sonax
-4065059000001|Aldi alk. Wein Weißwein Villa Alberti Soave DOC Weißwein trocken 750ml 2.99€ 1l|ALDI Wein
+4065059000001|Aldi alk. Wein Weißwein Villa Alberti Soave DOC Weißwein trocken|ALDI Wein
 4066447111361|Dinkel pennen angebrochen|dmBio
 4066447642049|25 Liter mit Zugband|dm Profissimo
 4066447889857|Meal ham pasta with vegetables, from the 8th month|Babylove|65|2.6|7.6|2.5|0.7|0.7|0.8|0.03||220
@@ -1139,7 +1139,7 @@
 4316268592321|Schoko Reis|Korn Mühle|396|7.6|82.8|3.2|2.8|22|1.3|||
 4316268613057|Salami 1a Classic|Leichter Genuss|267|21|0.5|20||0.4|8|3.4||100
 4316268635585|Alpen Vollmilch Schokolade|Schokoliebe|541|7|55|32||55|20|0.37|20|100
-4316268637121|Linsenchips Paprika 1980ern 100g 1,14€ 1kg 11,4€|Clarkys|480|14|57|21|3.6|4.9|2|2.8||100
+4316268637121|Linsenchips Paprika 1980ern|Clarkys|480|14|57|21|3.6|4.9|2|2.8||100
 4316268637633|Lieblings Direktsaft|Lieblings|46.8|0.3|10.4|0.1||9.9|0|0.03|1000|
 4316268665025|Knoblauchbaguette|Genusswelt|332|8.6|44|13||2.3|9.5|0.96||175
 4316268670913|Aprikosemmarmelade|Symphonie
@@ -1476,7 +1476,7 @@
 5941875904961|Iaurt Cu Specific Grecesc 2% • 26g Proteine|Olympus|66|8|4|2||4|1.2|0|330|
 5942324400065|Izvorul Zăganului|Nicoltana|0|0|0|0|0|0|0|0||5000
 5942328202177|Botanical Lemon Lime|Pop cola|20|0|4.9|0||4.8|0|0||1500
-5949065007041|83810 Mega Apetit Sandwich cu salam banatean si cascaval afumat|Mega Apetit|302|10.2|25|17.2|3.1|3.2|5.5|1.24|170|170
+5949065007041|Mega Apetit Sandwich cu salam banatean si cascaval afumat|Mega Apetit|302|10.2|25|17.2|3.1|3.2|5.5|1.24|170|170
 5949065010881|Almonds|
 5954314037953|Saray- Granulovaný čaj granátové jablko|
 5992895005633|Tvaroh|Sissy|137|16|2|7||1.7|4.8|0.08||
@@ -1899,7 +1899,7 @@
 8594180790209|Fit day Protein natural|Fit day
 8595004650945|De luxe rosé|Moscato
 8595012003009|Gewürzmischung Armanskaja|Avocado
-8595139732417|Hrasok s mrkvou|Coop
+8595139732417|Hrášok s mrkvou|Coop
 8595240901313|Turecká čočka červená|Druid
 8595646204865|Višeň jablko|Relax
 85958593|Fidorka hořká s citronovou příchutí|Opavia

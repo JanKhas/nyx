@@ -1152,7 +1152,7 @@
 4306188055303|Maiskeimöl|
 4306188360711|Magnesium + Kalium Sticks|Vita Plus|277|0.1|65|0.6||65|0.5|0.01|2.5|75
 4306205189127|Zöpfli|Hofgut
-4311501004807|Edeka GUT&Günstig Bambussprossen 330g 0.99€ 1kg 3€|EDEKA Bambussprossen 330g
+4311501004807|Edeka GUT&Günstig Bambussprossen|EDEKA Bambussprossen 330g
 4311501023495|Nagellackentferner Acetonfrei|Elkos
 4311501046791|Müllbeutel|
 4311501347591|Tomatenmark|Edeka Italia|116|5.2|22|0.7||18|0.3|0.07||200
@@ -1923,13 +1923,13 @@
 84987655|Pop&go|Pringles
 8583363597575|Pâte à tartiner ivoria|
 8584004304903|Perník marhuľa|I.D.C. Holding
-8584141255687|Čierna Ríbezľa|Mount Berry
-8585002501639|Jogurt Nízkotučný Rajo|
+8584141255687|Čierna ríbezľa|Mount Berry
+8585002501639|Jogurt nízkotučný Rajo|
 8586000921351|Thymos Babérlevé Egesz|
-8586009415431|361342 čaj rakytnik|
-8586014356231|401272 stehná a krídla|
+8586009415431|Čaj rakytník|
+8586014356231|Stehná a krídla|
 8588002193927|Bratislavská klobása|Tauris
-8588005556231|361552 čaj Tatry|
+8588005556231|Čaj Tatry|
 8590311106055|Puffy corn|Sweet
 8590421075975|Almonds|Nature's Promise Bio
 8590764010503|Tatársky Biftek|
@@ -1938,12 +1938,12 @@
 8594001694471|Májka|
 8594003021831|Kefírové mléko nízkotučné|Mlékárna Valašské Meziříčí
 8594003218439|Smetanový/smotanový jogurt bílý/biely|Metro Chef
-8594014868487|Creaport Pomeranč|Nutrend
+8594014868487|Creaport pomeranč|Nutrend
 8594041861895|Folded paper towel 040309|
 8594043793927|Tomatensoße mit Rindfleisch|Express Menü
 8594198135559|Energy drink mango|Atom
 8594205490183|Polvere Carolina reaper|
-8594404011271|Kozel Světlý|Kozel
+8594404011271|Kozel světlý|Kozel
 8594404011783|Kozel řezaný|Kozel
 8595003420679|Mayo|Spak
 8595121895687|Paštika lahůdková|Řezníkův talíř

@@ -328,7 +328,7 @@
 3302740030888|Blanc de poulet zero nitrite|Félix et Lucien|102|20|0.5|2.4||0.5|0.7|2||120
 3329770084520|Skyr noix de coco|Yoplait|84|8.3|10|0.8|0|9.6|0.8|0.12||400
 3330263010216|Danonino aux fruits|Danone|114|6.1|13|4.1||12|2.5|0.08||
-3336590101160|dm Bio|dm|583|7.9|45|41||40|27|0.31||
+3336590101160|Dm Bio|dm|583|7.9|45|41||40|27|0.31||
 3366321053864|Le fleurier 510g doux|Le fleurier|479|0|0.6|53||0.6|25|0.45|10|510
 3376293103016|Domaine de Patagon rouge Valençay|
 3384080098216|Gratin aux légumes provençaux|L'atelier de chez nous|133|5.7|4|10||3.4|6.1|0.39|150|300
@@ -2024,19 +2024,19 @@
 8480024741288|Atun claro|Alteza|16.3|3|0|0.3||0|0|0.8||
 85833128|Biskuit|
 8584004031144|Anita Coko|Sedita
-8586009037992|098323 Slovakia syr|
-8586009415592|233311 čaj magic time|
-8586009417640|366006 káva Mistrál crema|
+8586009037992|Slovakia syr|
+8586009415592|Čaj magic time|
+8586009417640|Káva Mistrál crema|
 8588003303080|König Albert Oblaten|König Albert
 8588008810408|Parížsky šalát|You vegan
 8590421054376|Vejce|Albert
 8590421083048|Vejce v aspiku|Albert
 8593861269928|Kečup ostrý|Dle Gusta
-8594001020584|Matoni Carlsbad Neperlivá|Matoni Carlsbad
+8594001020584|Matoni Carlsbad neperlivá|Matoni Carlsbad
 8594001245352|Sýr eidamský plátkovaný 30%|Ranko
 8594032850600|Čerstvá BIO vejce, M|Billa
 8594033331368|Moravský závitek z vepřové kotlety|Švéda
-8594166310056|128475 bertycky bryndzové|
+8594166310056|Bertyčky bryndzové|
 8594177690024|Aronie s kardamonem|Babiččin ovocný čaj
 8594190210216|Bezcukr malina|Lemonape
 8595016503208|Arašídy s příchutí wasabi|Country life

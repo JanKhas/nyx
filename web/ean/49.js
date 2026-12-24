@@ -237,7 +237,7 @@
 27218761|Pangasiusfilet|Brida|71.9|16.4|0|0.7|0|0||0.06|475|475
 27299401|Spargel||18|1.8|1.2|0.2||0.8|0.1|1||
 29022793|Senfsaat|Portland
-29024841|Kulturchampignons groß Klasse 1 Deutschland Polen 1.59€ 400g Schale 1kg 3.98€|Aldi Pilze
+29024841|Kulturchampignons groß Klasse 1 Deutschland Polen|Aldi Pilze
 29046089|Zimt Chips|Gletscherkrone|434|7.1|78|9.4||25|4|0.38||
 29047369|Pangasius Filets|Golden Seafood|84|16|0|2.2||0|1|0.1||475
 29051977|Snackwürfel|Devina|279|15|0.7|24||0.7|17|3||160
@@ -1922,7 +1922,7 @@
 8445291919433|Soupe Inspiration Chorba - Sachet de|Maggi
 8480000141897|Galleta maría integral|Hacendado|433|7.3|74|11|4.6|19|1.3|1.1|1|800
 8582000034121|Vajcia z voľného výbehu M / L|Pipidu
-8584444004425|Clever jemňe solené mřížky|Billa
+8584444004425|Clever jemně solené mřížky|Billa
 8586000983625|Pivo 73' 4,5% Sklo|Zlatý Bažant
 8586001764681|Birel cit|
 8586008106569|Celozrnné zázvorky|Pečivárne Lipt. Hrádok
@@ -1937,7 +1937,7 @@
 8594172920393|Kukuřice lahůdková|Bonitas
 8594188136009|Perníkové koření|Šufan
 8594199710793|Jogurt s vlašskými ořechy a medem|Boni
-8595005004105|Sůl Himálajská|Solné mlýny Olomouc
+8595005004105|Sůl himálajská|Solné mlýny Olomouc
 8595121832521|Žervé natur|Krajanka
 8595121833801|Nadýchaný čokoládový jogurtový dezert pomeranč|Krajanka
 8595602533961|Fresh duck|

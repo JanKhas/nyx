@@ -43,7 +43,7 @@ let S={v:5,
  // rozhraní
  tab:1,seg:0,stk:[],fday:0,th:'auto',end:0,
  // profil a nastavení
- me:{sex:'m',age:20,h:182,act:1.45,years:2,sleep:7.5,rest:150,sets:2,lo:5,hi:8,coach:1,rir:1,ai:'dev'},
+ me:{sex:'m',age:20,h:182,act:1.45,years:2,sleep:7.5,rest:150,sets:2,lo:5,hi:8,coach:1,rir:1,ai:'auto'},
  // jídlo: cíle, vlastní potraviny, recepty, uložená jídla, šablony dnů, oblíbené, deník a údaje o dni
  goal:2800,gp:150,gc:0,gf:0,foods:[],rec:[],sav:[],tpl:[],fav:{},log:{},dx:{},secs:['Breakfast','Lunch','Dinner','Snacks'],
  // trénink: cviky, složky, rutiny, historie, běžící trénink

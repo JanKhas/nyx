@@ -856,7 +856,7 @@
 4068261052462|Poulet curry|Daylicious|294|8.4|6.7|26|0.5|2.8|2.2|1.2||
 4068261052974|Taboulé|Delicato|208|5.1|31|6.5|2.5|5.9|0.6|0.87||
 4068262095406|Morceaux de thon au naturel||111|27|0.5|0.5|0|0.5|0.1|1.5||
-4068706200878|Meine Käsetheke Käse Bayerischer Alpenweichkäse mit Blauschimmel 250g 2.99€ 1kg|Aldi Meine Käsetheke
+4068706200878|Meine Käsetheke Käse Bayerischer Alpenweichkäse mit Blauschimmel|Aldi Meine Käsetheke
 4068706748974|Pfirsich|Frantastique
 4068706902574|Rice noodles||351|6.4|79|0.8|2.2|0.5|0.2|||
 4068706949166|WC Schaum|Power Force
@@ -922,7 +922,7 @@
 42069294|Sun rice||534|6.4|61|29||48|19|0.15||
 42080558|Butterkäse|
 4214212390446|True fruits Smoothie|Kronjuwelen
-42354734|Radler alkoholfrei 6x0,33l 4,99€ 2,52€/l|EDEKA hayunga alk. FREI BIER Flensburger|10|0|2.1|0||0.8||0||330
+42354734|Radler alkoholfrei|EDEKA hayunga alk. FREI BIER Flensburger|10|0|2.1|0||0.8||0||330
 42426158|Cola|Freeway
 42430766|Mandarin Lemonade|Elephant
 4250018921774|Lakritz Stäbchen||340|2.6|82|0.16||71.8|0.05|0.3||
@@ -1003,7 +1003,7 @@
 4260158881838|Cassis Eis|Florida Eis|145|0.6|33.9|0.2|2.3|32.8|0.1|0.1||
 4260159959086|Thunfisch|Ghorban
 4260160952878|Ananas Kokos|28 Black|40|0|9.6|0|||||250|
-4260165693486|Waldmeister 150g 3,69 € 1kg 24.60€|Herrmann Gewürze Premium Qualität
+4260165693486|Waldmeister|Herrmann Gewürze Premium Qualität
 4260165695022|Kräuter Quark Gewürzmischung|
 4260185110062|Birne mit Eierlikör|Renners Feinkost
 4260187590190|Eistee Zitrone|Grapos Soft Drinks
@@ -1552,13 +1552,13 @@
 5997347540014|Szurkolói Mix|Mogyi|547|18|31|38|5.9|4.2|5.8|0||
 5997381344302|Kremin|Dr. Oetker
 5997381370158|Leveles tészta|Dr. Oetker
-5997603563054|812207 eco 26 J|
+5997603563054|Eco 26 J|
 5997690711598|Almachips||72.9|0.5|16|0.1|2.8|15|0.1|0.01||20
 5997779548718|Portobello Champignons|Prima Champ
 5998003111470|Original Ungarische Salami|Pick|524|25|0.5|47||0.5|19|4.2|25|70
 5998003162670|Rákóczi nemespenészes szalámi|Pick Szeged|520|24|0.5|47||0.5|19|4.2|4|80
 5998200462382|Joghurt, natúr|Mizo|62|3.4|4|3.6||4|2.4|0.1||
-5998200470318|Zakysaná smetana , 20%|Sole-Mizo|204|2.8|3.2|20||3.2|14|0.1||
+5998200470318|Zakysaná smetana, 20%|Sole-Mizo|204|2.8|3.2|20||3.2|14|0.1||
 5998201202222|Szeletelt Edami Sajt|Tolle|325|25.9|0.2|24.5|0|0.2|15.2|1.48||
 5998207935278|Grillsajt (áfonyás-jalapeños)||330|21|4.5|25|0.5|3.5|16.3|5|240|
 5998296308014|Cérnametélt|Bognár
@@ -1924,7 +1924,7 @@
 8480000093486|Barritas de cereales muesli con avellanas y almendras|Hacendado|432|8.1|64|15|4.3|20|3.9|0.2|25|150
 8480000221742|Ciruelas desecadas sin hueso|Hacendado|237|2.4|54|0.5|5.1|37.8|0.05|0||250
 8480010203950|Yogur Griego Natural|Eroski|120|3.3|4.7|9.8|0|4.7|6.8|0.1||1000
-8584002005550|835012 Želatína na čaj. tlač|
+8584002005550|Želatína na čaj. tlač|
 8585002485038|Spaghetti bolognese alap|Maggi
 8586010870830|100% Džem jahodový|Relax
 8586016600110|Whisky Single Barrel 40% krabička|Nestville
@@ -1935,7 +1935,7 @@
 8592084410926|Corny big fruit|Hero
 8593837253678|Sýrová do hrnečku s houstičkami|Vitana
 8593837254446|Pyramidky na punč|Vitana
-8593868000302|Staropramen Světlý|Staropramen
+8593868000302|Staropramen světlý|Staropramen
 8594000873518|Borivička|R. Jelínek
 8594008276014|Nadýchaná se smetanou|Lučina
 8594009162286|Polnische Knödel|

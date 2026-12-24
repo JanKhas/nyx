@@ -653,7 +653,7 @@
 4028286831312|Apfelrotkohl|Hainich Bio|55|1|9.2|1.2|1.7|8.6|0.2|0.82||
 4029756001488|Hackepeter gegart|Opitz|286|16|0.5|26||0.5|9.5|1.7||160
 4029800132816|Pfeffer|Flora
-40309712|Laru Griebenschmalz 150g 1.49€ 1kg 9.93€|ALDI Laru|862|3.7|1.2|93.5||0.6|49|0.99||150
+40309712|Laru Griebenschmalz|ALDI Laru|862|3.7|1.2|93.5||0.6|49|0.99||150
 4031446402512|Pepper Mix imp|XOX|505|7.6|61|25||5.2|2.5|3.54|125|125
 4031829230800|Geflügelwürstchen|Ökoland|220|14|0.5|18||0.5|3.6|1.8||180
 4032277002704|Chorizo|Wheaty|252|36|6.9|8.9||2.4|6.6|1.8||80
@@ -930,7 +930,7 @@
 4102380038096|Wellness Birne-Mango|Hella|22|0|5.2|0||5.1|0|||1000
 4102590039760|Bella Donna Trüffelcreme mit 70% trüffelanteil (Tartufi Estivi in Crema)|Hellriegel|238.3|3.9|0.5|23.3||0.5|3.8|1.1||50
 4102640456400|Milch 3,5%|Wiesehoff|64|3.3|4.8|3.5||4.8|2.3|0.13||500
-4104060025808|Die Kleinen Bio jogurts" Vanille|Andechser Natur|93|4.4|11.3|3.3||11.3|2.3|0.16||
+4104060025808|Die Kleinen Bio jogurts Vanille|Andechser Natur|93|4.4|11.3|3.3||11.3|2.3|0.16||
 4104170020816|Radler|Ayinger
 4104420142800|Haselnüsse gemahlen|Alnatura|674|14|11|62||4.6|4.1|0.01||150
 4104420187856|Käse Gebäck|Alnatura|535|13|45|33||1.7|16|2.5||80
@@ -1353,7 +1353,7 @@
 5059883231440|Vanilla whey|MyProtein|453.3|66.7|6.7|18.3|||||30|
 5059883482576|Clear Whey Protein Royal Orange Flavor|MyProtein|309|74|2.1|0.5||0.6|0.1|0.28||
 5059883483856|Lemon Iced Tea|MyProtein|346.2|76.9|7.7|0|0|0|0|0.14|26|
-5059944690896|Kuřecí Nugety Bageta|Tesco|233|9.1|28|9|1.1|2.7|1.2|1.18|224|
+5059944690896|Kuřecí Nugety bageta|Tesco|233|9.1|28|9|1.1|2.7|1.2|1.18|224|
 5060088700112|Protein Bars Cocoa Hazelnut|Nakd|424|16|33|22|16|28|3.5|0.01|45|135
 5060120285904|Coconut milk imp|Rude health|54|0.8|7|2.3|0.9|4.5|1.2|0.1||1000
 5060136250064|Spinach, Feta & Toasted Pine Nut Pie|Higgidy|258|9.2|15.6|17.9||1.1|7.2|0.97||
@@ -1574,7 +1574,7 @@
 5997132504016|Paște făinoase fundițe|Gyermelyi|377.4|14|68|4.6||1|1.6|0.11|250|250
 5997420105680|Édes-csipkebogyóíz|Koch's|223|0.3|53|0.1||||||
 5997437341392|Linzer toast kenyér|
-5997603575248|852405 econatural maxi 500|
+5997603575248|Econatural maxi 500|
 5998003118288|Pick mangalica|Pick|463|23|0.5|41||0.5|17|4||200
 5998008700624|Zwetschgenpowidl|Tarpa|229|1.2|54.9|0.5||47.1||0.15||
 5998200475344|Laktózmentes kakaó light|
@@ -1956,7 +1956,7 @@
 8480010090192|Paprika scharf|Eroski
 8480017162960|Emmental|Día|368|26.7|1.7|28.2||0|19.4|1.2||200
 85819856|Pramenitá voda nesycená|Rajec
-8586015871696|483218 zmes mletých orechov|
+8586015871696|Zmes mletých orechov|
 8588005861328|Coco bar|
 8588010192080|Omega 3|W Health Foods
 8590421074640|Croissant ciocolată|Kitbis
@@ -1968,8 +1968,8 @@
 8594159534032|Recovery max|
 8594173520080|Torte|Napoleone
 8594208752080|Sendvič s kuřecím tikka|Apetisimo
-8595019629776|Enjoy Mléčná čokoláda|Enjoy
-8595025188304|Expresso Sirup mit Tee-Geschmack|Amin
+8595019629776|Enjoy mléčná čokoláda|Enjoy
+8595025188304|Expresso sirup mit Tee-Geschmack|Amin
 8595604018640|Nutriessens collagene|
 8595678400976|Fíky Bio|Grizly
 8600043000016|Plazma|Bambi|430|11|68|12|3|21|5.7|0.96||150

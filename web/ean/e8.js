@@ -351,7 +351,7 @@
 3856020243432|Črni fižol|Podravka
 3858886465768|Mesni Ragu|Podravka
 3858893131496|Voćni jogurt Jagoda|K-Classic|84|2.9|12.8|2.3||11.8|1.5|||
-3859891224296|Bokun Borůvka|Bokun|115|0|27.4|0||27.4|0|0||300
+3859891224296|Bokun borůvka|Bokun|115|0|27.4|0||27.4|0|0||300
 3859893612008|Pulfer ziher|Pulfer
 3881939000296|Protein Chips Cheddar & Sour Cream flavored|Quest|437.5|59.4|15.6|15.6||3.1|3.1|2.58||
 3901774400232|Fara super|
@@ -450,7 +450,7 @@
 4005561150184|Dinkel|
 4005597237224|Leberwurst Schnittlauch|Rügenwalder
 40057576|Schoko-Osterhase|Smarties|537|8.8|55.3|30.8|1.5|53.2|18.4|0.29|17|85
-4005873210088|Alk. Bier Erdinger Brauhaus Helles 500ml 2,19€ 4,38€/l|EDEKA hayunga Erdinger Brauhaus
+4005873210088|Alk. Bier Erdinger Brauhaus Helles|EDEKA hayunga Erdinger Brauhaus
 4005967006696|Dattel Brownie|Rosengarten|371|5.4|57.1|11.3|9.8|53.7|6.7|0.15|40|40
 4005971395304|Ramazzotti|Aperitivo
 4006040081128|Tonka Pudding|Rapunzel|348|0|87|0|0|0|0|0.09||40
@@ -1920,20 +1920,20 @@
 8480012050408|Yogur griego natural con azúcar de caña|Ifa|134|3.2|11|8.5||11|5.5|0.11||
 8585002523112|Whipped cream lactosefree|Rajo
 8586000141032|Jogurt biely|
-8586009415400|361088 čaj Brusnica močové cesty|
-8586014353896|402056 rasca mletá|
+8586009415400|Čaj Brusnica močové cesty|
+8586014353896|Rasca mletá|
 8586014354152|Bylinková soľ|
 8586015366376|Jablká Pinova 75+ I. čerstvé|
-8588000105960|402048 rasca mletá|
+8588000105960|Rasca mletá|
 8588004638440|Biosaurus cheese|Mc Loyd's
-8588005556200|233073 čaj na odkyslenie|
+8588005556200|Čaj na odkyslenie|
 8588007103464|Čekankový sirup|Happylife
 8588007105000|Karloff / Tatranský čaj Mini 17-67%|Tatratea
 8588007511528|Živel granátové jablko|
 8590421022696|Tvarohové buchty|Albertovo Pekařství
 8590421052648|Proteinový chléb s kysaným zelím|Albert
 8591036550376|Premium Pils|Březňák
-8592061078248|Syr testoviny|
+8592061078248|Syr těstoviny|
 8592490660328|Hohos|Hohos
 8593803326184|Eidam 30% bloček|Madeta
 8593807736040|Florian ostružina limitovaná edice|Olma
@@ -1945,7 +1945,7 @@
 8594200570088|Canabis cookies|Cannaline
 8594205490152|Hot chip california reaper|
 8595012061160|Würmischung für Schaschlik|
-8595054908904|137651 Ovsena kaša čokoláda|Fit
+8595054908904|Ovsena kaša čokoláda|Fit
 8595116523496|Mucosolvan junior|
 8600038003688|Brokula|Flora|28|2.7|2.8|0.26|2|2.8|0.07|0.04||
 8600197485288|Kukuruzni flips|Nature's Promise

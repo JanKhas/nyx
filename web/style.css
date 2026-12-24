@@ -11,7 +11,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/20px -apple-system,BlinkMacSystemFont,Inter,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%;overflow-x:clip}
 /* dlouhé slovo se zalomí jen v souvislém textu; čísla a krátké popisky se nikdy nelámou uvnitř */
-p,h1,h2,.rt,.empty{overflow-wrap:break-word}
+p,h1,h2,.rt,.empty{overflow-wrap:break-word}.row>.dim{overflow-wrap:anywhere;min-width:0}.fill{overflow-wrap:anywhere}
 button,input,select,textarea{font:inherit;color:inherit;background:none;border:0;border-radius:0;padding:0;margin:0;letter-spacing:inherit}
 button{cursor:pointer;text-align:start;touch-action:manipulation}button:disabled{opacity:.35;cursor:default}
 input::placeholder,textarea::placeholder{color:var(--hint);opacity:1}

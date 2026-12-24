@@ -2049,11 +2049,11 @@
 8585002473653|Maggi|
 8585067203509|Hazelnuts in Protein Coating|
 8586000058293|Zlatá studna s příchutí multivitamin|Slovenské pramene a žriedla
-8586000923317|401068 pečené zemiaky|
-8586003763125|Kečup Jemný|aro
+8586000923317|Pečené zemiaky|
+8586003763125|Kečup jemný|aro
 8586009265845|Minerálna voda malina vratná PET fľaša|Budiš
 8586012828341|Klikva proslazená|Dr. Ensa
-8588000032693|367061 káva dekofeinovana|
+8588000032693|Káva dekofeinovana|
 8588010117557|Zeler olúpaný štvrte|Metro Chef
 8590079433141|Tradiční moravské okurky|Efko
 8590311104693|Ou surprize|

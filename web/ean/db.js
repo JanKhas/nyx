@@ -822,7 +822,7 @@
 4061458115803|Sahne Pudding Schokolade|Desira|153|3.2|14.3|9||11.7|6.3|0.15||
 4061458163675|Erythrit|Süssli|0|0|100|0||0|0|0||500
 4061458191067|Antipasticreme - Getrocknete Tomaten|Wonnemeyer Feinkost|267|6.2|6.8|23.6||6.4|14.4|1.5||150
-4061458209243|Aldi Bellasan Frittieröl XXL Ideal zum Braten, Frittieren und fürs Fondue 3.29€|Bellasan|828|0.5|0.5|92||0.5|8.5|||2000
+4061458209243|Aldi Bellasan Frittieröl XXL Ideal zum Braten, Frittieren und fürs Fondue|Bellasan|828|0.5|0.5|92||0.5|8.5|||2000
 4061459019995|Frühstückmix|Goldähren|257.8|9.6|42|4.6|5.4|3.9|0.56|0.94|90|
 4061459147995|Tintenfisch-Tapas|Tesoros del Sur|168|8.1|15|8.2||0.9|1|1.2||500
 4061459148251|Chips|Snack Fun|535|6.5|51|33||3.2|3|1.28||
@@ -872,7 +872,7 @@
 4063367419867|Sonnen Spray|Bavola
 4063367548635|Pfirsich|SanLucar
 4063367551963|Erbsen mit Möhren|Kaufland|51|2.5|7.2|0.5|3.8|2.6|0.2|0.5||800
-4063676922331|2 Frischhalte Kugeln 5.99€|TCM Tchibo
+4063676922331|2 Frischhalte Kugeln|TCM Tchibo
 4065019022043|Cookie power||494|5|62|26|1.8||||50|
 4066447378139|Interdental-Bürstchen Gr. 0|dm
 4066447476187|Maronenfalafel|dmBio|333|15|48|4.9|15|8.1|0.9|2.9||160
@@ -1206,7 +1206,7 @@
 4337185310683|Mini Corn Dogs|K-Classic
 4337185508059|Joghurt Erdbeere|K-Classic
 4337185514203|Fulgi de porumb cu miere și arahide|K-Classic|414|8.9|80|5.9|2.4|25|1|1.5||250
-4337185534171|Cappuccino s Čokoládovou Příchutí|K-Classic|400|3.3|67.3|10||59.3|9.3|0.67|15|
+4337185534171|Cappuccino s čokoládovou příchutí|K-Classic|400|3.3|67.3|10||59.3|9.3|0.67|15|
 4337185670619|Griechische Oliven gefüllt mit Knoblauch|K|134|1.3|1.6|13|2.8|0.5|2.1|3.5||200
 4337256199131|Lachsschinken|
 4337256274395|Aufschnitt Trio|Wilhelm Brandenburg|207|15|0.6|16||0.5|7|2.3||100
@@ -1267,7 +1267,7 @@
 5000159495387|Minis Chocolat Noir|Bounty|492|3.5|55.9|27.4||44.8|22.3|0.24|28.5|200
 5000159496667|Smooth & Creamy Ice cream|Bounty|360.6|4.1|37.3|21.5||30.4|14.3|0.14||
 5000204762075|Duftkartusche|
-5000221006299|6 Viennese Whirls (|Mr Kipling|500|3.6|60|28.9|2.5|25.4|10.7|0.68|28|
+5000221006299|6 Viennese Whirls|Mr Kipling|500|3.6|60|28.9|2.5|25.4|10.7|0.68|28|
 5000329002971|Beefeater Gin|
 5000358397659|Filtered Milk Whole 3.7% Fat|Tesco|67|3.2|5.1|3.7|0|4.8|2.3|0.09||
 5009641544411|Sun rice mix|
@@ -1909,10 +1909,10 @@
 8585002451675|Potage Tomate aux Vermicelles Maggi -Boîte de 900 g pour 12 L soit 60 assiettes|Maggi
 8586000244443|Zoborské sýtené červené|Víno Nitra
 8586001764315|Radegast|
-8586007870171|081048 ryža|
+8586007870171|Ryža|
 8586008306907|Špenátový protlak|Dle Gusta
-8586009417435|361335 čaj mäta|
-8586014358747|401393 krídelká s medom|
+8586009417435|Čaj mäta|
+8586014358747|Krídelká s medom|
 8586023032027|Butterzopf|Tollgebäck
 8586024621275|Protein glow bar|Beast Pink
 8588001961435|Kalinka saláma|
@@ -1925,8 +1925,8 @@
 8594001400539|Citron jemně perlivá|Dobrá voda
 8594001695195|Halali|
 8594031903963|Ananas loupaný kostky|
-8594057149147|Asia Koreni|Pohoda
-8595011124187|Imunita + Šípek|Energit
+8594057149147|Asia koření|Pohoda
+8595011124187|Imunita + šípek|Energit
 8595231207899|Melounové Mojito|Jupí
 8595237400027|Hrach - Erbsen|Menu Gold
 8595602530779|Fresh fish|

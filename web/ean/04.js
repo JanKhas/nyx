@@ -1538,7 +1538,7 @@
 5904194908676|Antipasti nadziewane serkiem papryczka peperoni|Donatello|155|3.2|2.9|14|2.3|1.1|9.1|1.97||150
 5904194913540|Sticky Rice Mango|
 5904215149828|Kapusta Kiszona|Pewnie Dobrego Auchan|12|1.1|3.4|0.2|2.1|0.1|0.1|1.67||
-5904277113348|368026 káva gold|
+5904277113348|Káva gold|
 5904689183236|Konfitura Jeżynowa|Devaldano|84|0.8|18|0.6||18|0.02|0.01||
 5905034140164|Gurken Malosolnije Gor-Pak|
 5905475050756|Tefteli|Body Chief|129|7.8|7.9|7.1||2.3|2.7|1.07|300|300
@@ -1580,7 +1580,7 @@
 5995663967492|Selyem sonka|Sága|99|18|1|2.5||0.5|1.1|2.3|80|
 5996227024132|Pulled Pork|Wiesbauer|161|15|10|6.7||9.7|2.9|1.08||
 5997003583492|Margarin|Vénusz|497|0.5|0.5|55||0.5|21|0.8|10|400
-5997603581188|852406 Econatural 2.500 wipers|
+5997603581188|Econatural 2.500 wipers|
 5997622736644|Egri réteges krémjoghurt kajszibarackkal|Egertej|110|3.5|18.9|3||18.1|1.8|0.03||150
 5998002020100|Sült Császárszalonna|Kométa|331|14|1.2|30||||||
 5998002036996|Classic Füstolt-főtt Fokhagymás Karaj|Kométa|147|20|1|7||0.3|2.8|2.64||100
@@ -1670,7 +1670,7 @@
 7610809126660|Espresso Marimba en grain|Naturaplan
 7610814316292|Destilliertes Wasser|Qualité & Prix
 7610815060484|Eili Milch massiv|Swiss Confisa
-7610900007172|12000389 Emmi Swiss Premium Mango Yogurt|Emmi|95|4|16|1.5||15|0.9|0.1||
+7610900007172|Emmi Swiss Premium Mango Yogurt|Emmi|95|4|16|1.5||15|0.9|0.1||
 7610900037636|Kaltbach Refined Emmental In Cave|Emmi|395.4|29|0.1|31||0.1|19|0.5||250
 7610900241668|Appenzeller|Emmi|405|26|0.1|33||0.1|20|1.6||
 7610900292868|Caffe Latte Espresso Big|Emmi|57|2.9|8.5|1.2||7.9|0.7|0.08|340|370
@@ -1962,12 +1962,12 @@
 8480000864772|Postre lácteo infantil de fresa y plátano|Hacendado|94|2.7|13|3.2|1.1|10|2.2|0.09||100
 8480017747716|Ketchup Light|Salseo|50|1.5|10.1|0.5|0|9.2|0.1|0|15|540
 8585067202052|Protéine bar|
-8586000922884|401100 korenie ryby|
+8586000922884|Korenie ryby|
 8590325430276|Aubergine börek|AH
 8590421080580|Sýr & Pesto|Albert
 8590790007812|Asperges vertes|Notre Jardin
 8594001246212|Skyr švestka|Bohušovická mlékárna
-8594021040388|Cyrilovy Bramburky paprykowe|
+8594021040388|Cyrilovy brambůrky paprykowe|
 8594046760452|Kešu natural|Zdraví z přírody
 8594159537668|Reco-pro protein|
 8595072603652|Halušky tradiční|Dr. Oetker

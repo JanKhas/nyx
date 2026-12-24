@@ -208,8 +208,8 @@
 29039531|Bio Caffe Crema|Moreno
 29044139|Apple fruit crisps|Klostergarten|339|1.8|75.9|0.8|10.3|67.2|0.2|0.01|18|670
 29066155|Forellen-Filets Natur|Krone|117|19|0|4.5||0|1.2|2|125|125
-29067435|Geemüse Knoblauch verpackt 250g 1.49€ 1kg 5.96€|Aldi Geemüse|109|5.3|18.6|0.25|5.8|1.2||0.02||200
-29068203|Aldi Gemüse Spinat Klasse 1; Deutschland 1.49** 500-g-Beutel kg = 2.98€|
+29067435|Geemüse Knoblauch verpackt|Aldi Geemüse|109|5.3|18.6|0.25|5.8|1.2||0.02||200
+29068203|Aldi Gemüse Spinat Klasse 1; Deutschland 1.49** 500-g-Beutel kg =|
 3012390009003|Williamsbirnen Fruchtaufstrich|St. Dalfour
 3017620731563|Kinder surprise|Kinder|552|8.1|52.3|34.2||52.1|22.6|0.3||
 3017627101611|Chocolat|Kinder|563.8|8.7|53.5|35||53.3|22.6|0.31||200
@@ -492,7 +492,7 @@
 4012971207339|Lemon Mousse|Ehrmann|80|10|6|2.6||3.5|1.7||200|
 4013182020779|Linsenathlet Kurkuma Gelbe Linse Mango Protein Aufstrich|Nabio|164|6|8.1|11|3.8|4.5|1.3|1.5||140
 4013200780203|Wrap Tortillas|Don Enrico|332|9.3|54|8||1.3|3.3|1.3|40|320
-4013200880811|Panko Paniermehl 120g 2.79€ 1kg 23.25€|EDEKA Lien Ying|353|9|76|1||0.3|0.2|0.4||120
+4013200880811|Panko Paniermehl|EDEKA Lien Ying|353|9|76|1||0.3|0.2|0.4||120
 4013320246955|Noisette ist|Gepa|576|8.7|48.7|38||46|17.3|0.2||37.5
 4013608012203|Thüringer Bauernkäse|
 4013712251819|Welslocken in Öl|Welsmeister
@@ -775,7 +775,7 @@
 4061461498283|Cidre de Normandie - Mild|Eclor Boissons
 4061461499051|Blattspinat|
 4061461504427|Schokowaffeln - Zartbitter|Biscotto|568|7|48|38|4.9|33|22|0.1||175
-4061461577643|Gorgonzola Original italienischer Blauschimmelkäse Dolce Aus der Kühlung 2.99€|Aldi Cucina Nobile Käse|337|19|0.5|29||0.5|20|1.9||200
+4061461577643|Gorgonzola Original italienischer Blauschimmelkäse Dolce Aus der Kühlung|Aldi Cucina Nobile Käse|337|19|0.5|29||0.5|20|1.9||200
 4061461605803|Saft Apfel Ananas Karotte Mango Ingwer|Good Karma|47|0.5|10|0.5||9.6|0.1||330|
 4061461729707|Grobe Bratwurst||254|18|0.5|20||0.5|8.4|1.8||400
 4061461749163|Meersalz|
@@ -822,7 +822,7 @@
 4068262055851|Moelleux au chocolat|Desserissmes|431|5.3|39|28|2.2|29|7.3|||450
 4068264029867|Doraden-Filets|BBQ
 4068706439339|Sensation Yoghurt-Raspberry|Froneri|296|3.5|34|16|1.3|31|11|0.11|75|450
-4068706938283|Grießbrei, 92 g Süßspeise 0.59€ Packung 1kg = 6.41€|Alpenschmaus|108|3.6|16|3|13||1.8|0.25||92
+4068706938283|Grießbrei, 92 g Süßspeise|Alpenschmaus|108|3.6|16|3|13||1.8|0.25||92
 4069365199787|Pesto & Burrata Girasoli|Gourmet Finest Cuisine|348|8.4|33|20|1.2|5.1|5.1|1.15||250
 4069365231531|Apfelmus mit Mango|Hofer Bio|59|0.5|12|0.6||11|0.2|0.03||
 4069365304747|Bio-Olivensnack - Kalamata-Oliven ohne Stein|
@@ -1748,7 +1748,7 @@
 8001505007275|Mielbio Italienischer Kastanienblüten Honig 8001505007275|Rigoni di Asiago
 8001620023723|Zitrone Zero|San Benedetto
 8001630010027|Actimel Play|Actimel|71|2.8|11|1.5||1|1|0.1||
-8001630011307|Fibre" con pro biotico bifidus|Activia|98|3.9|12|3.1|1.5|11|1.9|0.13|125|1000
+8001630011307|Fibre con pro biotico bifidus|Activia|98|3.9|12|3.1|1.5|11|1.9|0.13|125|1000
 8001645013419|Noci di Romagna in guscio|Mister Nut|699|17|5|67|5.9|1.5|6.1|0.06|30|1000
 8001665728171|Pappardelle Mit Ragout Alla Toskana|Rana|113|6.3|16|2.2|0.9|2.5|1.1|0.53|407|407
 8001665729963|Ravioles fondue|Rana|279|11|25|14||4.1|7.4|1.18||
@@ -1933,7 +1933,7 @@
 8594198370219|Kurkumapulver|Swagat
 8594210961579|Zubáč filety s kožou|Metro Chef
 8595072600491|Naturamyl Puding malina|Dr. Oetker
-8595251003051|Syrob Švestka s dužinou|Kitl
+8595251003051|Syrob švestka s dužinou|Kitl
 8595579508139|Velikonoční trináctka|
 8595602530731|Fresh Chicken|Brit
 8595643804075|Eidam 30%|MIIL

@@ -236,7 +236,7 @@
 29011254|Blauer|Zweifelt 2012
 29012534|Habanero Sauce|Flora Gewürze|35|0.5|1.4|1.1||1|0.1|16.2||100
 29029174|Quitte Gelee|Tamara|249|0.1|61|0.1||57|0.1|||
-29041206|Bund-Möhren 750g 1.99€ 1kg 2.65€|
+29041206|Bund-Möhren|
 29059126|Sylter Art|Delikato|188|1.8|11.4|14.6||8.8|1.1|2.49||500
 29061686|Fischgewürz|Portland
 29062966|Mini-Roma-Rispentomaten|Redstar
@@ -817,7 +817,7 @@
 4061457037878|Weizenbrötchen|Goldähren
 4061458002998|Aldi Nord Fleisch ALL Seasons Tk- Gewürze Kräuter 8 Kräuter, fein gehackt Aus|All Seasons|39|4|2.9|0.5||0.9|0.1|0.12||75
 4061458003254|Milde Bohne|Amaroy
-4061458004534|Glas mittel Aldi GUT BIO-Kerne Sonnenblumenkerne, 650g 1.75€ 1kg 2.69€|ALDI GUT BIO-Kerne|643|24|5.8|57|0|2.8|6.4|0.02|30|650
+4061458004534|Glas mittel Aldi GUT BIO-Kerne Sonnenblumenkerne|ALDI GUT BIO-Kerne|643|24|5.8|57|0|2.8|6.4|0.02|30|650
 4061458005302|Konfitüre extra Aprikose|Stute Nahrungsmittelweke|219|0.5|53|0.5||53|0.1|0.01||330
 4061458026550|Krautsalat mit Karotten und Paprika|BBQ|178|1|11|14||9.4|1.3|1.3|150|350
 4061458032438|Chantilly|Milfina|297|2|7|29||7|20|0||250
@@ -871,7 +871,7 @@
 4061464005686|Bio Apfel-Mango|Bio Mamia|53.2|0.32|12.1|0.11|||||190|
 4061464057654|Doraden-Filets|Gourmet Finest Cuisine|120|19|0|4.9||0|2|0.03||380
 4061464107830|Tiramisu|Gourmet Finest Cuisine|233|4.6|30|8.9||20|6.9|0.16||90
-4061464311350|Meine Metzgerei Rind Rinderhack 1kg 9.98€|Aldi Meine Metzgerei Rind|243|18|0.5|19||0.5|8.5|0.13||400
+4061464311350|Meine Metzgerei Rind Rinderhack|Aldi Meine Metzgerei Rind|243|18|0.5|19||0.5|8.5|0.13||400
 4061464329270|Veganer salat||223|5|12|17||9.8|1.4|1.5||150
 4061464559158|Vegane Scheiben auf Basis von Kokosöl|My Vay|281|0|23|21||0|18|2||150
 4061464608566|Grüner Tee Zitrone|Westminster
@@ -1166,7 +1166,7 @@
 4304493265462|Freeway Lemon|Freeway|36|0|8.6|0|0|8.6|0|0.02||330
 4305615280950|Feuerzeug|Stevenson
 4305615632438|Aktiv Riegel (Citrus Quark)|WellMix SPORT|400|12|62|11||43|6.6|0.3||
-4305615677750|Mehl Buchweizenmehl 1kg 3,99€|enerBiO
+4305615677750|Mehl Buchweizenmehl|enerBiO
 4305615827766|Sonnenlotion 50 lsf|Sun Ozon
 4305615860022|BIO Banane in Früchten 100% Saft|Babydream
 4305615860534|Schokotripfen zartbitter|enerBiO
@@ -1829,7 +1829,7 @@
 7894900180022|Refrigerante Ginger Ale Schweppes Lata|Schweppes|18.2|0|4.5|0|||||220|220
 7904340001846|Provitus|Provitus
 8000003066166|Allegra aranciata|Abbondio|53|0|13|0||13|0|0||275
-8000024660022|Edeka Suntat Polenta Maisgrieß 1kg 2.79€|Suntat|340|6.5|74|1||5||1||1000
+8000024660022|Edeka Suntat Polenta Maisgrieß|Suntat|340|6.5|74|1||5||1||1000
 8000070051126|Café grains 100% arabica Bio|Lavazza|1|0.2|0.3|0||0|0|0||500
 8000211998006|Zitronen Maramelade|Andronaco
 8000300399158|Nesquik BOX Merenda|Galbusera|68|3.9|10.1|1.2|0.7|9.8|0.7|0.13||180
@@ -2039,7 +2039,7 @@
 8585002441782|Champignon Cremesuppe|Maggi
 8586014352950|Grilvacie korenie|
 8586020103478|Szynka & Dijon - szynka wędzona, ser edamski, dressing dijon|Tomcio Paluch
-8588000276790|478030 vanilkový cukor CBA|
+8588000276790|Vanilkový cukor CBA|
 8593861484086|Hořčice kremžská|Malva
 8594004862518|Quiverm plus|
 8594006260022|Předměřická mouka pšeničná hrubá|Mlýny J. Voženílek

@@ -1571,7 +1571,7 @@
 5997347543381|Semi di girasole tostati|Mogyi|430|16|2.9|38|6.4|2.2|3.9|0.04||200
 5997381374293|Citromos limonádé|Dr. Oetker|385|0|95|0|0|90|0|0.05|20|
 5997381376341|Expressz gyümölcskence|
-5997603575125|861080 eco 14 cf|
+5997603575125|Eco 14 cf|
 5997664301909|Gyömbér (kandírozott)|Naturfood|352|1.3|86|0.5||59|0.1|0.5|50|100
 5997788149333|Voda|Mizse
 5998003123541|Pick Mîves|
@@ -1610,7 +1610,7 @@
 6663841603157|Blütenhonig|Qualité & Prix
 6901668928085|Crispy Wafers Biscuits|Oreo|517|3.3|63|27.8|||||12|192
 6906785230165|Chinoi|
-6921804700757|16000302 Preserved Black Beans in Chilli Oil|Laoganma|600|11.3|5.1|58.7||2.1|9.3|5.51|20|280
+6921804700757|Preserved Black Beans in Chilli Oil|Laoganma|600|11.3|5.1|58.7||2.1|9.3|5.51|20|280
 6923840701781|Mungobohnen Nudeln|Baixiang|345|11.5|70|1.6||||||1000
 6927073480789|Olive|Barilla|77|1.9|6.2|4.5||4.8|0.5|1.05||
 6939249600341|Glasnudeln|Exotic Food
@@ -1947,10 +1947,10 @@
 8584057007189|Spinaci spaghetteria|Knorr
 8585002438485|Rundvlees bouillon|Maggi
 8586000514645|Smetanový jogurt borůvka|Boni
-8586000920149|402007 rasca celá|
-8586018110549|01987 ikkona heavens door|
+8586000920149|Rasca celá|
+8586018110549|Ikkona heavens door|
 8586020104789|Troj. Wielkonocna|
-8588000061013|233150 čaj priedušky|
+8588000061013|Čaj priedušky|
 8588000282197|Jogurt|Tami
 8588001521493|Krakovany Frankovka červené víno|Château Krakovany
 8592061078613|Gemüsebrühe|Go Bio
@@ -1963,7 +1963,7 @@
 8594159533653|NA-R-ALA Alpha lipoic acid|Amix
 8594403351125|Budvar Can|Budêjovický
 8595028226133|Černý|Chodovar
-8595564524373|137145 kaša ružová čučoriedky|
+8595564524373|Kaša ružová čučoriedky|
 8606003341397|Twist|Pepsi|42|0|10.8|0||10.8|0|0||
 8606006083157|Bla bla|Frikom
 8606015710549|Vanilin šećer|Dr. Oetker

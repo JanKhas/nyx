@@ -1845,19 +1845,19 @@
 85222366|Max Chery|Pepsi|0.6|0|0|0||0|0|0||
 85819870|Jemně perlivá voda|Rajec
 8585002418142|Directo al horno|Maggi
-8585049908446|377060 chipsy paprika CBA|
-8586009416926|361325 čaj trávenie|
+8585049908446|Chipsy paprika CBA|
+8586009416926|Čaj trávenie|
 8588003656414|Sardines in brine with lemon juice|
 8590421051870|Spaghetti|Gustoral
 8590421080030|Mini Filo Rolls with Cheese|World's Market
-8592601117918|JG Pendreky Jahoda|Pedro
+8592601117918|JG Pendreky jahoda|Pedro
 8593893730014|Housenky|JOJO
 8593893777118|Deli|Orion
 8594002311902|Bio Musli|Fit
 8594002834142|Wafelek orzechowy Easy|
 8594003973086|Reghaar|Reghaar
 8594017361886|Bítešská paštika hrubá|Sláma
-8594057149406|Kayensky pepr drceny|Pohoda
+8594057149406|Kayensky pepř drcený|Pohoda
 8594159533790|Anabolic masster|
 8594191470046|Nachmelená Opica Sun APA 12% pivo|
 8594194360030|Kamenická 10|Pivovar Kamenice

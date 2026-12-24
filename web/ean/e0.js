@@ -568,7 +568,7 @@
 4019339631072|Telaviv Tajine Bulgur|Davert|347|14|58|4.5||1.3|0.7|1.6||
 4019736014560|Smoto|Zwergenwiese|218|4.6|6.3|19|2.5|4.6|1.7|0.98||
 4019738170080|Tofu dennis||114|12|0.6|6.7||0.3|1.5||250|
-40198880|Made For Meat Steakhouse Argentina Style 235ml 1.69€ 1l 7.20€|Kühne|105|1.1|23|0.4||18|0.1|2.3||
+40198880|Made For Meat Steakhouse Argentina Style|Kühne|105|1.1|23|0.4||18|0.1|2.3||
 4020500922080|Heringsfilet|Appel|243|12.3|5.7|18.8||1.7|4.2|1.36||200
 4020902531552|Olivenmix 5 Fach sortiert|Gusto Amore
 4020902548192|Antipasta Schaf-und Ziegenmilchkäse mit Kräutern|Palatum Feinkost
@@ -674,7 +674,7 @@
 4053736767200|Chrunchy Chicken Burger Patties Classic||175|14|15.8|6.1||2.2|1|1.47||300
 4054297000928|Bio-Kartoffel-Suppe|LindenGut
 4054700430304|Buttermilch-Dessert Verschiedene Sorten|FrieslandCampina|105|2.9|15|3.7||12|2.6|0.1||125
-40555232|Aldi Bihophar Blütenhonig-Spezialität Gelée Royale -33% 4.99€ UVP 7.49€|ALDI BIHOPHAR Blütenh|340|0.8|84|0.5|0.01|83|0.1|0.01||500
+40555232|Aldi Bihophar Blütenhonig-Spezialität Gelée Royale -33%|ALDI BIHOPHAR Blütenh|340|0.8|84|0.5|0.01|83|0.1|0.01||500
 4056480324064|Chips de sarrasin au sel de Guérande|Saveurs de nos Régions|567|8.9|45|38|4.6|0.6|3.1|1.1||100
 4056489023968|Tomato ketchup|Lidl|109|0.7|25.2|0.3|1.4|22.2|0.1|1.7|15|
 4056489046752|Tortilla wraps|Lidl|312|8.4|53.1|6.7||2.8|2.9|0.93||
@@ -845,7 +845,7 @@
 4068134128096|Bio Mini-Riegel Pfirsich-Aronia mit Keksstücken|Babydream
 4068134163424|Protein linsen crunchy|enerBiO
 4068262050016|Fromage blanc nature 0% MG||47|8|3.5|0.5|0|3.5|0.1|0.1||1000
-4068264024800|Aldi Nord bio Bio-Dattel-Süße 250-ml-Spender 100-ml-Preis 0,96€ 1 l 2,39€|Aldi Bio
+4068264024800|Aldi Nord bio Bio-Dattel-Süße 250-ml-Spender 100-ml-Preis|Aldi Bio
 4068706075360|Lachsfilet bio|
 4068706082016|Vitaminwasser Limette-Litschi|Quellbrunn|17|0|3.9|0||||||
 4068706404320|Kokosmilch|Aldi Bio|118|1|1.3|12||1.2|11|0.02||200
@@ -953,7 +953,7 @@
 4260007248096|Karottensalat nach koreanischer Art scharf||76|1|12|3.2||7.3|0.3|1.68||
 4260007460832|Weiherer Keller-Märzen|
 4260019320032|Italiano Tofu|Lord of Tofu|169|13.3|3.7|11.1||3.3|2.6|1.78||160
-4260025651168|Holunder-Apfel Fruchtaufstrich 210g 4,95 € Inhalt: 0.21 kg 23,57 €|Früchtemeer Konfitürenmanufaktur
+4260025651168|Holunder-Apfel Fruchtaufstrich|Früchtemeer Konfitürenmanufaktur
 4260040174048|Natur Hurtig Himalaya Kräutersalz|
 4260041141728|Rhabarberschirle|Möbus|34.9|0.5|8|0.1||7.6|0.05|0.05|330|
 4260056470240|Makkaroni|Altmühltaler|381|16.6|68.2|4|2.8|1.1|1.3|0.38||500
@@ -1585,7 +1585,7 @@
 7315120004832|Långlur IKEA Apple Juice|IKEA|45|0|10|0.25|1|9|0|0|200|
 7315122034400|Kafferep|IKEA|458|5.7|72|16|0|34|7.5|1|170|170
 7315122106848|Kafferep Cinnamon buns|IKEA|309|5.7|49|9.6||17|5.1|0.34||
-7315122235104|Getränk Vintersaga Mulled RED Wine alk. 12% vol. 750 ml 1 l Einwegpfand 0,25€|IKEA
+7315122235104|Getränk Vintersaga Mulled RED Wine alk. 12% vol. 750 ml 1 l Einwegpfand|IKEA
 7337887498464|Bio Vielblütenhonig||306|0.4|75|0.5||75|0.1|||
 7340001805536|Cookies & Cream Protein Bar|Barebells|345.5|36.4|38.2|11.6|||||55|55
 7340001806304|Raspberry Cream Protein Bar|Barebells|369.1|36.4|30.9|14.4|3.8|2.7|6.9|0.21|55|55
@@ -1920,8 +1920,8 @@
 8480012040928|Caldo de carne|Ifa
 84851680|Crunch|Nestlé
 85336544|Hipro|Danone|59|8.3|5.4|0.5||5.2|0.3|0.17||
-8586005101024|Chia kasa - brusnice a kesu oriesky|Bercoff
-8586009410016|233026 čaj jablko škorica|
+8586005101024|Chia kasa - brusnice a kešu oriesky|Bercoff
+8586009410016|Čaj jablko škorica|
 8588003371744|Ječné kroupy střední|Gold Plus
 8593837232864|Vegeta|Vitana
 8594000873952|Moravská švestka|R. Jelínek
@@ -2131,7 +2131,7 @@
 9400556015328|Tomato & Onion Sausages|Maggi
 9414202008800|Hydrate Square Bottle 725ml 1 Each|Sistema
 9416470242016|Pâte à tartiner aux noisettes et au cacao|Nutella|533|6.3|57.5|30.9|3|56.3|10.6|||750
-9556001127648|16000171 maggi ayam cube|Maggi
+9556001127648|Maggi ayam cube|Maggi
 9556001227744|Cerelac|Nestlé|408|12|68|9.5||50|8|||
 96187616|Electrolyte Sports Drink Caffeine Hit|
 9714723654624|Energie Riegel|Concept+ kaufland|396|9.6|65|11||||||

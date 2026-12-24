@@ -222,7 +222,7 @@
 29014859|Lachgummi shakies|Nimm2|327.7|5.8|75|9.2||49.9|0.2|0.26||225
 29015115|Thunfisch Röllchen|
 29016907|Sandwich-Scheiben|Lisani|335|20|3|27||3|18|2.9||175
-29040971|Aldi Pilze Kulturchampignons weiss Kl.1 400g Schale 1.99€ 1kg 4.98€|Natur Lieblinge|28|2.6|3.2|0.36|1|2.5||0.1||400
+29040971|Aldi Pilze Kulturchampignons weiss Kl.1 400g Schale|Natur Lieblinge|28|2.6|3.2|0.36|1|2.5||0.1||400
 29043019|Champignons in Scheiben, 1. Wahl|King's Crown|17|2.3|0.1|0.5||0.1|0.3|0.63||170
 29064267|Geflügelwurst|Güldenhof|209.5|14.3|0.5|16.7|0|0.5|4.2|2|25|400
 29065035|Speisequark|Milfina|139|9.3|3.5|9.8||3.5||||250
@@ -647,7 +647,7 @@
 4047247515979|Mango Nektar|Rio d'Oro|48|0.5|11|0.5||11|0.1|0.01||1000
 4047247570763|Saletti|Landbeck|491|25|1|43||1|21||25|
 4047247720779|Kaffee Bio Fairtrade|Barissimo (aldi)
-4047247868747|Aldi Sweetland Eukalbonbons Halsbonbons Menthol 0.79€ 200-g-Packung 1kg 3.95€|
+4047247868747|Aldi Sweetland Eukalbonbons Halsbonbons Menthol|
 4047329257803|Frühstücksschinken|Radebergs|227|22|0.9|15||0.5|8.5|4.3||
 4047777211723|MF chunky trainies medium|
 4047777260363|Premiere wołowina Kurczak|
@@ -1547,7 +1547,7 @@
 5999862232139|Fannizero magic pasta tarhonya||80|3|2.9|1.8|19.8|0.1|0.5|0.25|200|
 5999886783051|Kacsa és liba ínyenc zsír|PrimFet|894.4|0|0|99|0|0|32|0||200
 5999887088971|Ostya Kakaós|Lissé|546|3.6|50|36|3.3|0.03|18|0.14||
-5999887215179|08601 mad scientist dpuble svart|
+5999887215179|Mad scientist dpuble svart|
 6001428000331|Ital Pizza|Dr. Oetker|240|11.6|27|9.2||2.4|5.7|0.45||
 6006507005771|Madaras Curry|Cape Herb & Spice
 6009544977995|Pure Protein 4-in-1 Vanilla Caramel|USN|376.4|71.4|14.3|2.5|3.6|12.5|1.8|1.09|28|
@@ -1751,7 +1751,7 @@
 8004395000395|Pennello da Barba|Proraso
 8004610101067|Vanille|Elah|100|3.4|18.2|1.5||17|0.9|0.22||70
 8004767003979|Ungherese|Levoni|407|23|0|35|0|0|15|3.9||80
-8005299001419|Pasta-Fatti bene - 3,02€/13.7.22|Fatti Bene - GVS|280|8.8|58|1.2|0.5|1.7|0.1|0.01||500
+8005299001419|Pasta-Fatti bene -|Fatti Bene - GVS|280|8.8|58|1.2|0.5|1.7|0.1|0.01||500
 8005369000779|Amarone Della Valpolicella 2013|
 8005369001547|Wein|
 8006063901515|Amaretto|
@@ -1893,7 +1893,7 @@
 8480000635211|Calzone de pollo a la barbacoa|Hacendado|253|10.1|35.5|7.8||2.3|2.5|1.5||
 8480000809803|Tsatsiki a base de yogur griego|Hacendado|196|3.7|4.5|18.4|1.4|3|7.3|0||220
 8585002444363|Bouillon Italiaans|Maggi
-8586011415115|407085 korenie čierne celé|
+8586011415115|Korenie čierne celé|
 8588006998603|LR: Super 150V H-towels ZZ - Lapiniai rankšluosčiai - Europapier|
 8590345420875|Salát s červenou řepou a ovčím sýrem|
 8590421050187|Cukr skořicový|Albert

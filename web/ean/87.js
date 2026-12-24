@@ -1311,7 +1311,7 @@
 5000157078919|Yellow Mustard|Heinz|118|5.4|9.3|5||5.3|0.3|2.4||940
 5000159030151|Mega Zylinder|Maltesers
 5000159455367|Snickers Super|Snickers|496.8|7.8|58|26||51.2|10.1|0.22|47.5|
-5000223449735|Wundnahtstreifen - Leukostrip S 8,95€ 5000223449735 Hersteller: smith&nephew|Smith&nephew
+5000223449735|Wundnahtstreifen - Leukostrip S|Smith&nephew
 5000254021511|White Chocolate Created For Bakers|Dr. Oetker|563|8.5|54|35||54|15|0.19||
 5000299226759|The Master Distillers Reserve|Glenlivet
 5000436144007|Arborio risotto rice|Tesco|346.7|7.5|76.3|1.2|1|0.4|0.27|0.1|75|500
@@ -1970,7 +1970,7 @@
 8480000825735|Magdalenas rellenas|Hacendado|415|4.6|45|24|1.5|28|3.2|0.61|35|420
 8480000877703|Patas de pulpo cocido|Hacendado|75|17|0|0.8||0|0.2|0.55||250
 8586000986503|7 Desperados|
-8586004534151|361084 čaj menopauza|
+8586004534151|Čaj menopauza|
 8586005101703|Ovsena kasa - jahody|Bercoff
 8588006659207|Koliba chlieb kváskový|Mravec a synovia
 8588008942215|Kysané zelí ve slaném nálevu|

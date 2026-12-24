@@ -665,7 +665,7 @@
 4041384000039|Kartoffelsalat|Detershofer|143|1.5|13|10||3.3|8|1.48||
 4044019751207|Kokosmilch||220|1.7|3.4|22|0.5|2|22|0.01||
 4045357000743|Indian Curry|Brunch|212|3.7|11|17||8.1|12|1|20|200
-4045800213287|Fleischsalat Brotaufstrich Aus der Kühlung 1.99€ 250g Becher 1kg 7.96€|Feinkost Popp|325|3.8|7.4|30.9||5.9|5.1|1.48||250
+4045800213287|Fleischsalat Brotaufstrich Aus der Kühlung|Feinkost Popp|325|3.8|7.4|30.9||5.9|5.1|1.48||250
 4045800567335|Garnelensalat in Knoblauchsauce|Popp|417|7.1|2.8|41.6||2.3|3.6|1.45||
 4045800750119|Fleischsalat|Bon Apetit|313|4.4|9|28.5||6.2|4.9|1.6||400
 4045851055911|Onigiri Hähnchen pozu styple||135|4.8|26|0.7||8.6|0.1|1.8||
@@ -1099,7 +1099,7 @@
 4306205253927|Bio Gemüse-Mix|Biogreno|56|2.5|9.7|0.5||3.9|0.3|0.1||
 4306205878823|Fruchtcocktail|Hoffut
 4311501041703|Pfirsich Maracuja Joghurt|Gut und Gustig|98|3.4|12.5|3.8||12|2.6|0||1000
-4311501057063|Herzogin-Kroketten 750g 1.69€ 1kg 2.25€ Gtin 4311501057063|EDEKA hayunga Genussmomente|214|2.5|25|11||6|1.1|1.08||750
+4311501057063|Herzogin-Kroketten|EDEKA hayunga Genussmomente|214|2.5|25|11||6|1.1|1.08||750
 4311501107751|Lachsfilet Mit Cajun Marinade|Edeka Genussmomente|234|16.5|2.7|17.3||0.6|2.3|0.44|125|
 4311501111079|Hähnchenunterkeule|Gut und Gübstig|135|18.3|2|6||||||
 4311501134375|Hähnchen-Ministeaks|
@@ -1154,7 +1154,7 @@
 4335619215399|Milk & Hazelnut Spread|Mr Choc|578|9|46.9|39.1|0.8|45.7|10.3|0.29||
 4335619216167|Puten Minutensteaks, Joghurt-Kräuter|Grillmeister|107|18.8|1.3|2.9|0.2|0.9|1.1|4.75||
 4335619250215|Mix Apéritif Croquant|Alesto|633|22|13.6|53|6.7|5.1|7.5|0.45|30|200
-4335619266599|Rote Paprikaschoten 250g 2.99€ 1kg 11.96€|Lidl Chef Select|192|2.6|8.8|16.1|0.8|2.5|7.5|2||250
+4335619266599|Rote Paprikaschoten|Lidl Chef Select|192|2.6|8.8|16.1|0.8|2.5|7.5|2||250
 4335619268647|Onigiri mit Hähnchen und Teriyaki|Chef Select|140|6.3|23.4|2.2|0.8|8.2|0.3|||
 4335619269927|Fehércsokoládés szaloncukor kardamom és erdei gyümölcs|Deluxe Lidl|451|4.3|47.2|27.2|0.2|45.9|17.1|0.02|11.5|
 4335619272743|Pork Loin steaks|Lidl|176|17.6|1.3|11.2||||||
@@ -1519,7 +1519,7 @@
 5997264102951|Indian Tonic|Schweppes|19.5|0|4.4|0||4.4||0.03|200|
 5997347540007|Orzeszki|
 5997347540519|Mogyi bacon ízű popcorn||426|8.5|43|22|11|0.8|10||80|
-5997603563047|812206 eco 23 J|
+5997603563047|Eco 23 J|
 5998003163943|Szalametti Paprikás Szalámi|Pick|455|21|0.5|41||0.5|17|3.8|70|70
 5998094543143|Letscho|Rege
 5998304297255|Rohelised herned|Globus
@@ -1870,12 +1870,12 @@
 8480010204711|Bebida de almendra|Eroski|22|1|0.4|1.8|0.2|0.3|0.2|0.12|200|
 8585015406631|Apples Pink Lady|Apple and Pear
 8586001012263|Baked & marinated tofu for pan-frying|
-8586017711655|401697 Gazdovská zmes bravčové|
+8586017711655|Gazdovská zmes bravčové|
 8588000373031|Sonnenblumenöl|
-8588001128487|137510 tyčinka farebné hamky|
-8588009050919|137305 krúžky cibuľa Gazdovske|
-8590376024103|Lezak|
-8593837254439|401405 Pyramidki|
+8588001128487|Tyčinka farebné hamky|
+8588009050919|Krúžky cibuľa Gazdovske|
+8590376024103|Ležák|
+8593837254439|Pyramidki|
 8594006825511|Prolinie jemně perlivá limetka bez cukru|Poděbradka
 8594025576487|Flapjack|Drogerie Markt
 8594178551591|Noohide stick with tuna|

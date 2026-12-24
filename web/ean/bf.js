@@ -362,7 +362,7 @@
 4001744045759|Bar Royal Lychee|Bar Royal
 4001744071871|Rose Sekt|
 4001757017279|Crunchy nut|Weinrich|572|3.3|55.3|36.9||45.2|17.7|0.01||1000
-4001954000319|Aldi Käse Kerrygold Frisch & Cremig Gurke & Minze 150g 1,29€ 1kg 8,60€ Gtin|Kerrygold|236|4|3|23.1|3|2.7|14.6|1.2||150
+4001954000319|Aldi Käse Kerrygold Frisch & Cremig Gurke & Minze|Kerrygold|236|4|3|23.1|3|2.7|14.6|1.2||150
 4001956400063|Feine Leberwurst mit Kalbfleisch|Wiltmann|395|13|2|37|0|2|15|1.8||125
 4001956401343|Leber-Pastete mit Entenleber|Wiltmann|283|14|4.5|23||4.5|9|2.3||100
 4001956451263|Hähnchenbrust Mit Papaya In Aspik|Willmann|123|19|9|1||9||2.46|50|
@@ -888,7 +888,7 @@
 4250072807359|Curry|
 4250233015999|Schnittlauch, gehackt|Frula's Frisch Frucht|12.7|0|1.6|0.7|3.2|1.6|0.09|0.01||200
 4250239100095|Gurken Kaukasus art|Kozatchok
-4250239119295|Heringsfiletstücke in ÖI -  pod wodotschku|YPA!
+4250239119295|Heringsfiletstücke in ÖI - pod wodotschku|YPA!
 4250258010047|Amarena|Gelato
 4250262709951|Schlachtkraut von Spreewald Prinzessin|Sauerkraut
 4250274403007|Thüringer Rostbratwurst mit Sauerkraut &Kartoffeln||115|7.4|6.3|6.7||2.5|2.4|1.6||
@@ -1081,7 +1081,7 @@
 4311501424575|Vaseline|Elkos
 4311501702079|Gratinkäse||373|26|2|29||0.1|20|1.5||
 4311527046591|Kartoffeln|
-4311527631551|Salat Mini Romanasalat Knackig & Herzhaft 2er-Packung 1x 2 St. 2.22€|Edeka Salat
+4311527631551|Salat Mini Romanasalat Knackig & Herzhaft 2er-Packung 1x 2 St.|Edeka Salat
 4311532394175|Heidelbeeren|
 4311532422847|Zwiebeln|Edeka Heimatliebe
 4311596606399|Langkorn spitzenreiss||347|7.5|76|1.2||0.5|0.5|||25000
@@ -1467,7 +1467,7 @@
 5908230515903|Parówki Premium z fileta z kurczaka|Tarczyński|242|13|4.3|19||0.9|6.5|2.07|180|180
 5908230541759|Parówki Light|Tarczyński|223|16|1.3|17||1.1|9.4|2.07||
 5908239792831|Krokiety z serem i szpinakiem|Smak|168|7.2|22|5.6|1.1|0.8|1.3|1||
-5908252864959|10591 pinta kwas epsi|
+5908252864959|Pinta kwas epsi|
 5909000571839|Herbata harmony|
 59401919|Jerky Teriyaki|Beyond Meat|300|33.3|33.3|6.7||16.7|1.7|3.75||
 5941000035775|Chipsuri din cartofi cu sare|Lay's|526.7|6.7|50|31.7|4.7|2.3|2.3|1.08|30|
@@ -1496,7 +1496,7 @@
 5997403110847|Szamóca extradzsem|Pacific|163|0.5|38|0.5||37|0|0.01||
 5997524700095|Vaníliás édes keksz|Avena GoFit|435|8.2|57.3|22.9|5.2|15.5|9.5|0.21||175
 5997536141503|Danette csokoládéízű puding|Danone
-5997603575231|861134 econatural 14 cf|
+5997603575231|Econatural 14 cf|
 5997664300223|Tropi Mix|Naturfood|345|0.5|85|0.5||75|0.1|0.14||
 5998003100863|Nosztalgia Párizsi|Pick|244|11|0.5|22||0|9|0.01||
 5998003150783|Šunka|Herz|103|19|1|2.5||0.7|1|6.25||
@@ -1891,7 +1891,7 @@
 8584004303807|Perník švestka|Coop
 8586000542143|Zoborské sýtené biele|Víno Nitra
 8586008101311|Diabeta Vafliai|Diabeta
-8586009415615|367060 káva dekofeinovana|
+8586009415615|Káva dekofeinovana|
 8586017717183|Bobkový list|Gustito
 8588004338111|Good Night|Good Night Drink
 8590311107519|Wassereis|
@@ -1903,13 +1903,13 @@
 8594010670015|Babické listové těsto|Šetra
 8594012795839|Kukuřičky v sladkokyselém nálevu|Giana
 8594015025087|Poličan|Múúú Písek
-8594191470015|Nachmelená Opice Ležák 11% pivo|
+8594191470015|Nachmelená Opice ležák 11% pivo|
 8594196635839|Konjak Nudeln Hair|
-8594205291711|Janek Chocolate Bílá čokoláda|Janek Chocolate
+8594205291711|Janek Chocolate bílá čokoláda|Janek Chocolate
 8595011147711|Šumák Hořčík + B6, B12 a biotin|Maxi Vita
 8595199901631|Gnocchi di patate gluten free|
 8595229490111|Musli Hazelnut|
-8595610503871|Poctivé Párky Debrecínské|Kostelecké uzeniny
+8595610503871|Poctivé párky Debrecínské|Kostelecké uzeniny
 8600498171071|Tlyn|
 8606006110655|Natron|Aroma
 8606018617791|Galaxy Melon|Familia|259.9|2.9|38|10.8|||||68.5|

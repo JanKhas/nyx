@@ -839,7 +839,7 @@
 4061458131636|Honig Macadamia|Gourmet Finest Cuisine|706|7|15.5|66.6||15.1|11.1|0.53||150
 4061458132916|Edle Trüffel - Butter-Sahne|Wintertraum|500|4.8|56.1|28||49.2|17|0.16|12.5|125
 4061458182324|Bbg Grill Lachs|
-4061458228404|Germknödel Germknödel mit Heidelbeerfüllung 410g Aus der Tiefkühlung 2.99€|Aldi Alpenschmaus
+4061458228404|Germknödel Germknödel mit Heidelbeerfüllung 410g Aus der Tiefkühlung|Aldi Alpenschmaus
 4061458277556|Ricotta-Mousse mit dunkler Schokolade & Schokoflocken|Gourmet Finest Cuisine|277|4.6|22|19||18|13|0.14||100
 4061459242676|Flor de Unx - Rosado Saignée Navarra D.O|Bodega San Martín
 4061459497908|Tomato Ketchup 50% less salt and sugar|Bramwells|61|2|12|0.2|1.6|9.5|0|0.78|15|520
@@ -857,7 +857,7 @@
 4061461695156|Rote beete salat|
 4061461716660|Schwäbische Spätzle|Landfreude|372|15|68|3.6||3|1.2|0.1||500
 4061461895860|Karotten Saft|Rio d'Oro|31|0.8|6|0.5||6|0.1||250|
-4061461968052|Aldi King's Crown Tomaten gehackt 400g 0.59€ 1kg 1.48€|King's Crown|20|1.3|3.3|0.5|1.1|3|0.1|0.05|400|400
+4061461968052|Aldi King's Crown Tomaten gehackt|King's Crown|20|1.3|3.3|0.5|1.1|3|0.1|0.05|400|400
 4061461973940|Pomodoro doppio concentrato||85|5.1|14|0.3|0|14|0|0.2||
 4061462156212|Glühwein|Hauser Weinimport
 4061462405044|Cashewnüsse||612|22|21|47||7.5|8.8|0.03||250
@@ -908,7 +908,7 @@
 4068261085620|2 Stokbroden Baguettes|Déllipain|258|9|47|2.6|5.2|2.3|0.61|1|180|
 40685236|Pflaumen|Stollenwerk
 4068706127540|Crema d'Italia Cherrytomate||416|1.9|9.9|39.8|3.1|9.6|3.7|2.6||200
-4068706756788|Bio-Kräutertopf Basilikum XL Topf 1.59€ 1StGTIN 4068706756788|Aldi Bio Kräuter|283|0.7|15.8|22.8||3.6|15.8|1.23||
+4068706756788|Bio-Kräutertopf Basilikum XL Topf|Aldi Bio Kräuter|283|0.7|15.8|22.8||3.6|15.8|1.23||
 4068706805172|Erbsen und Möhren|All Seasons|45|2.7|4.2|0.7|5.5|0.9|0.1|0.27||
 4068706836916|Salami|
 4069365037492|Eierschwammerl|
@@ -1926,9 +1926,9 @@
 8500742790068|Hide + Seek - imperial|Jet Lag: The Game
 8584126853556|Vianočka grahamová|Penam
 8585002439604|Caldo de carne|Maggi
-8586011890356|445200 prášok kakaový instant|
-8586014352820|400703 muškátový kvet|
-8586022779572|Elit salam triunghi|
+8586011890356|Prášok kakaový instant|
+8586014352820|Muškátový kvet|
+8586022779572|Elit salám triunghi|
 8588004887220|Hydinová paštéta|
 8588009301172|Butterkekse|
 8590421339572|Salsa Mild|Albert

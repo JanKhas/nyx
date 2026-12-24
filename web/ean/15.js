@@ -674,7 +674,7 @@
 4046305140245|Hähnchen gescchnetzelts. Fleisch frisch|Brandenburg. Rewe
 40466453|Frühlings Streich|Milram|105|3.4|2.2|8.9||0.2|7.9|1.18||155
 4047247018517|Matjessalat|Almare Seafood|276|8.1|2.6|26||1.6|3.4|2.5||200
-4047247022101|Grüne Jalapeños (|Bienvenido Mexico!|30|0.9|2.9|0.5||2.8|0.1|4.3||330
+4047247022101|Grüne Jalapeños|Bienvenido Mexico!|30|0.9|2.9|0.5||2.8|0.1|4.3||330
 4047247067157|Roter Mehrfruchtsaft|Rio d'Oro|68|0.6|15|0.5||13|0.1|0.01||
 4047247121941|Straußen Steak|Gourmet|124|26|1|1.6||||||
 4047247221269|Käsesuppe|La Finesse|95|3|3.2|7.7||1.3|3.7|1.2||800
@@ -873,7 +873,7 @@
 4068134169877|Fruchtmix gefriergetrocknet|enerBiO
 4068262061333|Confiture Extra myrtilles||224|0.5|53|0.5|2.5|53|0.1|0.01||370
 4068428038933|Mayonnaise|
-4068706468117|Ziegenfrischkäse im Speckmantel Hergestellt in Frankreich 2.79€ 4x30-g-Packung|Aldi Käse Roi DE Trefle
+4068706468117|Ziegenfrischkäse im Speckmantel Hergestellt in Frankreich|Aldi Käse Roi DE Trefle
 4068706739989|Lachsfiletportionen, Mediterrane Kräuter, mit Haut, gewürzt|BBQ Aldi|220|19.4|1.1|15.3||0.7|2.2|0.9||
 4068706924309|Mohnstreuselkuchen|Findest Bakery
 4069365427989|Baumkuchen-Spitzen Vollmilchschokolade|Feinbäckerei Otten|494|6.3|54.2|28|1.4|44.4|17.6|0.27||150
@@ -1536,7 +1536,7 @@
 5908308911637|Wieprzowiner|Szamamm - Żabka|208|13|22|6.7|2|7.8|2.9|1.57|164|
 5909000775701|Pierniki w czekoladzie|Dessimo|367|7.6|70|7.1||33|3.8|0.38||
 5941065016085|Iaurt baut 1.8% capsuni|Napolact
-5941194000917|098116 Brezel crackers mix|Croco|476|8.8|64|19.9|2.6|3.9|13|2.46||500
+5941194000917|Brezel crackers mix|Croco|476|8.8|64|19.9|2.6|3.9|13|2.46||500
 5941300013077|Boromir|Boromir|413|7|49|21||24|10|0.63||
 5941486011669|Mustar cu hrean|Bunătăți de la Bunica|105|4.6|9.6|5.4||4.3|0.3|3||300
 5941516000021|Senf|Rumänien
@@ -1730,7 +1730,7 @@
 8000300409109|Biscotto classico|MiO|442|6.7|72.2|13||17|8|||
 8000300411669|Christmas Break|KitKat|535|6.2|55.9|31|2.8|50.1|17.2|0.24|11|55
 8000380140565|Loaker Quadratini Cappucino|Loacker|514|8.8|59|27||28|22|0.48||110
-8000500249109|The Simpsons - Marge" Big Pack|Tic Tac|393|0.1|94.6|0.5||90.8|0.5|0.01||
+8000500249109|The Simpsons - Marge Big Pack|Tic Tac|393|0.1|94.6|0.5||90.8|0.5|0.01||
 8000500269589|Nutella biscuits|Ferrero|515|8|63.5|24.7|0|35.9|9.9|0.6||
 8000500349205|Bio the nero limone|Ferrero|31|0|7.7|0||7.7|0|0||
 8000500350997|Kinder mix|Kinder|566|8.7|53.5|35||53.3|22.6|||

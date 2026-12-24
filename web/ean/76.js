@@ -1383,7 +1383,7 @@
 5290009010550|Tuna al Naturale|Rio Mare|101|24|0|0.5|0|0|0.2|1.1|160|160
 53003126|Barres granola sirop d erable|Crownfield|461|8.7|63.6|17.7|6.4|21.3|1.9|0.28||252
 5310089002358|Bubble Gum Kaugummi|Bubble Gum
-5310264001398|377056 Fripsy Käse|
+5310264001398|Fripsy Käse|
 5319991400054|24 carat|
 5390887215990|Kaffee 80% Arabica, 20% robuster|Dreielf
 5391532124278|Chocolate Brownie Flavour Vitamin & Protein Bar|Fulfil|338.2|34.4|35.2|11.4|4.6|2|5.9|0.23||
@@ -1960,7 +1960,7 @@
 8586011332726|Bloody orange|Semtex
 8586028129142|Nut Butter Topping|GymBeam
 8588005368438|Zabíjačková paštéta|Beef House
-8588008809334|Ube prasok|
+8588008809334|Ube prášok|
 8588009747574|Women's Protein Double Chocolate|Voxberg
 8590421014646|Mandle blanšírované|Albert
 8590421620854|AH Koffieroom cups|Albert Heijn
@@ -1968,7 +1968,7 @@
 8594004173942|Grüner Tee Sencha|K-Bio
 8594009922422|Krussovice Bier Alkohol Royal Premium Pils|Imperial CSR
 8594053490038|Bakalár Premium Lager|
-8594192220022|Rajčata Nelinka z farmy Velké Němčice|Čerstvě utrženo
+8594192220022|Rajčata Nelinka z farmy velké Němčice|Čerstvě utrženo
 8595003411318|Caesar dressing krémový|Spak
 8595008730742|Francouzská omáčka|Boneco
 8595019626614|Kočičí jazýčky Kocourek Mikeš|Carla

@@ -338,7 +338,7 @@
 3392590206175|Pâte brisée||374|6.3|43|18||0.7|12|1.1||
 3413171111647|Haut-Rian FR|Grand Vin de Bordeaux
 3415583402719|Macadamia nut brittle|Häagen-Dazs
-3415587401183|13000786 Salted Caramel Ice Cream|Häagen-Dazs|298.8|4.1|24.2|20.5|1.2|22.2|13.5|0.37|80|
+3415587401183|Salted Caramel Ice Cream|Häagen-Dazs|298.8|4.1|24.2|20.5|1.2|22.2|13.5|0.37|80|
 34287583|Coca cola|Coca-Cola
 3445020003551|Huile de lin France, vierge|Bio Planete|828|0|0|92||0|10|0||250
 3456774797535|Le Paris Brest - Praliné|Mamie Nova|306|4.7|35.4|14.6|2.4|13.9|11.3|0.37|90|180
@@ -400,7 +400,7 @@
 4000246096863|Salami Sticks Classic|Farmländer|505|33|1|41||0.5|18|5||100
 4000246097631|Salami Sticks|Marten|505|33|1|41||0.4|18|5||300
 4000345072607|Klare Gemüsebrühe|Cenovis|5|0.1|1.1|0|0.1|0.1|0|0.2||
-4000398255071|Edeka Dorfmühle Oberschwäbische Land-Nudeln Dinkel Hörnchen 500g 1.99€ 1kg 4.98€|Dorfmühle|347|12.4|65.3|2.5|5.7|0.75|0.55|0||500
+4000398255071|Edeka Dorfmühle Oberschwäbische Land-Nudeln Dinkel Hörnchen|Dorfmühle|347|12.4|65.3|2.5|5.7|0.75|0.55|0||500
 4000486003423|Emsland Feuer Minze|Heydt
 4000515001055|Meerrettich, Bayerischer|Schamel|213|1.7|8.5|18||5.9|1.4|0.32||
 4000521027551|Zimt Kakao Glasur|
@@ -830,7 +830,7 @@
 4061459656671|Einmalhandschuhe|Opti Home
 4061459687903|Restaurant Style Mediterranean Dressing|Tuscan Garden|333.3|0|10|33.3|0|6.7|5|4.25|30|30
 4061459965919|Golden Syrup|The Pantry|320|0.3|79|0|0|79|0|0.67|15|750
-4061461162719|Aldi Käse Meine Käsetheke Bayerischer Alpenweichkäse Würzig & cremig 3.49€|Meine Käsetheke|367|16.7|0|33.4|0|0|21.7|1.57|350|350
+4061461162719|Aldi Käse Meine Käsetheke Bayerischer Alpenweichkäse Würzig & cremig|Meine Käsetheke|367|16.7|0|33.4|0|0|21.7|1.57|350|350
 4061461182687|Bacon-Streifen|Gut drei Eichen|301|18|1|25||1|10|2.46|125|
 4061461356255|Flavours Erdbeer-Aprikose 4er-Pack|Flying Power
 4061461390303|Gulaschsuppe|Primana|79|3.8|7.9|3.6||0.9|1|1||400
@@ -892,11 +892,11 @@
 4068261022687|Water rolls vanille|Gala|487|4.9|76|18|0.6|52|8.8|0.14|400|
 4068261045983|Sensation mini||340|3.7|34.3|21.1|1.4|31.4|15.1|0.64|35|
 4068428016351|Hagelslag||447|2|81.8|11.8|2.7|80.5|6.8|0.03|10|
-4068706089183|Meine Metzgerei Pute Fair & Gut Frisches Putengeschnetzeltes 750g 5.99€|ALDI MEINE METZGEREI Pute Fair & Gut|110|23|0|2|||0.8|||1000
+4068706089183|Meine Metzgerei Pute Fair & Gut Frisches Putengeschnetzeltes|ALDI MEINE METZGEREI Pute Fair & Gut|110|23|0|2|||0.8|||1000
 4068706195679|Erbsen und Möhre|King's Crown|47|2.8|6.3|0.3|4.1|1.6|0.1|0.37||400
 4068706498015|Tasty Noodles|Green Garden
 4068706546143|Vital&Fit Brötchen|Goldähren|262|9.1|41.6|5.2|6.1|3.2||1.06|90|540
-4068706768095|Bio-Kräutertopf Basilikum XL Topf 1.99€ 1StGTIN 4068706768095|Aldi Bio Kräuter
+4068706768095|Bio-Kräutertopf Basilikum XL Topf|Aldi Bio Kräuter
 4068706903519|Cornichons|
 4069365385951|Bio Mehrfruchtpüree Apfel-Pfirsich-Aprikose-Ananas|Bio Mamia|55|0.6|11|0.5||||||
 4069365461471|Klamotten Oliven|BBQ|195|1.4|0.8|20|2.9|0.1||3.84||
@@ -1992,7 +1992,7 @@
 8595002110175|Tvarohová svačinka banán mrkev jablko|Hami
 8595005803487|Vitamin C|PROM-IN Athletic
 8595139773663|Paštika staročeská bůčková|Hamé
-8595564506591|Active Grahamové krehké plátky|Bona Vita
+8595564506591|Active grahamové krehké plátky|Bona Vita
 8595602527199|Carnilove|
 8595680003295|Pečený bok|Řezníkův talíř
 8606011890399|Rubella spicy humus 0399|Ribella|228|6|6.6|19|5.4|2|2|1||200

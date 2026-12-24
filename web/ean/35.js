@@ -1140,7 +1140,7 @@
 4305615619637|A-z depot multivitamin mineral|Althapharma
 4305615680309|Lebensmittel Mottenfalle|Rubin
 4305615751221|Schokoladenpudding|Genuss Plus|77|3.1|11.7|1.7||8.3|1.2|||400
-4305615780917|Porridge Basis Bioland 500g 2,89€ 1kg 5.78€|Rossmann Ener Bio|386|14|55|9.8|11|1.3|1.5|0.01||500
+4305615780917|Porridge Basis Bioland|Rossmann Ener Bio|386|14|55|9.8|11|1.3|1.5|0.01||500
 4305615901237|Actischmelz Zahncreme|Prokudent
 4305615924021|Wattepads maxi|
 4305615975733|Curry Chilli Sauce|enerBiO
@@ -1632,7 +1632,7 @@
 6971835851317|Sushi Viinietikka|Miyata|126|0|31.6|0||28.9|0|||500
 6973245732149|Liuzhou Style rice noodles|
 7053610001205|Mostrada Romanola|Luvirie|196|0.4|51|0|0|47|0|0.01||
-7066307414837|dm Protein Drink|dm|61|11|3.4|0.5|1.1|3.1|0.2|||
+7066307414837|Dm Protein Drink|dm|61|11|3.4|0.5|1.1|3.1|0.2|||
 7108811826741|Bockshornklee gemahlen|Aroma
 7123456030773|Sushi Reis|Tain Kim Heng
 7290107936309|Greek yogurt|Danone|101.5|5.5|4.2|6.5||4.2|3.9||130|
@@ -1730,7 +1730,7 @@
 7622210707253|Double Oreo|Oreo|494|4.2|68|22|2.1|43|7.2|0.57||471
 7622210729781|Senza glutine|Saiwa|456|2.6|73|16||18|8|0.39||
 7622300534837|Belvita Jó Reggelt!|Belvita
-7622400008245|I Love Milka" Pralinés Impulsherz|Milka|546|5.2|57|33||56|18|0.34||50
+7622400008245|I Love Milka Pralinés Impulsherz|Milka|546|5.2|57|33||56|18|0.34||50
 7623186246197|Feinbackwaren|Migros Sélection
 7623186833717|Kandiszucker|
 7627534014773|Dinkel Drelli|Coop naturaplan|346|13|64|2.4|8|0.6|0.8|0|80|400
@@ -1968,12 +1968,12 @@
 8480017077813|Mermelada extra fresa|Día|197|0.5|48|0||46.6|0|0||390
 85006133|Crush sugar free packs|Dr Pepper
 8585000705077|Classico olivový olej|Ocho
-8586010870069|233501 čaj instant lesné ovocie|
+8586010870069|Čaj instant lesné ovocie|
 8586012821045|Sušené švestky|Dr. Ensa
-8586019509045|Salam clasic|Mecom
+8586019509045|Salám clasic|Mecom
 8588005895477|Tatárka vegan|
-8588005895989|Tatarska omacka|Doma
-8588007651125|Pařený sýr nitě plnotučně slané exkluziv|Mliečna Farma
+8588005895989|Tatarska omáčka|Doma
+8588007651125|Pařený sýr nitě plnotučné slané exkluziv|Mliečna Farma
 8590421064245|Cizrnová pomazánka s máslovou dýní|
 8590421070901|Angus burger|Excellent Everyday Special
 85911093|Franzbrandwein klar|Alpa
@@ -1983,8 +1983,8 @@
 8594071251253|Jambon supérieur avec couenne 4 tranches CRF|
 8594171279157|Bramborové knedlíky plněné uzeninou|Beskyd Fryčovice
 8594185200437|Žitná celozrnná hladká mouka|Pernerka
-8595072640053|384253 puding čokoládový kokos premium|
-8595098011189|445138 Frapko vanilínový|
+8595072640053|Puding čokoládový kokos premium|
+8595098011189|Frapko vanilínový|
 8595190708789|Hummus|
 8595198802229|Pfirsich|Tschechien
 8595229919285|Nuts & Protein coconut and almonds|Emco

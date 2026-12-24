@@ -557,7 +557,7 @@
 4009636295541|Orange Grapefruit|Cha Cult
 4009700070517|Gruner tee & minze|Activia|68|4|9|3|1.4|8|2|0.17||150
 4009879043701|China Gemüse|Jazai
-4009884512117|Mango (|Golden Crown|61|0.6|12.5|0.5||12.5|0.1|0.01||2500
+4009884512117|Mango|Golden Crown|61|0.6|12.5|0.5||12.5|0.1|0.01||2500
 4009884611957|Raspberries. (Frozen)|Golden Crown|43|1.3|4.8|0.3|6.5|4|0.1||50|1000
 4009900510837|Wild Berry|Skittles|395|0|89|4.2||74|2.3|0.02|33|95
 4009900532341|Skittles smoothies|Skittles|398|0|89.2|4.3||88.4|2.5|0||
@@ -603,7 +603,7 @@
 40146805|Frucht Bonbons|Granini
 4014689005429|10 frische Eier|Röhnland
 4014736146037|Kerner Mundart|Geiger Söhne
-4014807211381|Natur Radler Zitrone Alkoholfrei 1,24 € inkl. 19% MwSt., exkl. Versandkosten|Strandräuber|26|0.3|5.6|0|0|4.8|0|0.01||500
+4014807211381|Natur Radler Zitrone Alkoholfrei|Strandräuber|26|0.3|5.6|0|0|4.8|0|0.01||500
 4014931701109|Tofu Dings Feingewürzt|Vitaquell|341|11|3.6|31|0.9|1.4|2.6|1||150
 4015087784565|Feigen-Senfsoße|Genusswelt
 4015087785845|Wintergewürz|Altenburger Senf & Feinkost
@@ -871,7 +871,7 @@
 4061458038645|Guekenhappen schlesische Art|King's Crown|37|0.5|7.8|0.5||7.7|0|1||530
 4061458039413|Salz|
 4061458040181|Dinkelvollkornbrot Backmischung|Mühlengold|225|9|41|1.4||2.5|0.2|1.4||1000
-4061458040693|Aldi Nord Goldland Bienenhonig flüssig 500g 2.99€ 1kg 5.98€|ALDI Goldland|320|0.5|79|0|0|79|0|0.02||500
+4061458040693|Aldi Nord Goldland Bienenhonig flüssig|ALDI Goldland|320|0.5|79|0|0|79|0|0.02||500
 4061458041461|Bonbons - Eukalyptus-Honig|Hustin|391|0.5|97|0||69|0|0.01||100
 4061458041973|Westernpfanne|La Finesse|112|4.7|12.3|4.3|2.7|1.7|1.2|0.67|750|750
 4061458091381|Knochenschinken||197|26|0.5|10||0.5|3.4|5.3||
@@ -1574,7 +1574,7 @@
 59099253|Barmax protein kok&car|
 5941047814005|Prăjitură cu cacao|Măgura|439|3.2|53.7|23|0|39|10.2|0.4||35
 5941047837813|Primola|
-5941194000245|098112 Crackers Cheese|Croco|508|8.3|60|25.4|2.6|5.5|10|1.28|25|100
+5941194000245|Crackers Cheese|Croco|508|8.3|60|25.4|2.6|5.5|10|1.28|25|100
 5941194001013|Biscuiți cu cremă de cacao|Croco|476|5.3|71|19|2.5|33|9.1|0.6|32|32
 5941341023349|Pate Porc Cu Ardei|Bucegi|211|10.9|6|15.6|1.5|2.3|5.6|1.18|120|120
 5941444001909|Mléko 3.5% SIM|Simultan|62|3|4.5|3.5||4.5|2.3|||
@@ -1643,7 +1643,7 @@
 6911316224117|Gangm|Mentos|1|1|1|1||1|1|1||
 6914973002357|Snickers|Mars|471|8.6|57.8|23.9|||||51|51
 6917878003573|Eagle - Condensed Milk Tube (original)|Nestlé|329|7.7|55.9|8.3||55.8|5.5|0.32||185
-6921211104629|17000134 mentos rainbow|Mentos
+6921211104629|Mentos rainbow|Mentos
 6950809300853|Rojo kebab white|
 6959212300917|DlLO|
 6974405020021|Basmati Rice|Sela|373.3|9|81.6|0.6||||||
@@ -2020,8 +2020,8 @@
 85533813|Ibu 600|1A Pharma
 8585002431349|Paprika seasoned cooking papers|Maggi
 8585022200949|Bylinný čaj na cholesterol|Fyto Pharma
-8586009417077|366079 káva espresso|
-8588003231093|447081 semienka mandarinka|
+8586009417077|Káva espresso|
+8588003231093|Semienka mandarinka|
 8590345000053|České máslo 84%|Billa
 8593410704245|Sienna|Bohemia
 8594001050741|Prémiový ležák|Zlatý Bažant
@@ -2033,7 +2033,7 @@
 8594070762101|Poivre noir|Carrefour Classic
 8594159720053|Fazole pinto|Arax
 8594173832053|Meruňkový jogurt|MiniMlékárna Mláka
-8594199712117|Hollandia Slaný karamel|Hollandia
+8594199712117|Hollandia slaný karamel|Hollandia
 8595072626293|Jahodová smetanová náplň|Dr. Oetker
 8595237017973|Fitmin - Purity food|Chicken 85 g
 8595602526581|Brit PbN light|

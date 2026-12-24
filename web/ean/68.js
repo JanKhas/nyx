@@ -829,7 +829,7 @@
 4068134181480|Fenchel-Anis-Kümmel Bio Kräutertee|enerBio Rossmann
 4068134210920|Marinade mediterran|enerBiO
 4068261031528|Tortilla wraps||302|9|53|5.7|1.9|0.5|1|3.1|60|
-4068261076840|Aldi Pays Gourmand Flammkuchen Mit Speck 375-g-Packung 1kg 6.11€|Pays Gourmand|233|6.6|27|11|1.2|4.3|4.2|1.38||375
+4068261076840|Aldi Pays Gourmand Flammkuchen Mit Speck 375-g-Packung|Pays Gourmand|233|6.6|27|11|1.2|4.3|4.2|1.38||375
 4068445000296|Gold Krüstchen|Classic Gold Edition|249|8.4|52|0.3|2.5|4.7|0.1|1|80|560
 4068500829800|Weinsauerkraut|Stollenwerk im|27|1.4|2.7|0.1||1.3|0.1|0.98||500
 4068500879720|Wachsbrechbohnen|Vorgebierge
@@ -1165,7 +1165,7 @@
 4400066903912|Rubin Halbtrocken|Rotkäppchen
 4400191070824|Ketchup|Born|70|1.7|13.8|0.2||10.4|0.1|1.8||450
 4572354077800|Matcha Erdbeeren|Nucao|590|5.1|49|41|2.4|45|21|0.09||
-4604248031848|Salatmayonnaise "Provansal|
+4604248031848|Salatmayonnaise Provansal|
 4607065736040|Extra caramel|Snickers|524|10|52|30||44|11|0.3||
 4627162522216|Russische Dessert Sefir|Tag und Nacht|366.7|0|76.7|6.7|3.3|13.3|0|0.04|30|
 4710543019112|Hot Chili Flavor|Lay's

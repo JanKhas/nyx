@@ -1514,7 +1514,7 @@
 5901032034153|Lubczyk ogrodowy otarty|Kotányi
 5901032035433|Kolendra liście|Kotányi
 5901044022889|Ketchup premium Pikantny|Roleski|123|1.9|27|0.5||25|0.1|2.26||465
-5901086067817|233207 herbata teekanne włoska cutryna|Teekanne
+5901086067817|Herbata teekanne włoska cutryna|Teekanne
 5901529005673|Zośka orzechowa|Colian|545|6.1|57|32||40|19|0.41|50|50
 5901529083497|Makaroni|Polen
 5901529111657|Ryba po grecku|Corsarro|121|7.2|7.3|6.8||5.7|1.1|1.48|500|
@@ -1676,7 +1676,7 @@
 7312631201385|Linfrö|
 73151081|Bruksnus por|Smarlands
 7315120010345|Vintersaga Julmust|IKEA|34.2|0|8.3|0|||0|0.01|500|
-7315120011625|Alk. Weingetränke Vintersaga 12% vol. Roter Glühwein 12% vol. 750ml 3.99€ 1l|IKEA
+7315120011625|Alk. Weingetränke Vintersaga 12% vol. Roter Glühwein 12% vol.|IKEA
 7330971309417|Oat drink|IKEA|49|0.7|7.5|1.6||4.4|0.2|0.1||
 7340161402217|Backkakao||368|20|8.9|21|0|0.6|13|0.07||
 7394376621161|Soft Serve|Oatly|155|0.8|28|4.3|0.6|18|3.5|0.06||
@@ -1706,7 +1706,7 @@
 7610800018537|Kokos geraspelt|Coop|657|7|7|68|14|4.5|59|0||200
 7610849260393|Vegi Cordon bleue|Délicorn|235|16|15|12|2.5|0.6|2.7|1.2|130|260
 7610900079209|Porridge classic|Emmi|112.5|4.5|18|2.5||9|1|0.1||200
-7610900126057|12000387 Swiss premium yogurt apricot|Emmi|93.5|4|16|1.5||15|0.9|0.1||
+7610900126057|Swiss premium yogurt apricot|Emmi|93.5|4|16|1.5||15|0.9|0.1||
 7610900127849|Benecol|Emmi|54|3|6|2||5.5|0.5|0.1|65|390
 7610900128617|Yogourt light|Emmi|47|4.5|6|0.2||6|0.1|0.1||
 7610900205929|Luzerner|Emmi|380|22|0.1|32||0.1|19|1.9||
@@ -1999,7 +1999,7 @@
 8501110081641|Anejo 3 Anos|Havana Club
 8581758112617|Vanille biologique extrait (huile essentielle) - Laboratoire Altho|
 8585000208745|Ginger [soft centered candies] with vitamin C|Verbena
-8586009412713|361322 čaj zel. limetkou|
+8586009412713|Čaj zel. limetkou|
 8586011892329|Maturing semihard|Dobry syr
 8588005676137|Lambada|Fííha
 8588007581033|Buchvald pivo 10%|

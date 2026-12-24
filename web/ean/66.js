@@ -674,7 +674,7 @@
 4047196063590|Delikatne mydło Sensitive|Isana
 4047247034982|Bulgur|Schätze des Orients|350.6|11|67|1.5||0.8|0.4|0.03||500
 4047247042406|Bockwurst Sauerländer Art|Gut Dre Eichen
-4047247129190|Currystar Currybockwurst XXL Zum Braten oder für den Grill 4.99€|Aldi Schwein|279|13|1|25||1|10|2||900
+4047247129190|Currystar Currybockwurst XXL Zum Braten oder für den Grill|Aldi Schwein|279|13|1|25||1|10|2||900
 4047247141734|Kartoffelpüree|Landfreude|61|2|12|0.5||1.3|0.3|0.3||510
 4047247162982|Aprikosen|Sweet Valley
 4047247189606|Marinierter Grillkäse - Gartenkräuter|BBQ|394|17|0.6|36||0.6|19|2||200
@@ -907,7 +907,7 @@
 4104420206694|Baby-Fenchel-Tee Btl|Alnatura|1|0.1|0.2|0.1||0.1|0.1|0.01||35
 4104420214118|Kokosblütenzucker|Alnatura|383|1.4|94|0.5|0|90|0.1|0.28||250
 4104420236646|Dinkel Sticks Sesam & Schwarzkümmel|Alnatura|445|12|62|15|7|0.5|4.4|2.1||150
-4104420237414|Kokosöl neutral im Geschmack 400mi 5.99€ 1l 14.58€|Alnatura|819|0.5|0.5|91||0.5|84|0.01||368
+4104420237414|Kokosöl neutral im Geschmack 400mi|Alnatura|819|0.5|0.5|91||0.5|84|0.01||368
 4104420257382|Fruchtaufstrich Wildheidelbeere|Alnatura|185|0.5|45|0.5|2.3|45|0.1|0.01||250
 4170000068198|Currywurst Sauce|
 4170000074342|Boiled Peanuts|Whacky
@@ -1555,7 +1555,7 @@
 5998202601062|Zakysaná smetana 20%|Kuntej|205|2.8|3|20|0|3|13.3|0.1||
 5998304062822|Baromfi májas|Családi|158|11.3|4|10.7||1.2|2.9|3.75||
 5998795350118|Félbarna toast szeletek||238|6.7|49|1.2|2.1|1.6|0.7|3.25|24|
-5998985573990|861105 ARO papírtörlő Mini|
+5998985573990|ARO papírtörlő Mini|
 5999033878630|Choco bites||475|5|67|20|3.5|34|10||20|
 5999076231782|Lactose free|BioTechUSA|385|78|5|5.5||3.8|3.9|0.8||
 5999076255078|ISO whey zero|BioTechUSA|365|84|2.2|1.6|0|1|1.2|1.1|30|908
@@ -1916,12 +1916,12 @@
 8584008080230|Morca- della|Tatrakon
 8585002445414|Nouilles instantanées saveur Teriyaki|Maggi
 8585002465382|Soczysta pierś z kurczaka|Winiary
-8586000920934|400827 gyros korenie|
+8586000920934|Gyros korenie|
 8586007690342|Schweppes|
-8586009412966|233272 čaj kašeľ|
-8586014354022|401388 kor. sviečková omáčka|
+8586009412966|Čaj kašeľ|
+8586014354022|Korenie sviečková omáčka|
 8586015321702|DE Luxe rosé|Hubert
-8586019501414|Gril mix klobasky|Mecom
+8586019501414|Gril mix klobásky|Mecom
 8586022211430|Choline Bitartrate|GymBeam
 8588004490086|Tatranské Bio maslo|Tami
 8588009184102|Foco pečený kokos|
@@ -1931,12 +1931,12 @@
 8592601111398|Park Lane Sour Double Layer Apple Rings|
 8592601112678|Saure Ringe|Pedro
 8593868005222|Staropramen nefiltruotas|Staropramen
-8593868005734|Cool Malina a Borůvka|Staropramen
+8593868005734|Cool malina a borůvka|Staropramen
 8594001693030|Goose Liver|Hamé
 8594014092134|Párky vídeňské|Krahulík
 8594045605990|RYE Crispbread with tomatoes & basil|Brick
 8594059300454|Cannabis chill- out drink|
-8594060004198|L-Glutamine + BCAA - powder, Lesní ovoce|Amix
+8594060004198|L-Glutamine + BCAA - powder, lesní ovoce|Amix
 8594071479398|Capuccino original|Carrefour
 8594404008806|Excelent|Plzeňský prazdroj
 8594739231078|Medication Packaging|Zentiva

@@ -1977,17 +1977,17 @@
 8583130061162|Tahini Sesame Seed Paste|Mighty Sesame Co
 8585002523242|Lakto free|Rajo
 8586009267306|Gold káva instantná|Schwarz & Budil
-8586014354794|401690 medvedí cesnak|
+8586014354794|Medvedí cesnak|
 8588000133994|Sulinka|
-8588003231338|385004 Semarmyl|
-8588005556842|233083 čaj pestrec|
+8588003231338|Semarmyl|
+8588005556842|Čaj pestrec|
 8588006998634|TP: Super 100T Mini Jumb - Tualetinis popierius - Europapier|
 8588007836522|Havana flow|
 8590311106666|Spray mit Geschmack|Nickelodeon
 8591691762794|Nueces peladas|
-8593837270378|401436 americký zemiaky|
+8593837270378|Americký zemiaky|
 8593868007530|Coors|
-8594003219306|Choceňské Žervé|Choceňská mlékárna
+8594003219306|Choceňské žervé|Choceňská mlékárna
 8594003351402|Bohemian lager|Bernard
 8594008040554|Pepsi max|Pepsi
 8594012796010|Green Olives|Franz Josef
@@ -1996,7 +1996,7 @@
 8594071257194|Lait d'épeautre|Carrefour BIO
 8594184753002|Kečup jemný|ZP Mikulčice
 8594194260330|My homemade lemonade okurka|Pfanner
-8595005802602|051806 Bikava|
+8595005802602|Bikava|
 8595602526314|Brit Junior M|
 8595634805098|Slamiha|
 8595643805034|Feta sýr|MIIL

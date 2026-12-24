@@ -858,7 +858,7 @@
 4067776050321|Bunter Familien Mix|K-Classic|30|1.6|4.1|0.5|2.1|2.1|0.1|0.07||400
 4068500003729|Tomatenpaprika|Stollenwerk|21|0.8|2.3|0.2||2.3||||650
 4068706652561|Pita Pockets|Lottos|230|11|40|2.8|2.9|7.5|0.5|0.88|105|420
-4068706802577|Aldi King's Crown Junger Gemüsemais ATG 285g 425ml Dose 0.99€ 3.47€ Added by|All Seasons|79|2.6|12|1.7|2.8|5.5|0.3|0.26|285|425
+4068706802577|Aldi King's Crown Junger Gemüsemais ATG 285g 425ml Dose|All Seasons|79|2.6|12|1.7|2.8|5.5|0.3|0.26|285|425
 4068706928017|Haferkleie|ALDI Nord bio Oat Bran Haferkleie 500g 1kg|359|17|47|8.3|||||30|
 4068706955921|Chinois|Pays Gourmand|282|7.3|47.6|6.6|1.7|14.5|0.4|0.99||
 4068774009489|Reis Parboiled|Transgourmet
@@ -994,7 +994,7 @@
 4260158023313|Roggenmehl 997|
 4260158881937|Mango|Florida Eis|139|0.5|34|0.5|0.8|29|0.1|0.05||485
 4260165694865|Pommes-frites Gewürz|Herrmann Gewürze
-4260165695121|Mexiko-Salsa-Dip 100g 3.99€ 1kg 39.90€|Herrmann Gewürze Premium Qualität
+4260165695121|Mexiko-Salsa-Dip|Herrmann Gewürze Premium Qualität
 4260165696913|Anis-Fenchel Kümmel|Hermann Gewürze Hermann Gewürze
 4260170211217|Gulaschsuppe||59|5.7|7.2|2.1||1.3|0.1||450|
 4260170561169|Eis 7+3=10|Big Family|161|3.2|25|5.1||19|4.3|0.01||
@@ -1118,7 +1118,7 @@
 4311501085585|Getränkesirup mit Holunderblütengeschmack|Edeka Herzstücke
 4311501087121|Brioche geschnitten|Edeka Herzstücke|362|7|51|14||14|9.2|0.98||400
 4311501192849|Bacon Snack|Edika
-4311501358481|Edeka Haselnusskerne leicht geröstet und fein gehackt 200g 2.40€ 1kg 36.40€|EDEKA hayunga|674|16.3|6|63.3|7.7|6|5.4|0.01||200
+4311501358481|Edeka Haselnusskerne leicht geröstet und fein gehackt|EDEKA hayunga|674|16.3|6|63.3|7.7|6|5.4|0.01||200
 4311501640081|Gnocchi|
 4311501666449|Rigatoni napoletani|Edeka Genussmomente|349|14|70|1||3|0.1|0||250
 4311501795729|Lugana|Via al Castello
@@ -1427,7 +1427,7 @@
 5900587042705|Orzechy Laskowe|Bakallino|656|15|6.7|61|11|3.5|8.2|0||300
 5900617046161|Granola o smaku rumu|Sante|462|8.6|68|16|5.8|22|2.5|0.19|50|
 5900643050385|Ale Pitny Jogurt Borówkoey|Danone
-5900649060241|368483 Caretero 2v1|
+5900649060241|Caretero 2v1|
 5900697029009|Grzanki z mąką pełnoziarnistą|Mamut
 5900699111825|Specjal|
 5900741604497|Lasagne|
@@ -1541,7 +1541,7 @@
 5997659523729|Betyán|Eisberg|36|1.5|5.8|0.5||3.4||0.06|190|
 5997766300305|Kakaos mezes||363|8|71|4|4|38|||22|
 5998003106193|Balaton salami|Pick|495|22|0.5|45||0.5|18|3.8|25|200
-5998200564369|Zakysaná smetana , 20%|Alföldi Tej|207|2.5|3.8|20||3.8|14|0.08||850
+5998200564369|Zakysaná smetana, 20%|Alföldi Tej|207|2.5|3.8|20||3.8|14|0.08||850
 5998200740497|Félzsíros rögös túró|Oké!|132|15|1.8|6.9||1.8|4.9|0.13||250
 5998204800401|Joghurt natur||53|3.2|3.8|2.8||3.8|1.9|0.08||
 5998208925841|Mozzarella|Szarvasi|280|23|2|20||2|12|1||1000
@@ -1935,9 +1935,9 @@
 8579134154641|Duschschaum|Rituals
 8590014821521|Multivitamin|Hello
 8593837255825|Paprika uzená|Vitana
-8593893005969|Orion Kakao|Orion
+8593893005969|Orion kakao|Orion
 8593893757585|Rybíz 30%|JOJO
-8593893762961|Margot Kuličky v hořké čokoládě|Orion
+8593893762961|Margot kuličky v hořké čokoládě|Orion
 8594001784721|Poličan|Krahulík
 8594005390225|Savo Antimucegai|
 8594008352657|Krémový|Král sýrů

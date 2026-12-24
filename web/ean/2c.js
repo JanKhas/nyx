@@ -832,14 +832,14 @@
 4061445354284|Latin Grande|Tchibo
 4061445355564|Cafissimo Espresso Double Choc|Tchibo
 4061458004268|Feinwürzige Gurken - feurig-pikant|King's Crown|47|1.2|8|0.1||7.9|0.1|1.33||530
-4061458026796|Wonnemeyer Marinierte Oliven mit Rosmarin & Thymian 100g 1.29€ 1kg 11.56€|ALDI Wonnemeyer|214|1.4|1.7|22||0.2|3|2||100
+4061458026796|Wonnemeyer Marinierte Oliven mit Rosmarin & Thymian|ALDI Wonnemeyer|214|1.4|1.7|22||0.2|3|2||100
 4061458028332|Senf mittelscharf|Delikato|111|6|2.3|7.4||1.8|0.5|2.9||250
 4061458030380|Doppelfrucht Sticks - Orange-Cassis|Mucci|73|0.5|17|0.5||16|0.1|0.02||360
 4061458056236|Cremi Pfifferlinge|Hofburger|242|5.5|2.7|23|0|2.6|16|0.9||150
 4061458057004|Stormy Pastillen - Pfefferminz-Geschmack|Pez|241|0.5|99|0.5||0.5|0.4|0||75
 4061458081580|Cookie Dough|Back Family
 4061458103084|2 Riesen-Wiesn-Schnitzel|Wiesn Schmankerl|203|16|14|9|1|1|2|1.28|250|500
-4061458104876|Nürnberger Rostbratwürste XXL. 600g 1kg 7.98€|Gut drei Eichen|349|14|1|32|0|1|12|1.8|21.4|600
+4061458104876|Nürnberger Rostbratwürste XXL. 600g|Gut drei Eichen|349|14|1|32|0|1|12|1.8|21.4|600
 4061458105644|Fettarme Milch||47|3.5|4.9|1.5||4.9|0.9|0.1||1000
 4061458155564|Griebenschmalz - Röstzwiebel|Gourmet Finest Cuisine
 4061458283052|Schmalz Fleisch mit Zwiebeln|Böklunder" Könnecke Fleischwarenfabrik|435|11|1|43||1||||250
@@ -1298,7 +1298,7 @@
 4596593005356|Filet z kurczaka z warzywami|Szamamm|78|6.8|5.7|2.8|1.4|4.1|0.6|0.6||
 4600384017708|Kasha|Nestlé
 4607009922348|Tortenboden Klassisch|
-4607017098028|Kohlensäurehaltiges Erfrischungsgetränk  Lübimiy Limonade|IBF
+4607017098028|Kohlensäurehaltiges Erfrischungsgetränk Lübimiy Limonade|IBF
 4607024896556|Brotzwieback|
 4607120238892|Maisstäbchen|DBE
 4620017455660|Zwieback Beef|
@@ -1339,7 +1339,7 @@
 5000204549676|Möbelpolitur|
 5000232956460|Thunfisch Pikant|Vier Diamanten|101|14|6|2.2||4.5|0.4|0.95|185|
 5000232956972|Thunfisch Getrocknete Tomaten & Kräuter|Vier Diamanten|154|19|5.5|6.2|0|3.5|0.7|1.08|85|
-5000237117484|Salt & Vinegar Flavour Potato Rings (|Hula Hoops|500|3.4|66|24|2.2|1.1|2.3|2|24|144
+5000237117484|Salt & Vinegar Flavour Potato Rings|Hula Hoops|500|3.4|66|24|2.2|1.1|2.3|2|24|144
 5000328028972|Sensations Sweet Chilli|Walkers|497|6.3|55|27|5.1|3.6|2|0.64|25|125
 5000328435756|Sour Cream & Cracked Black Pepper Flavour Wholegrain Snack|Sun Bites|476|7.2|60|22|8.4|4|0.2|0.03|25|150
 5010029204780|Weetabix original|Weetabix|338|11.5|68.4|2|10|4.4|0.6|0.65||
@@ -1433,7 +1433,7 @@
 5200106871596|Greek Yoghurt 0% Fat|Koukakis Dairy Farm|48|7.9|4|0|0|4|0|0.13||500
 5200339705644|Mix for Fish|Wild Aroma
 5201119009068|Kritharaki Nudeln|Paliria|353|11|71|2|3.5|2.9|0.5|0||500
-5201360528684|Borseto Jablko Skořice|7 Days
+5201360528684|Borseto jablko skořice|7 Days
 5201360634156|Pan para dipear y untar|Hacendado|443|14|62|14.5||4|7|2.3||
 5201671804460|Citron-Garlic-Orgeano Sauce|Gaea|157|0.82|13|11||6.3|1.1|0.81||
 5202238100780|Loux Sour Cherry Drink||53|0|13|0|0|13|0|0.06||
@@ -1979,17 +1979,17 @@
 8585002471468|Maggi Bors|Maggi
 8585030350124|Slivky polené kompót|Natur Farm
 8586000987692|Corgoň 10% 1.5l pet|
-8586009412140|361076 čaj materina dúška|
-8586009412652|233304 čaj Lesná zmes|
-8586014354732|397150 paprika údená|
+8586009412140|Čaj materina dúška|
+8586009412652|Čaj lesná zmes|
+8586014354732|Paprika údená|
 8586020103980|Troj z kurcz|
 8590311205932|Candy cool fan|
 8590421074220|Perla coffee|
 8593868110124|Staropramen|Staropramen
 8594001691692|Kaldini salmón paté|
 8594004231468|Ovesné vločky|Vločkárna Vřesce
-8594006260268|Chlebova mouka|Predmericka Pekarna
-8595008103980|414018 Deko|
+8594006260268|Chlebová mouka|Predmericka Pekarna
+8595008103980|Deko|
 8595008110636|Hořčičné semínko celé|Alibona
 8595054904364|Dobra zobena kasa kokos i grozdice|
 8595139784492|Májka paštika|Hamé

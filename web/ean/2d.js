@@ -392,7 +392,7 @@
 4002221047341|Meßmer Himbeere Waldmeister|
 4002221049901|Tee Ingwer & Limette|
 4002239401005|Spanische Oliven grün ohne Stein|Feinkost Dittmann|112|0.9|1|10.9||0|2|4.51||900
-4002239424301|Edeka Feinkost Dittmann Oliven Schwarz in Scheiben 3.99€170g 23,47 €/kg|Dittmann|238|1.7|1.1|24.3||0.2|3.6|5.43||200
+4002239424301|Edeka Feinkost Dittmann Oliven Schwarz in Scheiben|Dittmann|238|1.7|1.1|24.3||0.2|3.6|5.43||200
 4002239849005|Wraps|Piquaños|296|7.9|50.6|5.9||4.7|1.1|1.08|40|
 4002287016237|Scheurebe|
 4002457001261|Mehl - Weizenmehl Type 550|Rosenmehl|349|11|72|1.1||1.1|0.2|0.01||1000
@@ -846,7 +846,7 @@
 4066447354157|Deo|
 4066447433517|Tomatensauce Gerösteter Knoblauch|dmBio|59|1|3.5|3.6|2.2|3.5|0.5|1.3||325
 4066447755565|Geschirrschwämme klein|dm
-4066600207405|Edeka hayunga Paulaner Limo 20ger Flaschen à 0.5 Liter Kiste zzgl. 2.38 € Pfand|Paulaner|37|0|9.1|0|0|9.1|0|0.03|500|500
+4066600207405|Edeka hayunga Paulaner Limo 20ger Flaschen à 0.5 Liter Kiste zzgl.|Paulaner|37|0|9.1|0|0|9.1|0|0.03|500|500
 4067776114221|Wassermelone|Kaufland
 4067796060973|Mandeln|
 4067987001389|Frühstück Heidelbeere|Zentis|206|0.3|49|0.3||49|0.1|0||
@@ -855,7 +855,7 @@
 4068262058029|Maxi cheese burger|Bistro Vite|250|13|24|11|1.3|4.3|4|1.1|195|
 4068264009517|Presunto|Pleno Sabor|192|29|1|8||0.5|3.5|||
 4068706194733|Pizza bagel||259|9.8|35|8.3||6|2.8|3.75|96|
-4068706646317|Edle Matjesfilets Nordische Art, 256 g 1.89€ Packung 1kg 7.38€|Aldi Fisch Almare
+4068706646317|Edle Matjesfilets Nordische Art|Aldi Fisch Almare
 4068706950957|Vitamin c|
 4069366467885|Pistachio Crunch|Gourmet Hofer|346|4.9|31.8|22|0.6|27|12.8|0.18|70|
 4069366721581|Rindsburger|
@@ -1127,7 +1127,7 @@
 4311501684269|Norwegischer graved Lachs|Edeka Gut & Günstig|175|18.2|0|11.3||0|1.8|3||200
 4311501711149|Hähnchen Schenkel|
 4311501734957|Apfel-Kirsche|Edeka Herzstücke|45|0.1|10.7|0.04||10.1||0||1000
-4311596495917|Getränke Veritas Goldmalz Alkoholfreies Malzgetränk 330ml 2,89€/l|Veritas|38|0.4|8.7|0||7.5|0|||330
+4311596495917|Getränke Veritas Goldmalz Alkoholfreies Malzgetränk|Veritas|38|0.4|8.7|0||7.5|0|||330
 4311596616749|Fischsauce würzig|Ming Chu|78|13|6|0|0|6|0|24.9||150
 4313712065325|Rotwein-Sülze|Rasting|128|17|3.8|5||3.8|1.8|1.9||
 4313712066605|Geschnetzeltes vegan|Plan B
@@ -1738,7 +1738,7 @@
 8001120966957|Provolone Valpadana DOP Piccante|Coop|381|25|0|31|0|0|21|2|50|300
 8001130001709|Panettone pere e cioccolato|Galup|355|5.5|51.9|15.1||28.8|8|0.52||750
 8001250101037|Mezzi Rigatoni|De Cecco|351|14|69|1.5|2.9|3.4|0.3|0||500
-8001440127021|Red Kidney Beans (|Cirio|92|6.5|11.7|0.6|6.7|0.4|0.1|0.9||250
+8001440127021|Red Kidney Beans|Cirio|92|6.5|11.7|0.6|6.7|0.4|0.1|0.9||250
 8001620202029|Pompelmo|San Benedetto|22|0|5.3|0|0|5.1|0|0.03||1500
 8001630011949|Kéfir|Danone Activia|58|3.3|3.8|3.3||3.8|2.1|0.16|320|320
 8001630012205|Duo - Yogurt bianco cremoso con prelibate sfere al caramello salato|Danone|144|3.4|14.8|7.9||13.4|5|0.32|98|98
@@ -1919,7 +1919,7 @@
 8586018187053|Hazelnuts|Encinger
 8586019961133|Emília káva zrnková|Zlate Zrnko
 8588000289837|Smoked sprats in olive|Sokra
-8588003231789|387020 šľahačka parížska|
+8588003231789|Šľahačka parížska|
 8588006021677|Stego cervenopomaranc|
 8590345402925|Tschechischer Senk|Billa
 8593807968045|Florian s příchutí vanilky|Olma

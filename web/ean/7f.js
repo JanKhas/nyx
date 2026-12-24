@@ -227,7 +227,7 @@
 29043071|Maiskolben|Delikato|75|2.4|12.7|1.1|2.4|5.9|0.2|0.26||770
 29050239|Milcheis Haselnuss|Mucci|205.8|2.7|24|11||18|5|0.15|110|440
 29072767|Zwiebelbaguette|Mein Bestes|284|8.2|48|5.7||3.5|2.7|1.25||
-29074303|Avocados Klasse 1; Brasilien, Kenia, Peru, Republik Südafrika, Tansania 1.69€|Aldi Nord Obst|205|1.6|0.83|20.6|3.6|0.4|4.5|0.01||500
+29074303|Avocados Klasse 1; Brasilien, Kenia, Peru, Republik Südafrika, Tansania|Aldi Nord Obst|205|1.6|0.83|20.6|3.6|0.4|4.5|0.01||500
 29094783|Mon Café Schoko Brötchen|Conradl|416|7|46|22||13|11.5|1|45|360
 29251711|Double chocolate cookies|K-Classic
 3011360085375|Mise en place Ail|Knorr|487|0|14|47|2.3|14|8.7|2.1||340
@@ -523,7 +523,7 @@
 4009062447231|Pfifferling-Cremesuppe|Lacroix|58|0.7|3.6|4.3|0.4|0.7|2.2|1.1||400
 4009062801279|Braten-Fond|DailyMeal|6|0.9|0.4|0.1|0|0.3|0|0.9||
 4009077030015|Halspastillen Salbei|Em-eukal
-4009233000319|Nestle Original Wagner Brezelpizza Flammkuchen 410g 4.49€ 1kg 10.95€|Original Wagner|239|9.4|30.5|8.5|1.1|3.1|3.7|1.38|380|
+4009233000319|Nestle Original Wagner Brezelpizza Flammkuchen|Original Wagner|239|9.4|30.5|8.5|1.1|3.1|3.7|1.38|380|
 4009239631999|Garnelen spiesse|Deutsche See|64|13|1|0.9||0.2|0.2|0.59||
 4009243084415|Creydt Erdbeer|
 4009309535615|Bio Kürbis|
@@ -935,7 +935,7 @@
 4068263052415|Alpen Milk Chocolate||574|7.9|50|38|2.2|48|23|0.19||100
 4068706088063|Curry Sause|
 4068706468223|Chocolate Coated Fruits - Double Coated Raspberry|Gourmet Finest Cuisine|516|6.4|56|29|3.3|55|18|0.22|25|100
-4068706844287|Aldi Gourmet Finest Cuisine SenfsauceMit Feige 0.99€ 105-ml-Glas Liter 9.43€|Gourmet
+4068706844287|Aldi Gourmet Finest Cuisine SenfsauceMit Feige|Gourmet
 4068706875519|Vitamin drink hydrate|Risa WeserGold Getränke|16|0.5|4|0.5|0.5|4|0.1|0.01|500|
 4069365026175|Pickled Gherkins|The Deli|52|0.9|10.6|0.4|1.7|8.2|0|1.26||
 4069365282175|Piselli|King's Crown
@@ -2000,7 +2000,7 @@
 8584004031359|Lusette|
 8584126842239|Rožok sójový balený|Penam
 8586008961151|Deva Riviera E120 (Svinstvo Slovenska)|
-8586009418623|361317 čaj čučoriedka|
+8586009418623|Čaj čučoriedka|
 8586026398335|ZMB6|GymBeam
 8588004269439|Prazynki|
 8588008348031|Ovčí jogurt 100% jahoda|Gemerské Ovečky
@@ -2008,7 +2008,7 @@
 8590421081983|Lámankový chléb vícezrnný|Albert Pekařství
 8590452347263|Duhok factory|
 8592784902271|Smažené bramborové lupínky solené|Solty
-8594001023615|Mattoni Jemně perlivá|Mattoni
+8594001023615|Mattoni jemně perlivá|Mattoni
 8594009060735|Sleďové filety v rajčatové omáčce|Nekton
 8594041864575|Towels in rolls 020313|
 8594043795839|Champignoncremsuppe|Express Menü

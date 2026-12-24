@@ -843,7 +843,7 @@
 4061458039628|Florenz Gebäckmischung|Choco Bistro
 4061458040396|Noisettes pralinées|Château|557|8.4|49|35||46|15|0.18||200
 4061458042444|Kirsch Banane|Rio d'Oro|76|0.7|16.8|0.5||15.1|0.1|0.01|250|
-4061458043212|Père Michel 2.49€|Roi de trefle|371|17|0.5|34|0|0.5|22|1.3||
+4061458043212|Père Michel|Roi de trefle|371|17|0.5|34|0|0.5|22|1.3||
 4061458094412|Mini Brötchen|BBQ
 4061458109772|Mango Maracuja Instantzubereitunh|Westminster|20|0|4.8|0||4.7|0|0.01||
 4061458138956|Blätterteig-Minis - Käse & Schinken|Gourmet Finest Cuisine|322|7.6|21.3|22.6|1.5|2.4|10.6|1.1||300
@@ -1681,7 +1681,7 @@
 7613036102476|Cerelac apple|Nestlé|457|0.5|82|14||16|12|0.1||
 7613036228428|Smarties chicken|Nestlé|538|8.9|54.9|31.1||53|18.5|0.09||
 7613036249164|Extrême Lucky Cupcake|Nestlé|270|2.8|38.2|11.5|1.1|27.2|7.2|0.16|66|396
-7613036282956|368292 káva gold|
+7613036282956|Káva gold|
 7613036425292|Condensed milk Squeezy|Nestlé|322|7.5|54.5|8.1|0|54.5|4.7|0.25||450
 7613036627276|Natures légumes du soleil semoule poulet|Nestlé|62|3|7.9|1.8||1.6|0.4|0.04||
 7613036761420|Allumettes fumées sans nitrite|Herta|250|17|0.4|20|0.5|0.4|7.8|2.3|50|150

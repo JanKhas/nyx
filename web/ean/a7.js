@@ -474,7 +474,7 @@
 4008722004135|Distelöl|Brändle|828|0|0|92||0|7|0||
 4008722056615|Hanföl|Brändle
 4009017107623|Schuhlöffel 30 cm|JES Collection
-4009041334439|367110 káva mildesorte|
+4009041334439|Káva mildesorte|
 4009077045927|Hustenbonbon Zitrone|Em-eukal|384|0|96|0||||||
 4009233007271|Peperoni Steinofen Pizza|Wagner|251.9|10.3|27.7|10.6|2.3|3.9|4.4|0.31|320|
 4009286154151|Angus Burger|Block House|246|17|0|20||0|8.5|0.88||320
@@ -650,7 +650,7 @@
 4046234793895|Black White|Tchibo
 4047008000423|Preparado para crepes|Dr. Oetker|212|6.2|27|8.7|0.6|5.8|5.4|0.43|175|
 4047247065511|Rotwurst|Böklunder
-4047247192743|Trader Joe's Cashewkerne Naturbelassen 2.39€ 200-g-Beutel kg = 11.95€|King's Crown|603|21|22.2|47.1|3.1|6.2|9.3|0.01|200|200
+4047247192743|Trader Joe's Cashewkerne Naturbelassen|King's Crown|603|21|22.2|47.1|3.1|6.2|9.3|0.01|200|200
 4047247394727|Kürbissuppe||56|0.6|5.5|3.4||1.2|3.2|0.68||
 4047247521703|Schinkenmettwurst gekocht|Gut drei Eichen|271|15.7|0|23||0|8.6|2||350
 4047247738279|Blauer Engel|Mucci|191|2.3|29|7.3|0.6|25|6.6|0.1||
@@ -1496,7 +1496,7 @@
 5992895014567|Uborka|Zöldségeskert|19|0.5|3.3|0.5|1|2.9|0.1|1.67||
 5992895015847|Csirke És Bacon Szendvics|Penny To Go|265|13|22|14||2.3|3.4|1.28|160|
 5993330000039|Coca Cola|Cola|45|0|11.2|0||11.2|0|0||1750
-59945383|368052 Nescafé Classic 3 In 1|Nestlé
+59945383|Nescafé Classic 3 In 1|Nestlé
 5997100037287|Máta mäta|Pickwick
 5997991311015|Vajkaramella ízű szaloncukor|Dolcetta|433|2.3|74|14||68|10|0.02||300
 5998200477607|Chefir caucazian|Sole|54|3.6|3.8|2.7|0|3.8|1.8|0.13||
@@ -1590,9 +1590,9 @@
 7610628542887|QuickTie|Landi
 7610632070055|Zitronen|Growa
 7610807022247|Red kidney bohnen|Coop Naturaplan Bio|318|26|41|1.5|29|2|0|0.2|60|208
-7610829521575|Bündner Berg-Landjäger (|Pro Montagna|539|24|0.6|49|0|0.6|19|3.93||
+7610829521575|Bündner Berg-Landjäger|Pro Montagna|539|24|0.6|49|0|0.6|19|3.93||
 7610900034215|Mozzarella sans lactose|Emmi|231|18|1.5|17||1.5|10.2|0.4||
-7610900184743|12000390 Yogurt Aloe Vera|Emmi|88.6|4|15|1.4||14||0.1|100|100
+7610900184743|Yogurt Aloe Vera|Emmi|88.6|4|15|1.4||14||0.1|100|100
 7610900207015|Cafe latte|Emmi|74|2.8|8.2|3.3||7.6|2|0.2||
 7610900229031|Energy Milk 15 G high protein Yogurt|Emmi|64|9.8|4.7|0.3||4.5|0.2|0.14|155|155
 7610900861095|Caffe Latte double zero|Emmi|45|3|4.5|1.6||3.9|0.9|0.09|350|
@@ -1885,14 +1885,14 @@
 8585002415271|Paprika Kähnchenbrust Filet|
 8585004501927|Musli tekmar truskawka|
 8585047303847|Luxury Selection gefüllte Datteln|Frutree
-8586000920231|401341 pažítka|
-8586000920743|401035 zelenina sušená|
-8586000921511|401433 Americké brambory|
-8586014352295|401248 kor. punč|
+8586000920231|Pažítka|
+8586000920743|Zelenina sušená|
+8586000921511|Americké brambory|
+8586014352295|Korenie punč|
 8586015368103|Jablká Gala 60+ I. SK čerstvé|
 8586025953191|Psyllium Husk|GymBeam
 8588007130279|Protein Purebar|GymBeam
-8588009605799|081026 ryža guľatá|
+8588009605799|Ryža guľatá|
 8590079005607|Salát z velkých fazolí|Efko
 8593803349671|Jihočeské Lipno se šunkou|Madeta
 8593837243303|Bujón kuřecí s jarní mrkvičkou|Vitana

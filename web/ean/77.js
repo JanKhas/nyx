@@ -223,7 +223,7 @@
 20335991|Pizza Gigante||230|11.4|28.2|7.4||3.9|3|1.6||
 20416119|Geforene Himbeeren|Greenland|55|1.5|9.7|0.8||5.5|0.2||50|500
 20540791|Portionen vom Wildlachsfilet|Berida|100|19.7|0|2.3|||0.5|0.13||
-20672119|Jogurt Řeckého Typu 10%|Pilos|120|3.2|4.1|10.1|0|4.1|7.1|0.11|500|
+20672119|Jogurt řeckého typu 10%|Pilos|120|3.2|4.1|10.1|0|4.1|7.1|0.11|500|
 20770167|Hähnchenminutenschnitzel|Landjunker|103|22.1|0|1.6|0|0|0.5|0.13||400
 20792695|Marinierte getrocknete Tomaten|Saladinettes|204|4.6|10.7|14.3||10|1.5|3.53||
 20938871|Gemüsemix|Freshona|43|2|7.6|0.3||7.6|0.3|0.1||
@@ -265,7 +265,7 @@
 29013623|Mettenden|Gut drei Eichen|346|18|1|30||1||2.8||300
 29033591|Pfefferminztee|Westminster|1|0|0.5|0|0|0.5|0|0||
 29040759|British organic lamb mince 20% fat|Sprengel|244|16.7|0.1|19.6|0.6|0.1|9|0.15||300
-29061495|Aldi Salat Mini Romana Salatherzen 2St 0.79€|ALDI GEMÜSE Salat
+29061495|Aldi Salat Mini Romana Salatherzen 2St|ALDI GEMÜSE Salat
 29062775|Camembert|Hofburger|354|16|0.5|32||0.5|21|1.8||250
 29064311|Berner Würste|Landbeck
 29091447|Mittelalter Gouda|Hofburger|361|25|0.1|29||0.1|20|2.1||300
@@ -711,7 +711,7 @@
 4045800451191|Kartoffelsalat Creme Fraiche|Popp|193|1.5|14|14||4|0.2|0.9||400
 4046234767735|Gold selection ctema|Tchibo
 4046234865783|Gran café|Tchibo
-4047247034999|Kichererbsen trocken 500g 1.65€ 500-g-Packung 1kg 3.30€|ALDI Schätze des Orients|352|20|48|6||2|1|0.01||500
+4047247034999|Kichererbsen trocken|ALDI Schätze des Orients|352|20|48|6||2|1|0.01||500
 4047247063159|Geflügel- Wiener Würstchen|Güldenhof|237|14|0|20||0|5.6|2||300
 4047247162999|Pfirsich gewürfelt|Sweet Valley
 4047247291255|Kirschdessert/ Desser-Kirschen Vanille|Traditionelle Genüsse|92|0.5|22|0.5||19|0.1|||420
@@ -1983,11 +1983,11 @@
 8588009032823|Teriyaki s kuracím mäsom a rezancami|Freshery
 8592459007607|Arašídy mandle pistácie pražené nesolené|Naturalia
 8593793485687|Thé vert minceur active goût fruits rouges|
-8594009923191|Lezak|Kralovsky
+8594009923191|Ležák|Kralovsky
 8594013598071|Classic 100% instantní káva|
 8594043790711|Segedínský guláš|Expres Menu
-8594044444279|Starocesky Gulas|Viva
-8594067384439|Tvaroh Polotučný|JIP
+8594044444279|Staročeský guláš|Viva
+8594067384439|Tvaroh polotučný|JIP
 8594155030903|Biscuit s bílou jogurtovou polevou|Extrudo Bečice
 8594199521399|Trinkhalme|
 8595008110711|Brusinky|aro

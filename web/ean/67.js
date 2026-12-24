@@ -49,7 +49,7 @@
 0049000558951|Sprite čaj|Sprite
 0050000765799|Coffee mate|Nestlé|542|2.4|57|33.8||50|1|||
 0050255932007|Cacao Selection Dark Chocolate|Ritter Sport|593.8|6.2|43.8|43.8||37.5||0||
-0051841777255|34474 aspall draught|
+0051841777255|Aspall draught|
 0054900000615|Diet dr pepper|Dr Pepper
 0055000375399|Coffee almond|Häagen-Dazs|290|4|21|21||19|11|0||
 0055000382823|So Juicy|Maggi|294.1|11.8|58.8|5.9||23.5|1.2|15.29||
@@ -415,7 +415,7 @@
 4002442803047|Kapern|Iska|35|2.3|1.7|0.9|0|0.5|0.2|||60
 4002468231015|Schmelzkäse, streichfähig|K-Classic
 4002547861607|Bordolino|il Marinaio
-4002566006119|Hirtenkäse traditionell (|Gazi|307|14|1.8|27|0|1.8|18|2.8||1500
+4002566006119|Hirtenkäse traditionell|Gazi|307|14|1.8|27|0|1.8|18|2.8||1500
 4002566010727|Grill- und Pfannenkäse Chili|Gazi|323|23.5|1|25||1|16.7|2.8||200
 4002575181159|Edelmarzipan Kartoffeln|Zentis|447|8.9|57|20||57|1.7|0.01||150
 4002575583847|Marzipan-Ei mit Eierlikör|Zentis|428|6|68|13||67|1.2|0.01||500
@@ -895,7 +895,7 @@
 4068263051111|Waffles|Biacotto|450|3.8|59|21.9|1|38.9|14.8|0.63|42|
 4068264029287|Burnt Ends|Trauer Joe's|301|16|5.2|24|0|4.1|9.6|2.2||
 4068264029799|Hähnchen Bratwurst Sweet-Tomato|Aldi BBQ|137|17.3|0.3|7.4||0.3|1.9|1.36||
-4068706414695|Jalapeño Rote Jalapeno Abtropfgewicht (ATG) = 160 g; 370-ml-Glas 0.79€ (kg =|Aldi Trader Joe's
+4068706414695|Jalapeño Rote Jalapeno Abtropfgewicht (ATG) = 160 g; 370-ml-Glas|Aldi Trader Joe's
 4068706494055|Zuckerdekor|Back Family
 4068706569319|Red Lentils Strickli||351|26|55|1.8|5.4|1.5|0.6|||250
 40693095|Pils|Distelhäusee
@@ -1721,7 +1721,7 @@
 7617014188391|Espresso|Nescafé
 7622201149543|Dairy Milk Chocolate|Mondelez|516|8|63.6|26|1.9|51.6|17.5|0.59|21.5|36
 7622201784423|Darkmilk|Milka
-7622202337895|Hollow Milk Chocolate Egg Containing Milk Chocolate Buttons (|Cadbury Dairy Milk|534|7.5|57|30|2.1|56|18|0.06|90|
+7622202337895|Hollow Milk Chocolate Egg Containing Milk Chocolate Buttons|Cadbury Dairy Milk|534|7.5|57|30|2.1|56|18|0.06|90|
 7622210476135|Véritable Petit Beurre|LU|435|7.9|72|12|3|23|7.5|1.38|8.3|600
 7622210477927|Toberlone Honey Almond|Toblerone|495|5.1|62|24|2.8|61|14|0.11||360
 7622210652775|Choco Brownie|Milka|468|4.8|48|29|1.7|38|12|0.3||
@@ -1977,20 +1977,20 @@
 8480000820327|Valencianas|Mercadona|445|5.7|54|22|1.9|27|2.7|0.9|29|700
 8585002469991|Vištienos sultinys|Maggi
 8585030353255|Sirup s příchutí bezový květ|Natur Farm
-8585030353767|137277 popcorn CBA|
+8585030353767|Popcorn CBA|
 8586000516199|Grécky lightstajl|Zvolenský
-8586000923751|401165 petržlenová vňať|
-8586014358631|407000 korenie citronove|
+8586000923751|Petržlenová vňať|
+8586014358631|Korenie citronové|
 8588002696039|Rezance polievkové|Hedan
-8588003231079|447083 semienka citron bez cukru|
+8588003231079|Semienka citron bez cukru|
 8588004918375|Balila Lemon|
-8588005556071|361537 čaj Jarná očista|
+8588005556071|Čaj Jarná očista|
 8588007709543|Instant oats|
-8592084417895|Ovocná kašička Borůvka, jablko a oves|Sunar
+8592084417895|Ovocná kašička borůvka, jablko a oves|Sunar
 8592890005095|Ostravská klobása|Řezníkův talíř
 8594001046119|Zmrzlina, pistáciová|Prima
 8594009210727|Gyrosgewürz|Vegana
-8594011985255|Uzené Mandle|IBK Trade
+8594011985255|Uzené mandle|IBK Trade
 8594023925607|Spring water|
 8594064050535|H Gin|
 8595100809063|Roh-Rohrzucker weiß|

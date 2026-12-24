@@ -892,7 +892,7 @@
 4068331140037|Schweinegehacktes im Glas|Wurstwelt
 4068500892613|Kichererbsen|Stollenwerk
 4068706535109|Gekochte Eier|Landfreude
-4068706562501|Brot Backmischung Classic (dunkel braun) 600g 2.99€ 1kg 4.98€|Aldi Bio
+4068706562501|Brot Backmischung Classic (dunkel braun)|Aldi Bio
 4068706959301|Kräuter Schnittkäse|Milsan
 4069365645253|Scharfe Sauce Chili|
 4070308103877|Bunt dragierte Erdnüsse|Choviva|522|9.2|56|28|4.4|54|11|0.09||300
@@ -1010,7 +1010,7 @@
 4260159450309|Hanfprotein|Lebepur
 4260159950021|Olive oil|Ghorban|828|0|0|92||0|13|0||500
 4260165696197|Auflauf Fix|Hermann Gewürze
-4260165698245|Tee Sencha (China) 100g 3.79€ 1kg 37.90€|Herrmann Gewürze Premium Qualität
+4260165698245|Tee Sencha (China)|Herrmann Gewürze Premium Qualität
 4260175836101|Jung Orangensaft Orange|Jung Orangensaft|45|0.7|9.4|0.2|0.29|9.4|0.1|0.01||
 4260176721093|Ajvar scharf|Herr Edelmann|69|1.1|6.9|3.5||6|0.41|1.5||370
 4260176723653|Eierschwammerl|Herr Edelmann
@@ -1044,7 +1044,7 @@
 4260347896773|BBQ Butter|Ankerkraut|240|7.8|40|2.5||30|0.5|||190
 4260348157125|Gemüsebrühe hefefrei|Bio & So|186|2|38|2||5.3|0.4|46.6||330
 4260355584709|Hanföl nativ|Bio Planete
-4260360271045|Brötchenkorb, 6 Stück- 3,78€=0,63€ je/18.6.22/13.7.22/24.9|Nur Puur
+4260360271045|Brötchenkorb, 6 Stück-|Nur Puur
 4260360271557|Apfelmus|Nur Puur
 4260365590981|Hafervoll Fruit Flapjack||401|7.4|56|15||27|2|0.1||
 4260380566213|Rice Pudding|N Performance|373|8|83|1|0.1|0.1|0.4||50|
@@ -1982,15 +1982,15 @@
 8480000349637|Mezcla de semillas|Hacendado|598|23|2.4|52|14|2.4|6.9|0.02|15|200
 8480000399045|Gazpacho blanco de almendras|Hacendado|98|2.1|2.6|8.5|1.4|0.4|0.9|0.88|330|330
 8501110080453|Club Anejo 7|Havana
-8585001200069|447009 minerál|
+8585001200069|Minerál|
 8586000410053|Karička|
-8586004536773|233142 čaj lynforegen|
-8586009030597|098141 Slovakia z pece|Slovakia
+8586004536773|Čaj lynforegen|
+8586009030597|Slovakia z pece|Slovakia
 8586009410245|Finca Caffé Espresso de Luxe káva zrnková|Popradská
 8586022210501|Vitality Complex Drink|GymBeam
-8586022779589|Elit salam deli|
-8586025851077|401175 kor. punč|
-8588000032709|361016 čaj zelený|
+8586022779589|Elit salám deli|
+8586025851077|Korenie punč|
+8588000032709|Čaj zelený|
 8590421014981|Švestky sušené|Albert
 8593807333317|Dezert se šlehačkou s vanilkovou příchutí|Boni
 8594002674885|Tyčinka|Crip crop
@@ -2000,7 +2000,7 @@
 8594023941317|Bio mrkev|
 8594060005829|Zero pro|
 8594071504069|Toast crock/'|Carrefour Extra
-8594073178565|UniSport Zero Broskev & maracuja|Nutrend
+8594073178565|UniSport Zero broskev & maracuja|Nutrend
 8595011137989|Kolagen forte|
 8595072617413|Tubičky|
 8595100826053|Škorcový cukr|Gustito
@@ -2206,7 +2206,7 @@
 9556001233349|Kit Kat Chunky Peanut Butter|Nestlé|530|9|57|28||45|16.7|0.14||
 9556001278661|Soupy Noodles Thai Tom Yum|Maggi|90.2|1.9|12.2|3.7|0.65|0.57|1.6|0.95||
 9556001311429|2 Minute Noodles Vegemite|Maggi|199.4|4.3|28.8|7.4||1.2|3.3|1.55|145|
-9556437001413|12001065 cocon mango pudding|Lidl|76|0.4|18|0.2||16|0.1|0.22|80|480
+9556437001413|Cocon mango pudding|Lidl|76|0.4|18|0.2||16|0.1|0.22|80|480
 96336069|Cucumbers in Brine|
 9670205479621|Ruinart Rose|Champagner
 9777100362437|Potato Snack Pot Bacon & Onion XXL|Knorr|88.7|2.6|11|3.6|1.8|2.1|0.69|0.66|364|

@@ -372,7 +372,7 @@
 4002391332803|Wild Berry|Aperito
 4002575627459|Bio Konfitüre|Andechser
 4002671155139|Hirtencreme Tomate Basilikum|Patros|215|10|2.2|18||1.9|12|2||150
-4002674043075|Ostmann Fuchs-Gruppe Kerbel gerebelt 8g 1.99€ 248.75€|Fuchs-Gruppe|51.2|3.3|4.7|0.93|5.5|1.9|0.25|0.28||8
+4002674043075|Ostmann Fuchs-Gruppe Kerbel gerebelt|Fuchs-Gruppe|51.2|3.3|4.7|0.93|5.5|1.9|0.25|0.28||8
 4002674072259|Estragon|Ostmann
 4002674121667|Herzhafte Pilzpfanne|Ostmann
 4002674193091|Knoblauch gefriergetrocknet|Ostmann
@@ -547,7 +547,7 @@
 4027468000195|Ajvar|Demeter
 4027731002307|Waldbeer-Früchte-Müsli|C.F. Rolle|348|8.8|65.3|3.5|9.6|20.7|0.5|0.03||375
 4027900116163|Zimt Zucker|Fuchs|390|0.2|96.1|0||95.1||0||
-4027900117955|Edeka Gewürze Fuchs Zitronenpfeffer 775g 5.09€ 1kg 67,87€|Fuchs
+4027900117955|Edeka Gewürze Fuchs Zitronenpfeffer|Fuchs
 4027900244675|G - Pfeffer schwarz gemahlen (offen)|Fuchs
 4027900320195|Grobes Salz mit Paprika und geröstetem Knoblauch|
 4028452262339|Kuhbonbon|Savitor
@@ -618,7 +618,7 @@
 4047247217347|Kalbsgeschnetzeltes||165|14|2|11||1|1.7|2.1||
 4047247395267|Eistee Wildkirsche|Westminster
 4047247423939|Herringsrollchen|
-4047247522755|Weinbrand 36% Vol. 1.49E 0,1 Liter Flasche 1-Liter 14.90€|Aldi Regent
+4047247522755|Weinbrand 36% Vol. 1.49E 0,1 Liter Flasche 1-Liter|Aldi Regent
 4047247646659|Vegane Currywurst||165|7|16|7.5||10|0.6|1.8||220
 4047247671491|Scheurebe|Andreas Oster Weinkellerei
 4047247876803|Wildpreiseöbeeren|Sweet Valley - Aldi|165|0|40|0|0|39|0|0||
@@ -1582,7 +1582,7 @@
 7613035715523|Lion mini|Lion|475|5.6|65.6|20.8||42.3|11.1|0.53||
 7613035989443|Le Bon Paris Au Torchon conservation Sans Nitrite|Herta|105|20|0.5|2.5|0.5|0.5|1|1.8||140
 7613036049603|Quality street|Quality Street|465|3.3|68.1|20||57.5|11.1|0.23||
-7613036427203|Nestle Original Wagner Die Backfrische Diavolo 360g 1.99€ 1kg 5.73€|Original Wagner|196|8.8|27|5.1|1.9|3.8|2.2|1.1|350|350
+7613036427203|Nestle Original Wagner Die Backfrische Diavolo|Original Wagner|196|8.8|27|5.1|1.9|3.8|2.2|1.1|350|350
 7613036604611|Eko|Nestlé|343|5.7|73.7|0.4||5.5|0.1|0.23||
 7613036677059|Perrier strawberry|Perrier|0|0|0|0||0|0|0||
 7613037064131|Nestle|Aquarel
@@ -1852,17 +1852,17 @@
 8480000206275|L Casei Fresa|Mercadona|65|2.4|10.3|1.5||10.2|1.1|0.1||1200
 8480000236227|Queso rallado especial fundir|Hacendado|284|19|7|20||0.5|13|1.5|40|
 8480000260291|Garbanzos Bote|Mercadona|90|5.5|9.5|2.2|4.7|0.7|0.5|0.8||570
-8586000923331|400687 zázvor mletý|
-8586009415363|233412 čaj citrón zázvor|
-8586009417411|366098 Popradská Crema Intenso káva zrnková|Popradská
-8586014358723|401416 poľovnícky guláš|
+8586000923331|Zázvor mletý|
+8586009415363|Čaj citrón zázvor|
+8586009417411|Popradská Crema Intenso káva zrnková|Popradská
+8586014358723|Poľovnícky guláš|
 8588000057283|Tekov smoked|Levické mliekárne
-8588000993987|366016 káva zlatý výber|
+8588000993987|Káva zlatý výber|
 8588009184195|Algroo aloe yuzu and lemon|
 8593837268931|Medová hořčice|Vitana
 8593837273539|Špagetka s masem a rajčaty|Hamé
 8593868007875|Lime|Miller
-8594057829827|Plnotučná Hořčice|Haas
+8594057829827|Plnotučná hořčice|Haas
 8594070275267|Jus de pomme|Carrefour
 8594186830787|Zahuštěná šťáva černý rybíz a aronie|Bohemsca
 8594225240003|Daily Vitamin & Mineral Drink Powder – Orange, Passion Fruit & Lime|Liftment

@@ -749,7 +749,7 @@
 4056489411901|Queues de homard américain|Deluxe|84|19|0.5|0.9||0|0.2|0.6||200
 4056489426493|Charcuterie volaille|Lidl|191|14|2|14||0|0|2||
 4056489428541|Boneless Country Style Pork Ribs with Barbecue Sauce|Lidl|214.3|10|15|12.1|0|12.9|4.3|1.64|140|453.6
-4056489455165|Kombucha Frutos Rojos (|Solevita|15|0.2|4|0||2.5|0|0.01||250
+4056489455165|Kombucha Frutos Rojos|Solevita|15|0.2|4|0||2.5|0|0.01||250
 4056489455677|Weißer Burgunder|Baden
 4056489457725|Slow Cooked Bacon Bomb Käse BBQ Füllung|Gustoland|259|17|1.5|20||1|9.1|1.5|450|450
 4056489477693|Thaimix|Lidl|42|3.6|4.4|1||3|0|||
@@ -807,7 +807,7 @@
 4061458029117|Heringsfilets Gourmetplatte|Almare Seafood|214|11|7.1|15||4.6|2.2|0.89||200
 4061458029629|Bratöl aus Färberdistel|Bellasan|828|0|0|92||0|8|0||750
 4061458032445|Schoko-Drink|Milfina|81|3.7|8|3.7||7.8|2.6|0.12||500
-4061458061117|Aldi RIO D'oro Apfelsaft naturtrüb 100% Premium Direktsaft 1.49€ 2023 1l 1.19€|Rio d'Oro|46|0.5|11|0.5||10|0.1|0.01|250|1000
+4061458061117|Aldi RIO D'oro Apfelsaft naturtrüb 100% Premium Direktsaft|Rio d'Oro|46|0.5|11|0.5||10|0.1|0.01|250|1000
 4061458082365|Karamellisierte Cashewkerne|Kreta Food|515|12.2|54.9|26.7|2.9|46.3|4.6|0.01||120
 4061458127165|Glaskeramik Reiniger|Zekol
 4061458129725|Power Eiweiß Riegel|Nultinorm|415|31.8|38.6|16||28.8|9.6|0.08|45|45
@@ -1956,7 +1956,7 @@
 8445290244413|L'escargot blanc|Lanvin|557|6.3|55.2|34|2.3|54.7|16.1|0.14|16.3|362
 8445290467645|Superiore Poche 1kg Café Grain 100% Arabic|Nescafé
 8445290618429|Voie gras|Garden Gourmet|432|6.6|3.5|43|1.7|1.1|14.2|0.9||
-8445291531581|368128 Nescafe cappuccino|Nescafé|399|8.7|67.1|9.5||46.8|8.1|0||
+8445291531581|Nescafe cappuccino|Nescafé|399|8.7|67.1|9.5||46.8|8.1|0||
 8445291734333|Le Classique soja et blé duo pack x4|Garden Gourmet|150|17.4|6.8|4.7|5.5|1.8|0.5|1.2|86.2|345
 8445291762237|Veg.Schnitz.cris.tw|Garden Gourmet|225|15|12.9|11.5|5.2|1.1|1.7|1.1||180
 8445292045629|Nescafe|
@@ -1966,13 +1966,13 @@
 8585000208189|Verbena light cukor 60G csipkebogyó|
 8585002438461|Groente Bouillon Minder Zout Meer Kruiden|Maggi
 8585002444349|Bouillon Mediterraans|Maggi
-8586009412669|233301 čaj jablko škorica|
-8586010423357|137251 vepysnack kečup|
+8586009412669|Čaj jablko škorica|
+8586010423357|Vepysnack kečup|
 8586015136573|Red hot strips|Tomcio Paluch
-8588000054589|361550 čaj rakytnik|
-8588004129085|Preto ryba žilina Rybí Salát exklusiv|
-8588007104317|Jahodovy jogurt|
-8590132017981|Svarene vino|
+8588000054589|Čaj rakytník|
+8588004129085|Preto ryba žilina rybí salát exklusiv|
+8588007104317|Jahodový jogurt|
+8590132017981|Svarene víno|
 8590311205949|Freeze Pop imp|
 85922365|Pork rinds|Lay's
 8594000097853|Polomáčené kukuřičné chlebíčky s mléčno kakaovou polevou|Racio
@@ -1989,7 +1989,7 @@
 8595006310205|Kuřecí párky Klausovky|Vodňanské Kuře
 8595012234045|Špičky tvarohové a makové|Pekárna Srnín
 8595054906429|Dobri crunchy Muesli|Magador
-8595072600125|835007 Želatína na stuz. kremov|
+8595072600125|Želatína na stuz. kremov|
 8595081572413|Vlašské jadrá drť 2-4mm SK|
 8595602569533|Brit Care Raw Treat kurczak łosoś|
 8606103380029|Kos|

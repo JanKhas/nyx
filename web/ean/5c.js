@@ -400,7 +400,7 @@
 4002221039452|Wildapfel & Zimt|Yasashi
 4002239495004|Griechische Oliven|Dittmanns
 4002359008092|Uncle Ben's Provençale|Uncle Ben's|59|1.1|6|3.1|1.1|3.7|0.4|0.75||395
-4002359020124|Aldi Mars GmbH Mirácoli Sauce XXL In der Sorte Basilikum 2.49€ 675g Glas 1kg|ALDI Miracoli|58|1.1|8.7|1.1|1|5.6|0.1|1.7||675
+4002359020124|Aldi Mars GmbH Mirácoli Sauce XXL In der Sorte Basilikum|ALDI Miracoli|58|1.1|8.7|1.1|1|5.6|0.1|1.7||675
 4002442817884|5-Fruchtcocktail|BelSun|70|0.6|15|0.5||15|0.1|||410
 4002442819932|Sandwich Gherkin Slices|K-Classic|35.4|0.5|6.9|0.5||6.8|0.1|1.08|300|
 4002457001308|Dinkelmehl Vollkorn|Rosenmehl|357|13|64|3.6|8.3|3.9|0.5|0.01||400
@@ -655,7 +655,7 @@
 4047247571036|Käse-Kabanossi|Anhalter Fleischwaren|379|24|1|31|0|1|12|3.8|8|250
 4047247692892|Garnelen Knoblauch-Chilli|Golden Seafood|92|12.5|2.7|3.5||0.6|0.4|2.85|400|
 4047247768924|Latte Espresso - Milsani||56.4|3|8.2|1.2||8.2|0.79||330|
-4047247994460|Ziegenkäsespezialität Ziegencreme Natur, 150g Aus der Kühlung 1.99€ Packung 1|Aldi / Milsani|243|4.4|4.6|23|0.2|2.6|17|1.2||150
+4047247994460|Ziegenkäsespezialität Ziegencreme Natur, 150g Aus der Kühlung|Aldi / Milsani|243|4.4|4.6|23|0.2|2.6|17|1.2||150
 4047247994972|Soft Balsam Aloe Vera|Lacura
 4047777011804|Real nature jagnięcina senior|
 4047777057628|Sg medium senior kurczak|
@@ -1081,7 +1081,7 @@
 4270000702556|Rotkorn|
 4270000783708|Echter deutscher Honig|
 4270003359580|Mein alkoholfreier Rosé Cuvée|Live Well Beverages
-4270003539548|Brownie Zartbitterschokolade 320g 4,29 € Inhalt: 0,32 Kilogramm (13,41 € / 1|Lotte|547|6.8|51.5|33.6||50.8|8.7|0.01|20|320
+4270003539548|Brownie Zartbitterschokolade|Lotte|547|6.8|51.5|33.6||50.8|8.7|0.01|20|320
 4280000406620|Bio-Eier|Dein Land-Ei
 4280000690012|Weizenmehl|Weitersbach
 4280000756060|Kartoffel Annabelle|Jan Schnepel
@@ -1406,7 +1406,7 @@
 5744005210716|Ad Mortem Alba|Bad Seed Brewing
 5762385003612|Pancetta Leggermente Affumicata a Cubetti|Tulip
 5774540412252|Kalendarz adwentowy|IKEA|531|6|53|32||46|18|0.24|11.5|
-5900014000476|Světlý Ležák|Zatecky
+5900014000476|Světlý ležák|Zatecky
 5900014001244|Peppies|Okocim|493|5.6|56|27|2|2.4|2.5|2.8||330
 5900020025692|Corn flakes Honey Nut|Cereal Partners Poland Toruń-pacific|397|7.6|79.2|4.4|5.1|26.8|1|1.23||450
 5900038002524|Celiko|Celiko|363|0|90|0||89|0|2||17
@@ -1584,7 +1584,7 @@
 7315122039900|Iskub Orange flavour|IKEA
 7316110002524|Crispy pear|Fun light
 7318690136156|Mjölk 3.0%|ICA|59|3.5|4.6|3|0|4.6|1.9|0.09||1500
-7319599031900|3 S-Bag Ultra Long Performance 12,49€ zzgl. Versand|Aeg Gr210
+7319599031900|3 S-Bag Ultra Long Performance|Aeg Gr210
 73204060|Solid 225|Maurten|366|4.6|72.7|5.5|3.5|35.3|0.9|1.1|55|55
 7331217010012|Bulgur|Sevan
 7340001808988|Salty fudge spread protein bar|Barebells|365|34|32|15|6.9|3.1|7.8|1.67|45|
@@ -1925,9 +1925,9 @@
 8480017263964|Patatas Enteras|Día|52|1|11|0||0|0|||
 8584057007196|Carbonara|Knorr
 8585027935068|Nature graužikams|
-8586009415516|233227 čaj repík|
+8586009415516|Čaj repík|
 8586015392092|Paradicsom – fürtös koktélparadicsom|Aldi
-8588000032860|361022 čaj zelený citrón|
+8588000032860|Čaj zelený citrón|
 8588001926236|Škvarková pomazánka|Jav
 8588004918108|Balila Pistachia|
 8588009106012|Choco Chip|Aha Cookies
@@ -1938,7 +1938,7 @@
 8592337361500|Uheracek|
 8592368500060|Strouhanka|Odkolek
 8592784900444|Smetana 12%|Boni
-8593837244508|Hrachová se slaninou Velká rodinná|Vitana
+8593837244508|Hrachová se slaninou velká rodinná|Vitana
 8593868007516|Coors bottle|Coors
 8594001040476|Masové knedlíčky ve svíčkové omáčce|Dobroty babičky Kláry
 8594014238556|Tuniak žltoplutvý steak|
@@ -1946,7 +1946,7 @@
 8594188960604|Merlot|Mystery collection
 8594404110172|Bier|
 8595012061276|Würzmischung für koreanische Karroten und Salad|
-8595072601948|Venecky|Dr.Otker
+8595072601948|Věnečky|Dr.Otker
 8595240907612|Peruánská quinoa tříbarevná|Druid
 8595602569564|Brit Care raw treat ryba indyk|
 8595606204508|Kotlíkové arašídy|Bohemia Chips
@@ -1973,7 +1973,7 @@
 8710472001116|Hazelnut Spread Without Palm Oil|The Flower Farm|547|5.6|55|34||53|5.2|0.03|15|375
 8710745810780|Croustines emmental et graines de courge bio|Biotiful|480|21.2|49|19.7|11|10|7|1.9|25|200
 8710871413084|Volkoren pita broodje|1e de Beste|178|7.3|31.7|1|||||80|400
-8710908948060|Tom Kha Gai Suppe (|Knorr|54|1.8|3.9|3.5|0.5|1.8|0.7|0.8|390|390
+8710908948060|Tom Kha Gai Suppe|Knorr|54|1.8|3.9|3.5|0.5|1.8|0.7|0.8|390|390
 8710912300380|Vegetarische Chik'n Crispy Sticks|Valess|230|11|23|9.4|4.8|0.6|1.2|1.3|96|160
 8710998538844|Peanut Butter Cups|Reese's|531|10|58|29||53|11|0.76|39.5|
 8711000518236|Ice coffee|Jacobs|417|7.7|77|8.2|2.3|57|8.1|0.71||18

@@ -832,7 +832,7 @@
 4061458146692|Neuseeländische Hirschsteaks||106|19|0.5|3.1||0.5|1.4|1.2||400
 4061458154116|Griechische Minirollen Käse|
 4061458154628|Spülmaschinen-Pfleger|Alio
-4061458175876|Gemüse Oliven Kalamata ohne Stein 350g 1.69€ 1kg 4.84€|Aldi Gourmet Finest Cuisine|288|1.7|1.4|30||0.5|2.6|3.4||350
+4061458175876|Gemüse Oliven Kalamata ohne Stein|Aldi Gourmet Finest Cuisine|288|1.7|1.4|30||0.5|2.6|3.4||350
 4061458177412|Vier-kornbrot|Trosdorfer Landbäckerei|219|6.3|40|2.1||2|0.5|1.2|50|
 4061458224260|Tortelloni mit Spinat und Ricotta|Gourmet Finest Cuisine|266|9.4|38|8||2.9|3.5|||250
 4061458231428|Schweinefilet-Medallions (Ofenschale)|Lidl
@@ -1952,10 +1952,10 @@
 8480000331908|Alcaparras en vinagre|Hacendado|34|2.6|6.7|0.4||0|0.1|6.5||135
 8501110081412|Rum|Havanna
 8530029327236|Ketchup|Heinz
-8586009410436|366190 káva extra špeciál|
+8586009410436|Káva extra špeciál|
 8586015136900|Pečené kura so slaninkou|Grotto
 8588003671172|Kachní sádlo|Jav
-8590345411972|Šunkový Salám|Clever
+8590345411972|Šunkový salám|Clever
 8592373054084|Špargľa zelená 12/16 čerstvá zväzok|
 8593085067140|Blütenhonig|Milk
 8593894803588|Belvita Petit Déjeuner Chocolat|LU
@@ -2186,7 +2186,7 @@
 9415077182596|Sweet & Salty Popcorn|Pams|126.4|2.3|12.9|7|2.7|0.2|3.4|0.71|28|
 94205060|Kiwi Gold|Zespri
 9555589211268|Coca Cola|Coca-Cola|1|0|0|0||0|0|0||
-9556001127556|16000173 maggi cube tomyam|Maggi
+9556001127556|Maggi cube tomyam|Maggi
 9556001128836|Perisa kari|Maggi|434|9.4|62.5|16.3||2.4||4.18|79|79
 9556001204356|Nestlé|Nestlé
 9556027010948|Tiger Remix Yuzu Lime|

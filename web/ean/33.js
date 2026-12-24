@@ -220,7 +220,7 @@
 29013043|Bockwurst|Landbeck|239|14|0.5|20||0.5|7.7|2||
 29013555|Luftgetrocknete Edelsalami|Casino|390|22|1|33|4.5|1|14|4||650
 29035571|Nuss-Ecken|Conradl|507.8|8.1|44.6|33||27.5|10|0.08|44|
-29062195|Zitronen Kl.1 500g 0.89€ 1kg 1.78€|Aldi Obst
+29062195|Zitronen Kl.1|Aldi Obst
 29063475|Gänsebrustfilet||150|25.3|0.9|5||0.9|1.5|4.1||
 29063987|Hafer-Vollkornbrot|Goldähren
 29065523|Gouda gerieben|Hofburger|358|24|2.4|28||0|18|2|30|250
@@ -350,7 +350,7 @@
 3856021305139|Salted Chips|Chio|582|5.4|55|37|5.7|0.8|3.5|1.7||90
 3856025865523|Ajvar mild|Campo|149|1.8|19.2|6.7||1.8|0.7|1.87||
 3858887582259|Sparkling Cider Pear Flavour|Somersby|61|0|8.7|0|0|8.4|0|0|330|330
-3858887683123|391040 droždie fala|
+3858887683123|Droždie fala|
 3858893690931|Schwarzer Pfeffer|S extra
 3859892800819|Krembanen|Choco Royal Luxury Products|406|1.6|73.1|11.9||42.7|3.3|0.02|17|
 3859892873011|Hummus|Sana|295|6|13|24||0.2|3.5|0.5||250
@@ -1255,7 +1255,7 @@
 5038862135603|Plus green de star|Innocent|40|0|10|0||9|0|0|150|750
 5050083545139|Rice Krispies|Kellogg's|387|7|86|1.2|2|7.9|0.4|1||340
 5051007114035|Hazelnuts in cinnamon|Tesco|585|6.9|46|41|3.9|42|17|0.19||
-5051007164979|Toustový Chléb Světlý|Tesco|244|7.8|51|1.4|2.1|2.9||1.18||
+5051007164979|Toustový chléb světlý|Tesco|244|7.8|51|1.4|2.1|2.9||1.18||
 5051007165235|Cocoa cereal pillows|Tesco|443|7.9|57|19|6|23|6.8|0.31|30|
 5051007165747|Chocolate Almonds|Tesco|564.3|10|47|37|2.9|47|16|0.12||
 5052319468595|British chicken thighs|Tesco|180.2|17.6|0|12.2|0|0|6.3|0.25|290|430
@@ -1967,14 +1967,14 @@
 8480000679475|Pizza Fresca 4 Quesos Formaggi|Hacendado|280|14.7|27|12.3||1.8|7.4|1.18|400|
 8501110084659|Rum|Havanna
 8585002469939|Ekologiškas daržovių sultinys|Maggi
-8588000032563|366018 káva štandard|
-8588005556019|361539 čaj jablko škorica|
-8588009536307|BIO A2 Mlieko|Zelený Klátov
+8588000032563|Káva štandard|
+8588005556019|Čaj jablko škorica|
+8588009536307|BIO A2 mlieko|Zelený Klátov
 8590079004211|Pálivé feferony|Efko
 8594002080051|Vřídelní oplatky|Karlovarská Pekárna
-8594006662963|Pudding Jahoda|Amylon
+8594006662963|Pudding jahoda|Amylon
 8594015028019|Škvařené vepřové sádlo|Múúú
-8594025970995|Vejce M Volný Výběr|
+8594025970995|Vejce M Volný výběr|
 8594057145651|Nelken Ganz|Pohoda
 8594060005683|Creatine|
 8594160320051|Kojenecká voda|AQUA Radiměř

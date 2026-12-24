@@ -850,7 +850,7 @@
 4061445293545|Lieblingsbohnen - Ganze Bohne|Eduscho
 4061457983977|Orangensaft|Rio d'Oro|44|0.8|9|0.5||9|0.1|||1000
 4061458009065|Kieler Sprotten|Armada|427|13.6|0.5|41.4||0.1|5.6|1.5||
-4061458009577|GUT BIO Bio-Knusperknäcke-Snack - Tomate Käse & Sesam 150g 1.85€ 1kg 12.33€|Dr. Klaus Karg|429|14|54|15|11|3.9|4.3|1.1||150
+4061458009577|GUT BIO Bio-Knusperknäcke-Snack - Tomate Käse & Sesam|Dr. Klaus Karg|429|14|54|15|11|3.9|4.3|1.1||150
 4061458020329|Joghurtminis - mild|Desira|85|2.4|12.1|3||12|2.1|0.08||400
 4061458038249|Jack's Farm Cevapcici|Icehouseconvenience|240|16|1|19||0.5|9.5|1.2|150|1000
 4061458042857|Calvados V.S.O.P|
@@ -1049,7 +1049,7 @@
 4255719316713|Protein Flips|More
 4255900401129|Whey Protein Caramel Macchiato|IronMaxx|378|68|12|5.9||8|3.5|1.28|30|
 4260000931049|Pfefferminze|Seda|57.6|3.5|5.3|0.84|7.4|5.3|0.22|0.08||20
-4260007244265|Kringelgebäck  Malütki Honig|Slco
+4260007244265|Kringelgebäck Malütki Honig|Slco
 4260011150057|Unertl Bio-Weiße||26|1|5.3|0||1.9|0|||
 4260011998697|Chilli-Salz|Herrmann
 4260020420073|Kreation Ellwanger G Weißwein trocken|BE Ellwanger
@@ -2032,10 +2032,10 @@
 8588008810217|Pařížská|You vegan
 8588010097385|Soft & Creamy Protein Caramel Flavour|Bauli
 8590014811881|Expresso tea|
-8590185002217|Kecup|aro
+8590185002217|Kečup|aro
 8592890007785|Jitrnice|
 8593837273577|Špagety masovo-zeleninová směs|Hamé
-8594001247721|Skyr boruvka|
+8594001247721|Skyr borůvka|
 8594001401321|Dobrý sirup malina|Dobrá voda
 8594002786281|Zakysaná smetana 12%|Mlékárna Kunín
 8594009162729|Bramborová kaše s mlékem|Labeta
@@ -2051,7 +2051,7 @@
 8595231216617|Tonica Originale|
 8595241519593|Makrela v tomatu|Giana
 8595643807977|Brazil Nuts Natural|Yutto
-8595674630889|Bio Kokosová Mouka|Allnature
+8595674630889|Bio kokosová mouka|Allnature
 8595674654953|Černá sůl|Alnature
 8606002112745|Mladi Kajmak|Somboled|481|4.6|3.2|50||3.2|32|0.8||100
 8606109465065|Pileći file|Nature's Promise|96|23.2|0.2|0.3||0.2|0.07|0.12||480
@@ -2183,7 +2183,7 @@
 9008050253033|Fettuccine uovo|De Cecco|367|15|66|4.2||2.4|1.3|0.13||500
 9008403023337|Alpen Gin|
 9008695963625|Basilikum|Iglo
-9008700155625|Zitronen Spritzer naturtrüb (|Rauch|19|0|4.2|0||4.2|0|0||
+9008700155625|Zitronen Spritzer naturtrüb|Rauch|19|0|4.2|0||4.2|0|0||
 9009700303337|Balance Juicy Apfel-Cranberry|Vöslauer|16|0.1|3.8|0.1||3.8|0|0.01||750
 9009865009129|Thai Red Chicken Curry|Simply Good|166|6.3|17|7.9|0.8|2|5.8|1.1||350
 9010128013289|Bcaa amino|Women's best
@@ -2253,7 +2253,7 @@
 9551022471657|Carbonated Flavoured Drink|Schweppes|20|0|4.7|0||4.6||0.04|180|
 9555369944553|Protein Bar Cookies and Cream|Quest|333.3|35|35|13.3|25|1.7|4.2|1.17||
 9556001297129|White Coffee Hazelnut|Nescafé
-9556001316073|17001225 Milo Bites Double Choc|Nestlé|520|8|56|28||48|16|0.3|25|25
+9556001316073|Milo Bites Double Choc|Nestlé|520|8|56|28||48|16|0.3|25|25
 9556001601001|Chilli sauce|Maggi|177|0|44.3|0||37.9|0|2.45|10|500
 9600905167337|Cocoa muffins mini|Prozis|292|6|37|16|3.8|3.5|3||30|
 96181737|Energy bar|High5|328|4.3|66|4.3||35|0.8||55|

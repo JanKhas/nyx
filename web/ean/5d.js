@@ -808,7 +808,7 @@
 4061458015837|Mini-Wiener|Güldenhof|258|14|1|22||0.7|7.9|2.2|160|
 4061458016605|Tiroler Almjause|Handl Tyrol|300.9|29|0.5|19||0.5|7.6|3.5||
 4061458020701|Bio-Ravioli mit Tomaten und Mozzarella|Aldi Bio|181|8.4|25.9|4.3|2.6|2.9|2.3|0.93||250
-4061458043229|ROI DE Trefle Käse Französischer Weichkäse 200g 1.98€ 1kg 9.90€|Aldi Roi DE Trefle Käse|343|16|0.5|31|0|0.5|22|1.3|30|200
+4061458043229|ROI DE Trefle Käse Französischer Weichkäse|Aldi Roi DE Trefle Käse|343|16|0.5|31|0|0.5|22|1.3|30|200
 4061458044509|Creme Noblesse Lachs|Hofburger
 4061458109789|Kirsch Banane Instant|Westminster|20|0|4.8|0||4.7|0|||
 4061458115421|Rote Linsen Risoni||343|23|56|1.7||2.2|0.3|0.01||250
@@ -832,7 +832,7 @@
 4061459760989|Paprika grilliert|King's Crown|40|1|6.9|0.5||6.8|0.1|0.85||400
 4061459807325|Coceur Bio Kakao|Coceur
 4061459858525|Karamell gebäck|Biscotto|487|5.7|73.9|18.4||33.6|8.6|0.05|6|400
-4061459863901|GUT Drei Eichen Edelsalami XXL Geräuchert Aus der Kühlung 1.59€ 180-g-Packung|Aldi Gut Drei Eichen|380|22|1|32||1|13.8|4||180
+4061459863901|GUT Drei Eichen Edelsalami XXL Geräuchert Aus der Kühlung|Aldi Gut Drei Eichen|380|22|1|32||1|13.8|4||180
 4061461004125|Solid white tuna albacore in water|Northern Catch|130|28|1|1|||||142|141.7
 4061461229917|Erdnusskerne - geröstet und gesalzen|Farmer|645|29|9|53|7.9|4.2|9.2|0.98||200
 4061461334109|Blätterteig-Minis - Tomate-Mozzarella|Gourmet Finest Cuisine
@@ -1157,7 +1157,7 @@
 4311501104477|Pesto Rosso|Edeka Herzstücke|443|5.1|10|42|0|2.1|5.8|2.2||190
 4311501110621|Regensburger Bratwurst|Edeka Heimatliebe|253|15|0.6|21||0.3|9.8|1|20|
 4311501155677|Pilzauce|
-4311501429341|Irish Angus Burger 300g 3.99€ 1kg 13.30€|Edeka Herzstücke|252|18|0|20||0|8.4|1|150|300
+4311501429341|Irish Angus Burger|Edeka Herzstücke|252|18|0|20||0|8.4|1|150|300
 4311501740125|Hähnchen Nuggets|Huhn|136|17|14|1.2||1|0.5|0.98||500
 4311501762653|Grüner Tee|
 4311527814237|Rispentomaten|
@@ -1952,16 +1952,16 @@
 8584126814045|Chlieb konzumný balený krájaný|Penam
 8586000020061|Kyslá smotana|
 8586009021021|Fazole|Noe
-8586009021533|081076 ryža guľatá CBA|
-8586010382685|UHT Tej 1,5% Mlieko Mléko Tej Lapte|
-8586014358365|401171 kor. pol. na kyslo|
+8586009021533|Ryža guľatá CBA|
+8586010382685|UHT Tej 1,5% mlieko mléko Tej Lapte|
+8586014358365|Korenie pol. na kyslo|
 8586017255517|Mexická nátierka xxl|Lunter
 8588003786333|Tatratea|
 8590345423197|Brambory|Hana Součková
 8590376022109|Černá Hora Tas|
 8590421329245|Sýr s modrou plísní|Albert
 8593893782877|Weiße Schokolade zum Schmelzen|Nestlé
-8594001021277|Karlovarské minerální vody Neperlivá|Karlovarské minerální vody
+8594001021277|Karlovarské minerální vody neperlivá|Karlovarské minerální vody
 8594001047901|Krokettgolyó|
 8594005531741|Jemně perlivá s příchutí červeného pomeranče|Korunní
 8594032850525|Čerstvá vejce M|Schubert

@@ -526,7 +526,7 @@
 4013138000190|Kuko Gemüsereis|Wurzener|350|8.3|78|0.8||1.9|0.2|1.9||150
 4013149152574|Aioli Gewürz|Feinkost Laux|312|12.7|55.7|0.2||10.2||||90
 4013200552510|Mojo Rojo|Büro
-4013200781118|Jalapeno-Paste 100g 3,73€ 1kg 37,30€|Don Enrico|11|0.1|0.8|0.8||0|0.1|8.1||
+4013200781118|Jalapeno-Paste|Don Enrico|11|0.1|0.8|0.8||0|0.1|8.1||
 4013200881726|Teriyaki Sauce light|Lien Ying
 4013423800382|Nudelkrönung Tomatensoße mit Salami|Riesa|134|2.4|11.1|8.5|1.3|4|5.2|1.28||400
 4013752086846|Protein Crunch - Vanilla Style|Brandt|479|26|45|21||4.8|15|0.47|7|70
@@ -747,7 +747,7 @@
 4056489770046|Glögg|Deluxe
 4056489816638|Hähnchen-Medaillon-Spieße|Lidl|173|20.7|0.7|9.7|0.2|0.6|1.5|1.3|130|
 4056489817918|Ice Cream Tiramisu|Italiamo|225|3.5|29.4|10|0.4|24.8|7.9|||
-4056489838654|Karštai Rūkyta Kalakutų Krūtinėlė &Quot;selected|Pikok|106|22|0.5|1.9||0.5|0.5|2.26|14|
+4056489838654|Karštai Rūkyta Kalakutų Krūtinėlė selected|Pikok|106|22|0.5|1.9||0.5|0.5|2.26|14|
 4056489841982|Échine|Lidl|193|17|2|13|0.5|1.2|5.5|||
 4056489842750|Véritable Cassoulet de Castelnaudary au porc|Saveurs de nos Régions|126|9.7|6.3|6.1|3.5|0.6|2.4|0.96||
 4056489866558|Pretzel Rod|Lidl|393|10.7|78.6|3.6|3.6|3.6|0|2.5|28|
@@ -897,7 +897,7 @@
 4104420017726|Hafer Crunchy|Alnatura|451|9.5|61|17|8.1|14|4.6|0.27||750
 4104420038462|Trinkkakao|Alnatura
 4104420071742|Orangensaft|Alnatura|40|0.7|9.4|0.5|0.5|9.4|0.1|0.01||1000
-4104420220478|Rossmann Alnatura Bio Rote Linsen Snack Linsen Dal 150 g 2.29€ (1 kg = 15,27 €)|Alnatura|436|15|57|15|6.7|3.4|5.5|2||150
+4104420220478|Rossmann Alnatura Bio Rote Linsen Snack Linsen Dal|Alnatura|436|15|57|15|6.7|3.4|5.5|2||150
 4104420221758|Linsen Flips - Chili & Lime|Alnatura|421|21|45|15|11|1.4|1.7|1.5||75
 4104420239166|Apfel schorle|Alnatura|18|0.5|4.6|0.5|0.5|4.4|0.19|0.01|330|330
 4104420244542|Reis Alge Drink|Alnatura|50|0.5|9.9|1.1|0.5|7.1|0.1|0.08|1000|1000
@@ -1972,20 +1972,20 @@
 8480000213310|Bífidus 0% con pera|Hacendado|44.8|3.7|7.1|0.08|0|5|0|0||500
 8480000335166|Bombitas de maiz|Hacendado|489|5.7|68.6|20.9|2|1.8|2.6|1.9||
 8480017244222|Cesar|Día|171|7.6|8|12||2|3.2|1.2|210|
-8584002003518|Sumienka|
+8584002003518|Šumienka|
 8585002451774|Veloutée poireaux pommes de terre|
 8585047306558|Cranberries|Frutree
 8585047310654|Datteln|
 8586000850750|Moje kuracie párky|Hyza
-8586009416254|233253 čaj detox|
-8586009416766|361331 čaj nachladnutie|
+8586009416254|Čaj detox|
+8586009416766|Čaj nachladnutie|
 8586010381374|Čoko.jogurt- coop|
 8586028122686|Vegan Omega 3|GymBeam
-8588000993086|366059 káva romanca|
+8588000993086|Káva romanca|
 8588008631102|Cibuľa červená lúpaná celá|
 8591052998206|Pop cronch chocolate|Maizoritos
-8592784901182|Parky tesci|
-8593861270078|Dijonska hořčice speciální|Kand
+8592784901182|Párky tesci|
+8593861270078|Dijonská hořčice speciální|Kand
 8593893732926|Aero|Nestlé
 8594012796478|Špargľa|Giana
 8594014630718|Strážnické brambůrky hořčicové pikantní|Hobžovy

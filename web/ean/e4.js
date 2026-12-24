@@ -810,7 +810,7 @@
 4061461117924|Bio-Rübenzucker|Südzucker|399|0|99.8|0|0|99.8|0|0.01||1000
 4061461145828|Apfel-Zimtschnecken Backmischung|Back Family|222|4.3|44.3|2.7|1.6|17.8|1.1|0.35||577
 4061461517540|Cheese|American|248.6|17|5|18|||13|2.95|42|
-4061461545956|Käse Bayerischer Alpenweichkase 350g 3.29€ 1kg 9.40€|Aldi Meine Käsetheke
+4061461545956|Käse Bayerischer Alpenweichkase|Aldi Meine Käsetheke
 4061461746148|Rote Beete Suppe|Genuss Gut|69|1.2|11|1.9||8.7|1.6|1.2||500
 4061462207204|Mini-Madeleines Classic|Meine Kuchenwelt|429|4.3|49.8|24.3|0.5|23.5|13.5|0.99|10|240
 4061462227684|Gegrillter Kürbis|King's Crown|114|1|5.9|9||4.6|1|||
@@ -1907,13 +1907,13 @@
 8445291079908|Kitkat White barre au chocolat blanc|Société des Produits Nestlé|517|6.3|63.1|26.3|0.9|47.5|14.8|0.24|13.3|146.3
 8445291082212|Dolca Original|Dolca
 8445291205604|Sinlac|Beba
-8445292113380|368048 nescafé 3v1 caramel|
+8445292113380|Nescafé 3v1 caramel|
 8480000676580|Cápsulas de café con leche|Hacendado|433|24|43|17|5.4|24|12|0.59||
 8586002364132|Pivo 73 KEG|Zlatý Bažant
-8586004537060|233141 čaj urologicky|
+8586004537060|Čaj urologicky|
 8586007690212|Mattoni|Mattoni
 8586011333860|Rajec púpava|Rajec
-8588000054244|233052 čaj diabeticky|
+8588000054244|Čaj diabeticky|
 8588000227556|OCUflash oční kapky|
 8588005147620|Lieskovce s malinami|
 8588007280868|Pre šťastie|
@@ -1926,7 +1926,7 @@
 8594009216996|Erdnüsse Geröstet gesalzen|Vegana
 8594009451236|Erbeerlikör|Milkey
 8594012793828|Giana Kukuri|Giana
-8594157150180|Medovik Karamel|
+8594157150180|Medovik karamel|
 8594196810212|Provensálský Rizz rýs|Kytky k sežrání
 8595011014372|Lazackrém kaporral|Gourmet Paté
 8595019527140|Sůl alpská|Avokádo

@@ -647,7 +647,7 @@
 4026365551410|Apfel-Kirsche Fruchtsaftgetränk|Kela Natursäfte|51|0.2|12.3|0|0.2|11.9|0|0||1000
 4026813330482|Pizza Margherita|Pizzeria|201|8.4|30|4.9||1.5|2.4|1.05||300
 4027400171570|Gewürzketchup|Hela
-4027900111922|Edeka Gewürze Fuchs Curcuma 70g 4.19€ 1kg 59.86€|Fuchs
+4027900111922|Edeka Gewürze Fuchs Curcuma|Fuchs
 4027900286002|Wacholderbeeren|Fuchs
 4028700116018|Blütenhonig|Sonnentau|326|0.5|81|0|0|75|0|0||500
 4028813252146|Salatbowl Geflügel m. Dress|Napuro|106|4.1|5.6|7.3||4.9|0.6|0.77||
@@ -1831,7 +1831,7 @@
 8058649330226|Acqua minerale frizzante||0|0|0|0|0|0|0|0|1000|
 8059386752562|Granarola|Fit&well|415|11|54|18|18|2.1|3.5|0.38|50|250
 80745266|Duplo|Ferrero|555|6.1|56|33.5||50.4|19.1|0.19||18.2
-8076809545266|Bolognese (|Barilla|86.4|4.2|7.2|4.2|1.5|4.7|1|1||400
+8076809545266|Bolognese|Barilla|86.4|4.2|7.2|4.2|1.5|4.7|1|1||400
 8076809546034|Fusilli al Pesto|Barilla|162|4.6|22.7|5.4|2.2|0.9|0.9|0.68|300|300
 8076809547826|Linguine 500g n.13|Barilla|359|12.5|71.2|2||3.5|0.5|0||500
 8076809575218|5 barette di cereali Mandore e Mirtilli Rossi|Gran Cereale|402|8.7|58.5|12|12.5|18|1.5|0.28||
@@ -1896,13 +1896,13 @@
 8585002436146|Bouillon de poulet|Maggi
 8585002440754|BIO Chicken soup|Maggi
 8585002441010|Bouillon cube dégraissé volaille|Maggi
-8586009030962|098324 Slovakia siracha|
-8586014350130|403034 aniz|
+8586009030962|Slovakia siracha|
+8586014350130|Aniz|
 8588005300018|Clean inside|
-8588007524658|Oravská Malina|Oravská
+8588007524658|Oravská malina|Oravská
 8590014817074|Červený pomeranč|Hello
 85915442|Pomazánka Tuňák|Hamé
-8593807732530|Greek Jablko hruška|Olma
+8593807732530|Greek jablko hruška|Olma
 8593837256242|Tzatziki|Vitana
 8593868000050|Staropramen|Staropramen
 8593893788466|Margot Artemis|

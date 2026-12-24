@@ -1956,7 +1956,7 @@
 8437012899131|Chorizo Extra|Crosjam
 8437027051067|Wyctsk ananas cytryna spirulina|
 8445290552891|Les recettes de L'atelier Hazelnoot|Nestlé|556|6.2|51.3|35|||||15|15
-8445290784315|368217 káva nescafé classic|
+8445290784315|Káva nescafé classic|
 8445291543355|Saucy Noodles Sweet & Sour|Maggi|428|8.1|67.5|13.1||11.7|1.1|3.35||
 8445291594555|Citrus fizz|Maison Perrier|10|0|2.2|0|2.2|||0.02|250|
 8445291668027|Baby SAP Peer, Banaan 6+ Maanden|Nestlé
@@ -1972,8 +1972,8 @@
 8480017224507|Tortilla de patata fresca sin cebolla|Día|173|5.7|12|11|0|0.6|1.8|0.81|600|
 8582000034107|Pipidu Vajcia voľný výbeh|
 8585002482235|Chicken soup|Maggi
-8586009039675|098265 Slovakia smotana syr|
-8586009418555|366003 káva colombia|
+8586009039675|Slovakia smotana syr|
+8586009418555|Káva colombia|
 8586022216763|GymBeam Calcium|
 8588002422843|Reposado 35% tequila|Olmeca
 8588004876347|Tatratea /Tatranský čaj 52% original tuba|Karloff
@@ -2066,7 +2066,7 @@
 8853662060347|Sriracha, Yuzu Chilisauce|Flying Goose|139|2.1|29|0.9||25|0.2|7.2||455
 8859296300347|Cocos palm zucker|
 8859664501307|Thai Papaya Salat Dressing|Lum Lum Khak
-8888192815419|15000267 Hosen Whole Button Mushroom|Hosen|14.3|1.6|1.7|0.1|2.2|0.8|0|0.93||425
+8888192815419|Hosen Whole Button Mushroom|Hosen|14.3|1.6|1.7|0.1|2.2|0.8|0|0.93||425
 8901030516283|Sweet corn vegetable soup|Knorr
 8901393016635|Sour belt|Chupa Chups|36.5|0.25|8.1|2.3|||||10|
 8906048502075|Aptamil Gold 2|Nutricia|498|15.5|55|24||42.2|14.3|0.5||1200

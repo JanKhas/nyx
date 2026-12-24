@@ -1356,7 +1356,7 @@
 5407003034011|Sauce BBQ|Big Jeff|118|0.8|25.8|1|1.7|17|0.6|2.2||250
 5410093168795|Alpro bio|Alpro|632|0|0|70||0|22|0.5||
 5410358454939|Chamallows|Haribo|333|3.5|80|0.5|0.1|68|0.5|||
-5410601578139|Famila Red Band Fruchtgummi Schuhe Klarsichtdose 500 Stück oder 1200g 4.99€ 1kg|Red Band|355|2|86|0.2||44|0.2|0.19||1250
+5410601578139|Famila Red Band Fruchtgummi Schuhe Klarsichtdose 500 Stück oder|Red Band|355|2|86|0.2||44|0.2|0.19||1250
 5410673000859|Riz cuisson rapide|Uncle Ben's
 5411100147611|Bolognese|Knorr|99|4.5|18|0.6||2.5|0.2|0.9||
 5411156031131|Carlsbourgh boter vl zacht|Carlsbourg|551|1.1|1.6|60|0|1.6|36|0||250
@@ -1920,7 +1920,7 @@
 8480000867995|Fusión Negro 72% Limón|Hacendado|474|7.2|45|28|8.1|37|17|0.1||
 8480010000283|Muesli con Frutas y frutos secos|Eroski|364|9.9|63|6.2|8.4|15|2|0.59||500
 85004955|100% Casein|Optimum Nutrition
-8586009418395|366014 káva crema|
+8586009418395|Káva crema|
 8586015360411|Jablká Gala 70+ čerstvé|
 8586016600219|Whisky 40%|Nestville
 8588001962395|Nestlé p'tit cereale|
@@ -1938,7 +1938,7 @@
 8595121831067|Mléko čerstvé 1,5%|Krajanka
 8595241503387|Ananas|
 8595564513179|Corné flakes|
-8595606211995|098662 chio tortillas|
+8595606211995|Chio tortillas|
 8595685225883|Peep Peep Vanilla|
 8595688400539|Magnesium bisglycinate|PROM-IN Natural
 8600101752987|Jogurt|Meggle|54|3|3.6|2.8||3.6|2|0.1||

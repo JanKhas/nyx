@@ -236,7 +236,7 @@
 23330252|Waffelschalen mit kakaohaltiger Fettglasur|
 23428812|Mango Schnitten leiht gezuckert|Mei Tai
 23727052|Knusper Kiste|Covo|504|7|61|25|3.4|35|14|0.73||255
-24039628|Zakysaná smetana , 12%|Milfina|135|3|3.5|12||3.5|8|0.08|40|
+24039628|Zakysaná smetana, 12%|Milfina|135|3|3.5|12||3.5|8|0.08|40|
 24065740|Kebap-Huhn|Greisinger|135|17|4.4|5.5||0.9|2.5|3||200
 24171724|Selchfleisch Aufstrich|Primana|258|17|0.3|21||0.2|9.3|||150
 24395724|Hartweizengries|Puda
@@ -268,7 +268,7 @@
 28419532|Kalbsschnitzel|Butcher's
 29012428|Baby Peperoni|
 29029068|Pflaumenmus, Pflaume|Tamara|196|0.8|46|0.2||43|0.1|||
-29061068|Speisezwiebeln 2kg 1.89€ 1gk 0.95€|ALDI Gemüse
+29061068|Speisezwiebeln|ALDI Gemüse
 29063116|Erdbeeren|Elo
 29086412|Tilsiter|Hofburger|347|26|1|27|0|1|18|2|25|200
 2925069017548|Údená tlačenka|
@@ -592,7 +592,7 @@
 4014223023308|Snack bread|Werner's|334|12|67|1.3||3.7||||385
 4014320087500|Bio Eier|Ahaus|191|24.4|7.2|6.8|3.1|2.6|0.9|1.08|175|
 4014400930252|Nimmsoft2|Nimm2|382|0.1|84.2|3.8||65.1|2.2|1.2||
-4014807001036|Brauspezialitäten Bier Frei-Bier 0.5l 1,29€ Basispreis 2,58€ Liter Zzgl. 0,08 €|Störtebeker|20|0.5|3.7|0||0.5|0|0.01||500
+4014807001036|Brauspezialitäten Bier Frei-Bier|Störtebeker|20|0.5|3.7|0||0.5|0|0.01||500
 4014829927116|Dose Blutwurst|
 4014829927628|Bio-Pressack|
 4015000967372|Geschirrspühl Tabs|Somat
@@ -1027,7 +1027,7 @@
 4260086380236|Bourbon Vanille Eis||230|5.2|24.7|12.3||23.5|4.4|||
 4260087971020|Blütenhonig|
 4260089514188|Walnuss-Likör|Eberle
-4260096234444|20457 Hafencity Gin|
+4260096234444|Hafencity Gin|
 4260096392908|Lebensmittelfarben|Agava|229|0.5|57|0.5|0.5|3.8|0.1|0.14||
 4260096460492|Bio-Joghurt fettarm 1,5% Fett|Bliesgau Molkerei|52.7|4.5|5.3|1.5|0|5.3|1|0.16||500
 4260101762252|Catz Finefood Geflügel und Garnelen|
@@ -1300,7 +1300,7 @@
 49104844|Taboulé oriental à la menthe et à l'huile d'olive|Bonduelle|178|5|25|6|2|4|0.7|||
 4991672004556|Yuzuya 100% Juice Citrus|Importé Par Tang Freres|40|0.6|7|0.8|0.4|0|0|0||200
 4997483400396|Furikake Nori|Urashima
-5000112598988|Mezzo Mix Berry Love Mehrweg Pet 1L X1 1 l (1,29 € / 1 l) zzgl. Pfand 0,15 €|ALDI Getränke Coca-Cola
+5000112598988|Mezzo Mix Berry Love Mehrweg Pet 1L X1 1 l (1,29 € / 1 l) zzgl. Pfand|ALDI Getränke Coca-Cola
 5000112649932|Fanta Orange|Fanta|19|0|4.6|0||4.6|0|0|250|
 5000112677324|Raspberry Zero Sugar|Fanta|1.4|0|0.1|0||0.1||0|500|
 5000112680140|Cherry Crush|Dr Pepper
@@ -1972,12 +1972,12 @@
 8584004042188|Goralki Karmelowe|
 8585001330124|Bošácka Slivovica|
 8585002441676|Tomatencreme Suppe|Maggi
-8586009031372|098143 Slovakia húb kur|
+8586009031372|Slovakia húb kur|
 8586010422732|Kuličky obilné kakaové bezlepkové|Vepy
 8586013411276|Rožok slaný|Bageta
 8586020410316|Kanapka troj z szynk|
-8586022779596|Elit salam turist|
-8586025851084|401176 kor. var. víno|
+8586022779596|Elit salám turist|
+8586025851084|Korenie var. víno|
 8588007130828|GymBeam Potassium|
 8590421069004|Mushrooms nameko|World's Market
 8592601110988|Park Lane Sour Cola Rings|

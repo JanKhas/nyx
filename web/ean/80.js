@@ -971,7 +971,7 @@
 4260145830528|Erbsen mit Bockwurst|Kellers handgefertigte Produkte|150|5.9|12.1|8.7||1.2|3.4|1.1||800
 4260160952960|Waldmeister|28 Black|43.2|0|10|0||10||0.03||250
 4260164810112|Kirsebær|
-4260165696128|Premium Qualität Langer Pfeffer 60g 3,69€ 100g 6,15€ 1kg 61.50€|Herrmann Gewürze Premium Qualität
+4260165696128|Premium Qualität Langer Pfeffer|Herrmann Gewürze Premium Qualität
 4260167221120|Flammkuchen|Wasgau
 4260170561152|Crème Glacé Vanille en Coupe de Gaufre|Monolith|225|3.3|22.3|13.5||18.1|11.5|0.1|75|1170
 4260170561664|Moosbeeren|Lukoschko
@@ -1248,7 +1248,7 @@
 5000159556736|Bounty|Bounty
 5000169288832|Salted Tortilla Chips|Essential Waitrose & Partners|489|5.7|64.5|22.1|4.7|1.4|2|0.83||200
 5000201499776|Twirl|Cadbury|530.2|7|58|29|2.3|58|17|0.05|21.5|43
-5000213014912|10845 guinness|Guinness
+5000213014912|Guinness|Guinness
 5000254020736|Platinum Grade Leaf Gelatine|Dr. Oetker|347|86|0|0.6|||0.3|0.96|1.6|
 5000281002880|15YO Single Malt Scotch Whisky|Dalwhinnie
 5000295146112|Scheiben Cheddar herzhaft-würzig|Cathedral City|416|25.4|0.1|34.9|0|0.1|21.7|1.8||150
@@ -1608,7 +1608,7 @@
 6927079430016|Quick Cooking Noodles|Tin Lung Brand|360|13|74|2|0|0|0|0|500|500
 6937218901376|Getrocknete Zimtstange|
 6940152200320|Ginger Icing Brown Sugar|Bailianpai
-6977226663040|Pomelo Klasse 1; China 1.49€ Stück|Aldi Nord Obst
+6977226663040|Pomelo Klasse 1; China|Aldi Nord Obst
 6977721282432|Peach Oolong Flavored Teabag|Chagee|384.5|19.5|71.9|2.1||||0||24
 7002770003840|Arborea A+ Protein Milk|Arborea|49|7|4.9|0.1||4.9||0||
 7011593087616|Hofladen Mirabelle|Schwartau
@@ -1969,7 +1969,7 @@
 8594160740224|Ecosin|
 8594173490048|Lesní směs|Moštěnický sirup
 8594739018624|Dithiaden 2 mg|
-8595002109568|Kostíci kapsička Vanilka|Danone
+8595002109568|Kostíci kapsička vanilka|Danone
 8595023702144|Vídeňské párky se sýrem|Chodura
 8595121834624|Kysané podmáslí|
 8596466003584|Acai euterpe oleracea prášek|VitalCountry

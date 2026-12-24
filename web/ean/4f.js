@@ -112,7 +112,7 @@
 0688267551055|Sweeened dried sliced cranberries|Nature's Promise|350|0|95|0|2.5|72.5|0|0||340.2
 0688267551567|Dill Pickles|Nature's Promise
 0688267573071|Sweet Potato Tortilla Chips|Nature's Promise|500|7.1|64.3|25|7.1|3.6|1.8|0.89|28|226.8
-0693523274319|Marmarrabirlik Lüks 3.49€ 1kg 7.30€|Marmarrabirlik Lüks
+0693523274319|Marmarrabirlik Lüks|Marmarrabirlik Lüks
 0697535697487|Eier|
 07121999|Harzer Käse||125|30|0.1|0.5|0|0.1|0.2|3.4||200
 07124815|Teig-Mix Pfannkuchen|Mondamin
@@ -1956,7 +1956,7 @@
 8682109360975|Furkanzade|Altindag Handels
 8682495240783|Nar Eksili Sos|Asmin
 8682530220879|Granola white chocolate with pistachio|Kellogg's|492|7.7|59|24|4.8|23|11|0||
-8690103114319|Erden Market Obst Marmarabirlik Kalamata Oliven 400g 5.99€€ 1kg 14.98€gtin|ERDEN MARKET Marmarabirlik
+8690103114319|Erden Market Obst Marmarabirlik Kalamata Oliven|ERDEN MARKET Marmarabirlik
 8690504606543|Rolled oats|Kellogg's|290|0|57|6.9||0.9|1.4|0.2||
 8690635190607|Söt & sur cornichon|Tat
 8690637835599|Mantar|Knorr|22|0.6|4.3|0.5||1.5|0.1|0.68||

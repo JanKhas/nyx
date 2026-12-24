@@ -879,7 +879,7 @@
 4061461823160|Brioche Burger Buns Lauge|Goldähren|307|8.7|53.3|6|2.5|10.1|0.8|4.33|75|
 4061462029752|Cremedusche|Lacura
 4061462087608|Super Sellerie|Gut vom Land|55|1.9|6.9|1.4||3.8|0.6|1.1||
-4061462133688|TK-Gemüse Mini-Rösti-Gratins 400g Natur 2.99€ 1kg 7.98€|Gourmet Finest Cuisine
+4061462133688|TK-Gemüse Mini-Rösti-Gratins 400g Natur|Gourmet Finest Cuisine
 4061462155192|Kaiserschmarrn ohne Rosinen|Alpenschmaus|232|6.8|40|4.8|0.7|18|1|0.42||500
 4061462279096|Sardellenfilets|
 4061462740664|Family Cappuccino Caramel|Barissimo
@@ -1617,7 +1617,7 @@
 5996496013752|Ciocolata blueberry Panna cotta|Roshen|520|5.5|57|30||48.7|17.6|0.13||90
 5997156705208|Banana Oat Bar|Ziegler|464|5.9|52|25||24|9.5|0.44|70|
 5997505321400|Gyümölcstea-válogatás|Gárdonyi Teaház
-5997603575224|861133 econatural 19 cf|
+5997603575224|Econatural 19 cf|
 5998038321080|Sárgabarackos zabrudi|Cornexi|410|5.3|63|14|5.3|26|8.7|0.01|30|
 5998200747960|Epres krémtúró|Milli|136|5.8|23|2.1||21|1.3|0.14|90|90
 5998200751288|Kefír|Mili|63|3.5|5.1|3.2||5.1|2.1|0.25|400|
@@ -2036,11 +2036,11 @@
 8581002778552|Thé vert menthe|Twinings
 8584004024504|Napolitane|
 8585002415288|So saftig braten Würzpapier|Maggi
-8585049908408|377065 chipsy vlnky CBA|
-8586019223736|Klasik Tuzemak|
+8585049908408|Chipsy vlnky CBA|
+8586019223736|Klasik tuzemák|
 8586024620728|Thor +Vitargo (Green Apple)|GymBeam
 8588000026296|Křupky kukuřičné jogurt|Chrástkovi
-8588000061112|233149 čaj urológii|
+8588000061112|Čaj urológii|
 8588006520248|Pressburg|
 8594001771448|Alpa Francovka|Alpa
 8594060004280|Cell Up Energy Shot|

@@ -889,7 +889,7 @@
 4101130001953|Wasser|Aquintell
 4101580010017|Müller Thurgau|Becksteiner Einzer
 4102590091553|Bruschetta mit Oliven||360|1.2|4.8|36.1||0.7|4.4|2.8||
-4103080065825|Flensburger Küstenmix Cola Orange 6x0.33ml 4.99€ plus 0.90€ Pfand 0.15€ für 1|Edeka Flensburger Küstenmix
+4103080065825|Flensburger Küstenmix Cola Orange|Edeka Flensburger Küstenmix
 4104420028449|Schwarzer Pfeffer, ganz|Alnarura|330|13.3|39.5|7.5|25.7|0.64|2.9|0.04||70
 4104420054561|Sesam Krokant Cocos|Alnatura|526.9|11|50.4|29.7|7|22.4|5.3|0.13||27
 4104420083745|Kürbis mit Kartoffeln|Alnatura
@@ -1448,7 +1448,7 @@
 5900783002145|Pomidory całe|Pudliszki|18|0.7|2.9|0.2|0.8|2.9|0.1|0.04||400
 5900820006945|Jogurt pitny bez laktozy|Łaciaty|66|3|9.5|1.8||9.5||0.15|250|250
 5900857011745|Turkis ost||343|26|1.3|26|||18||18|
-5900910005025|387032 Smotana do kávy|
+5900910005025|Smotana do kávy|
 5900951357473|Cookie Dough|M&M's|477|4.3|70|19||65|12|0.2|36|120
 5900956104737|Malina z jeżyną|Herbapol|315|0|80|0|0|77.5|0|0.01|40|500
 5900977011489|Kasza gryczana prażona|Plony Natury|104.2|3|19.2|1.1|||||120|600
@@ -1550,7 +1550,7 @@
 5998304255521|Letscho|Globius
 5998400306721|Zabkorpa|Cerbona|375.4|17.3|53.1|7|15.4|1.5|1.3|0.03||250
 5998479300897|Hagymás karika|Salty|495|5.3|57|26||2.4|3.1|2.2|20|80
-5998797572129|863062 eco V150|
+5998797572129|Eco V150|
 5998810902049|Cabernet Sauvignon Szekszárd|
 5998817314081|Licsi & Citrom|Dreher25|21|0|4.6|0||4.4||0.05|500|
 5998817521953|Permium Lager Beer|Stella Artois
@@ -1960,9 +1960,9 @@
 8480000600097|Cocktail tostado ahumado|Hacendado|615|24|16|51.5|8.1|5.8|6.5|1.5||
 8480000804129|Sardina Marinada|Hacendado|276|19.5|0.6|21.7|0|0.5|3.8|1.55|50|80
 8480000827425|Croissant integral|Hacendado|380|8.5|38|21||1.9|9.9|1.2||
-8586004535585|361099 čaj hrdlo|
+8586004535585|Čaj hrdlo|
 8586011333921|Rajec Mäta|
-8586014071585|233098 čaj prieduškovy|
+8586014071585|Čaj prieduškovy|
 8588000002337|Club červené|Hubert
 8588005647137|Clen|
 8588007524641|Netuším|
@@ -1970,8 +1970,8 @@
 8592601104673|Park Lane Gummy Grapes|
 8593868002849|Nealkoholinis|Staropramen
 8594000250913|Pond koi|
-8594001407521|Dobrá voda Jemně perlivá|Dobrá voda
-8594002830113|366113 káva štandard mletá|
+8594001407521|Dobrá voda jemně perlivá|Dobrá voda
+8594002830113|Káva štandard mletá|
 8594011847201|Kiwi|Koli
 8594045602593|Vienna's crunchy cracklings|Brick
 8594045653281|Pinotage|African Winery

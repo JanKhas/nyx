@@ -616,7 +616,7 @@
 4020982000610|Roggenmildes|Güven Brot|253|8.1|45|3.7|3.4|0.2|0.6|||
 40209890|Mini Eggs|Kinder|583|9|52.4|37.2||52.1|22|0.33||
 4021269041890|Orientalische Mischung Wunderhuhn|Herbaria
-4021334153954|Rotbuschtee Roter Bratapfel 100g 4,49€ 1kg 44.90€|Hanse Tee Contor
+4021334153954|Rotbuschtee Roter Bratapfel|Hanse Tee Contor
 4021447136226|Gazin 10x10cm|
 4021851021026|Brechbohnen|Dennree|24|3|3.1|0.5||2.3|0.1|0.01||450
 4021851150306|Puten Wiener|Königshofer|314|14.4|0.3|29|0|0.3|4.1|2||200
@@ -1280,7 +1280,7 @@
 4779044850402|Organic hazelnut butter with cocoa||615|11.4|17.1|52.9|6.5|13.8|11.5|||
 4796000550626|Ceylon Black Tea|Mahmood Tea
 4800361406178|Lactogen|Nestlé
-4804888804578|Barbecue Marinade (|Mama Sita's
+4804888804578|Barbecue Marinade|Mama Sita's
 4806508624610|Black bans Tausi|Senorita
 4860001880034|Pepsi|Pepsi|26.8|0|7.1|0||7|0|0.03||2000
 4891118026466|Café Collection Café Au Lait Coffee Beverage|Nescafé|40|0.8|7|1||5.8|0.9|0.2|270|
@@ -1969,14 +1969,14 @@
 8480000113634|Manzanilla sabor miel|Hacendado
 85427426|Animal Kingdom|Kraš|548|7.4|54|33||53|20|0.22||15
 8585051815138|Whey CFM Instant Protein|Warrior
-8586000923362|400734 rozmarín|
-8586008102882|000787 poleva cuk. tmava|
-8586009418210|233028 čaj citrón|
+8586000923362|Rozmarín|
+8586008102882|Poleva cuk. tmavá|
+8586009418210|Čaj citrón|
 8586014356194|Boia thymos|
 8588003605986|Süßkirschen|
 8592784902370|Selský jogurt jahodový|Boni
 8592890008546|Lovecký salám|Maso Příbram
-8594001022434|Red Jahoda jemně perlivá|Magnesia
+8594001022434|Red jahoda jemně perlivá|Magnesia
 8594001044962|Mražený krém stracciatella a topping černá třešeň|Prima
 8594002110178|Jablko perníkové koření|Zárubova
 8594006666978|Puding matcha s příchutí ananasu|Amylon
@@ -2025,7 +2025,7 @@
 8711000399330|Café|Jacobs
 8711000454114|Jacobs t8|Jacobs
 8711000680162|Jacobs cappuccino choco|Milka|414|6.5|69|11|4.7|52|10|||
-8711000705506|366392 káva Jacobs créme duo|
+8711000705506|Káva Jacobs créme duo|
 8711327594210|Family Mix Eis|Unilever
 8711327609570|Magnum Classic|Magnum|231|2.5|23|14||20|9.8|||800
 8711327616738|Cookies|Cremissimo|204|3.4|30|7.4||23|6|0.13||457

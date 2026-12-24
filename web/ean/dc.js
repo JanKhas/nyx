@@ -883,7 +883,7 @@
 4069365839836|Nackensteaks|
 4069366125532|High Protein 29 Schokolade - Milchcreme|Aldi Sports|531|29|27|39||3.8|24|0.35|85|
 4069484023260|Protein-Kakaogetränkepulver|Sunday Natural|365|70|5.6|5.8|4.3|3.4|3.8|0.62||
-4070757240796|Petersilie gratt 40g 0,89€ 11kg 1,93€|ALDI KÄUTER Frische Slchnittkräute
+4070757240796|Petersilie gratt|ALDI KÄUTER Frische Slchnittkräute
 4070757320924|Pilzmischung In Knoblauchmarinade; angebraten; gekocht 2.99* 300-g-Beutel kg =|Aldi Nord Gourmet Finest Cuisine
 4070765000412|Rigatoni Buchweizen|dmBio
 4070765016284|Trockenfrüchte, Maulbeeren|dmBio|343|2.3|76|1.6|7|72|0.2|0.01||100
@@ -1970,7 +1970,7 @@
 8480000167644|Sweetcorn Maiz Dulce|Hacendado|82|2.5|14|1.4||6.7|0.4|0.49||140
 8585002483676|Dörgicsei csibeleves|Maggie
 8585004440028|Bouillon Volaille|Maggi
-8586004534236|233167 čaj rozprávkový|
+8586004534236|Čaj rozprávkový|
 8586008390876|Borovička|
 8586021106140|Sauté de poulet|
 8590421062364|Rybí očka v aspiku|Albert
@@ -1978,7 +1978,7 @@
 8593837255900|Americké brambory|Vitana
 8594012829404|Lager alus|Brouczech
 8594014456028|Trojhránky kakaové|Kubištovy
-8594183243740|10413 hellstork sourise|
+8594183243740|Hellstork sourise|
 8595002109148|Kostíci čokoládová příchuť|Danone
 8595011107548|Mutivitamin 10 Vitamins + Guarana|Vitar
 85957084|Hašlerky meduňka s citronem|Nestlé

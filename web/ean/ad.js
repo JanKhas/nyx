@@ -68,7 +68,7 @@
 0097421560237|Protein bars|PowerBar|333|33.3|41.7|11.7|8.3|5|4.2|0.54|60|
 0098100700845|Double Chocolate Gelato|Starbucks
 00995757|Italian 10 coffee capsules|Nestlé|396.6|14.4|40.2|15.4|19.8|||0.19||5
-0164206073005|Pferdemark Haarkurkissen 25 ml 0.69€ (1 L = 27,60 €)|rossmann Swiss-o-Par
+0164206073005|Pferdemark Haarkurkissen|rossmann Swiss-o-Par
 0196633964205|Sparkling spring water|Kirkland|0|0|0|0|0|0|0|0||
 02771885|Vegane Bio Sonnenblumenburger|Mein Veggie Tag|210.1|9.5|23|8.9||3.7||1.4|55|200
 03032749|12 Months Matured Christmas Pudding with Courvoisier VS Cognac|Tesco Finest|300|3.2|54.1|7.3||42.8|2.8|0.1|114|456
@@ -613,7 +613,7 @@
 4027900287917|Zimtstangen Ceylon|Fuchs
 4027900441517|Chilli Fäden|Fuchs
 4027900613037|Knoblauch granuliert|
-40279725|Lorbeerblätter 5g 3.69€ 1kg 738€|Fuchs
+40279725|Lorbeerblätter|Fuchs
 4028112059309|BIO Kürbiskernbrötchen|Schedel|259|10.5|38.4|6.2|3.7|1.9|0.8|1.48|90|
 4028856006829|Tomaten in Öl|
 4028856010413|Gourmet Pasta|La Campagna|349|12|71|1.2||3.5|0.3|0.02||
@@ -1908,8 +1908,8 @@
 8581911612589|Holunder Blüten|Monin
 8584004113581|Ciasteczka z lawendą i borówkami|Verbena
 8586000984493|Gold Apple|Strongbow
-8586014350765|409013 Badian cely|Thymos
-8586014352301|401294 muškátový oriešok celý|
+8586014350765|Badian celý|Thymos
+8586014352301|Muškátový oriešok celý|
 8588009176237|Mňamies ovocné gumené cukríky|Bobule
 8590421020845|Puding jahody|Albert
 8590421621165|Černý čaj|Albert Heijn
@@ -1918,7 +1918,7 @@
 8594025461165|Žampiony zahradní|Funghi
 8594071984557|Spaghetti & Meatballs In Tomate Sauce|Chef Corleone
 8594159530157|Iso hd cfm protein 90|
-8595072615853|483399 Dekor pestré zdobenie|
+8595072615853|Dekor pestré zdobenie|
 8595231219373|Jupík jahoda|
 8595234770093|Uhorka hadovka Egal CZ čerstvá|Metro Chef
 8595602520237|Brit mini hair&skin|

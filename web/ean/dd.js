@@ -1877,7 +1877,7 @@
 8032771310813|Mostarda di mele campanine|Le Tamerici
 8032817241309|Passierte Kirschtomaten mit Basilikum|Agromonte|32|1.2|5.5|0.4||5.1|0.1|0.55||358
 8032891761373|Spaghetti semintegrali|Girolomoni|352|11.7|70.1|1.7||2.6|0.5|||500
-8033003662045|Wassermelone Italien 1st 1.99€|EDEKA OBST Wassermelone Italien 1st 1.99€
+8033003662045|Wassermelone Italien 1st|EDEKA OBST Wassermelone Italien 1st 1.99€
 8033413347549|Poggio del farro organic muesli with raisins, seeds and hazelnuts||393.3|13|60|9|7.6|15|1.1|0.84|30|275
 8033712790749|Pasta di semola di grano duro|Pasta Mancini|365|13.4|75|1.1|2.5|3.6|0.22|0.01||500
 8051511530717|Pomarola ai Fungi Porcini|Il Cipessino
@@ -1960,13 +1960,13 @@
 8584004041181|Horalky|
 8585002514141|Klasik jogurt čokoláda|Rajo
 8585002564061|Šlehačka|Coop Premium
-8586000140509|Smotanový jogurt Vanilka|Zvolenský
-8586000988637|ZB pšenične|
+8586000140509|Smotanový jogurt vanilka|Zvolenský
+8586000988637|ZB pšeničné|
 8586015136221|Andaluzyjska|Tomcio Paluch
 8586020103645|Trójkąt polędwica drobiowa|Tomcio Paluch
 8587231365853|Cheetos Crunchy White Cheddar|Simply
 8588000629213|Amaretto Casoni 25%|Casoni
-8588006959581|Ovci jogurt|
+8588006959581|Ovčí jogurt|
 8590014818781|100% pomerančová šťáva|Hello
 8593837262045|Zeleninová směs přílohová|Znojmia
 8594000773597|Kypřící prášek do perníku|Varoma

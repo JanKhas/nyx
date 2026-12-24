@@ -414,7 +414,7 @@
 4000286208509|Speisestärke|Müller's Mühle|344|0.5|86|0|0.8|0|0|0.01||400
 4000345036029|Rahm-Champions|
 4000398152189|Buchstabennudeln|Gaggli|365|14|69|3|3|3|1|0.1||250
-4000398255101|Lidl Dorfmühle Oberschwäbische Land-Nudeln Dinkel 500g 1.99€ 1kg 3.98€|Buck Nudelspezialitäten|347|12.4|65.3|2.5|6.7|0.75|0.55|0.01||500
+4000398255101|Lidl Dorfmühle Oberschwäbische Land-Nudeln Dinkel|Buck Nudelspezialitäten|347|12.4|65.3|2.5|6.7|0.75|0.55|0.01||500
 4000406072317|Weizenmehl Type 405|Aurora
 4000417651709|Schokowürfel|Ritter Sport|573|6.5|50|38||47|21|0.31||
 4000424005373|Henri Maison Brut|Élaboré par Les Vignobles Champenois
@@ -1958,17 +1958,17 @@
 85399549|Almond milk|Danone
 8586006580989|Bryndzou|Smak
 8586006582525|Smack a la losos|Bod
-8586009415677|361110 Šalvia lekárska|Popradský
+8586009415677|Šalvia lekárska|Popradský
 8586012612605|Hořčice francouzská|Snico
-8586014355197|400675 chilli jalapeno|
+8586014355197|Chilli jalapeno|
 8586022214653|Electrolyte|GymBeam
-8588000013821|377071 snack slanina CBA|
+8588000013821|Snack slanina CBA|
 8590014812413|Bylinný sirup Aloe Vera|Hello
-8590345422077|Hummus Bazalka & Citron|Billa Ready
+8590345422077|Hummus bazalka & citron|Billa Ready
 85903869|Skandinávský salát|
 8590421329405|Eidam 45%|
 8591119002877|Banaan Sinaasappel Koek 12+ Maanden|Olvarit
-8594002210045|Ledňáček Vanilka|Algida
+8594002210045|Ledňáček vanilka|Algida
 8594006842365|Smetana ke šlehání 30%|Ranko
 8594067540989|Kroužky s příchutí sýru|Bramburky.cz
 8594181462013|Sonnenblumenkerne|Slco

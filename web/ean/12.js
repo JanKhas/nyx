@@ -62,7 +62,7 @@
 0078000008722|Cane Sugar|Dr Pepper|42.3|0|10.4|0||10.4||0.04|355|
 0084000004114|Junge Erbsen|Bonduelle
 0084021007378|Cœur de frisée|Bonduelle|19|0.9|2.8|0.5|1.8|1.4|0.1|||
-0084909900562|Pâte pour  Padthai|Cock Brand|265|4.9|49|5.2|1.5|40|0.8|3.7|30|227
+0084909900562|Pâte pour Padthai|Cock Brand|265|4.9|49|5.2|1.5|40|0.8|3.7|30|227
 0098000100882|Strawberry Lemonade Iced Tea|Lipton
 0124120793618|Maultaschen Spinat||124.8|0|31.2|0||||||
 0141421623826|Cheesy Orzo-Nudelpfanne mit Faschiertem|Fit2go|127|11|9|5||1||1|400|
@@ -1114,7 +1114,7 @@
 4311501128466|Edeka Snacks Mandelngehobelt|EDEKA Snacks|600|24|5|53|12|3.6|5|0|100|100
 4311501160466|Nutella Eis|Nutella|387|3.5|36.6|24.9||33.6|13.8|0.19|65|
 4311527920402|Spinat|
-4311596616466|Sambal Oelek 200g 1,69€ 1kg 10.90€|EDEKA Mìng Chú|67|1.8|8.5|1.3|4.7|7.1|0.3|8||200
+4311596616466|Sambal Oelek|EDEKA Mìng Chú|67|1.8|8.5|1.3|4.7|7.1|0.3|8||200
 4311596645138|Juicy Orange Mango||22|0.06|5.2|0.02||5.2|0|0||
 4313705381906|Aubergine|mein Land EDEKA
 4313712065554|Leberwurst||335|14|2.3|30||1|10|2||
@@ -1332,7 +1332,7 @@
 5074360522514|Doub!e|7 Days
 5200327602962|Must soft cookies||417|0.9|64.9|17|4.3|37|8|0.25||200
 5201024785170|Chips Lays 0% sel|Lay's|555|6.2|54|34||0.5|4.2|||
-5201054921746|Bio Řecký Jigurt Bílý|Fage|57|10|3.5|0.3||3.5|0.2|0.1|130|500
+5201054921746|Bio řecký Jigurt bílý|Fage|57|10|3.5|0.3||3.5|0.2|0.1|130|500
 5202208791314|Oliven Griechenland|
 5202234640402|Scooby doo fraoula|Kri Kri
 5202336095506|Olivenaufstrich|
@@ -1770,7 +1770,7 @@
 8007975226130|Mortadella|Fiorucci
 8008343700498|Bio Integrale Elicoidali n° 49|Rummo|348|14|65.8|1.9|6.2|2.8|0.4|0.01||500
 8008857300498|Cannerino licsi|Pasta Reggia
-8009926007058|377023 snack cheesy|
+8009926007058|Snack cheesy|
 8010795006226|Yogurt Teddi pera|Scaldasole|102|3.2|14|3.8|0.4|13|2.6|0.1||230
 8010883001362|Grana Padano|
 8011780001554|Pâtes de blé intégral|Riscossa|349|12|67|2||3.6|0.7|0.01||
@@ -1911,8 +1911,8 @@
 8584188000530|Paradajky pasírované lúpané|
 8585002426642|Zapečené těstoviny s kuřecím masem|Maggi
 8586000982802|Elderflower|Strongbow
-8586009039378|098340 Slovakia cibuľa|
-8586009418258|233029 čaj malina|
+8586009039378|Slovakia cibuľa|
+8586009418258|Čaj malina|
 8588004374034|Treska Exklusiv|Radoma
 8593893755154|Chocolate de Leite com Amendoim Moments|Nestlé
 8594007911442|Filé|Nowaco

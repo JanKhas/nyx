@@ -202,7 +202,7 @@
 2880316003494|Hovězí přední bez kosti|Biopark
 29005734|Trinkschokolade bio|Fair|87|4.8|9.2|3||8.4|1.9|0.12||220
 29027750|Kaffee-Filter|
-29033638|Aldi Westminster Beuteltee Hagebutte mit Hibiskus 75g Packung 0.99€ 1kg 13.20€|Westminster|3|0|0.7|0||0.4|0|0|200|1000
+29033638|Aldi Westminster Beuteltee Hagebutte mit Hibiskus 75g Packung|Westminster|3|0|0.7|0||0.4|0|0|200|1000
 29084326|Kokosmilch, fettred|Green Garden
 29435302|Super Salmon Salad|M&S Food|122.2|8.4|8.2|5.7|2.1|2.3|1.3|0.74|230|
 3017800262566|Mediterraner Mix|D'Aucy|93|2.4|9.7|4.2|3.5|4.5|0.7|0.24||100
@@ -573,7 +573,7 @@
 4015518799014|Soljanka|Fix & Fertig
 4015792211110|Gyros Brotaufstrich||334|10|5.9|30||2.8|3.3|1.4||
 4016178500262|Schinkenwurst|Karl Biekert - Metzgerei
-4016241060006|Edeka Butter Hansano Butter 250g 2.29€ 1kg 9.16€|Hansano|746|0.5|0.6|82||0.6|59|0.03||250
+4016241060006|Edeka Butter Hansano Butter|Hansano|746|0.5|0.6|82||0.6|59|0.03||250
 4016306193830|Kräuter der Provence-Salz|Maas
 4016424520358|Mini-Pizzen Kit||172|6.1|30.4|1.7||5.9|0.5|1.16||
 4016670000550|Spezi|Grünten-Perle
@@ -1908,9 +1908,9 @@
 8480000825766|Sándwich Cereales|Hacendado|240|8.7|37|2.6||5.5|0.5|1.3||310
 8480010205350|Kéfir|Eroski|68|4.6|4.3|3.6|0|4.3|2.4|0.18||
 8480017225382|Bífidus cremoso con fresa|Día|89|4.5|13|2||13|1.3|0.1||
-8585001200038|827015 salajka|
-8586014352806|405015 koriander|
-8588000276134|081033 ryža guľatá|
+8585001200038|Salajka|
+8586014352806|Koriander|
+8588000276134|Ryža guľatá|
 8588000346790|Baba víz|Fit
 8588000954278|Nakládané beranní rohy|Tesco
 8588004887206|Firemná paštéta|
@@ -1924,7 +1924,7 @@
 8594029414310|Tuňákový sendvič|Lahůdky Besednice
 8594042940582|Vepřové výběrové sádlo|Ilsa
 8594044240550|Komprimátový mix|Pedro
-8594173490598|Moštěnický sirup Višeň|Moštěnický sirup
+8594173490598|Moštěnický sirup višeň|Moštěnický sirup
 8594204720038|Bramborové knedlíky s povidlovou náplní|Forky
 8594737224614|Stoptussin 0,8 mg/ml + 20 mg/ml sirup|
 8595240902822|Sušenky se skořicí a kakaem|Druid
@@ -1960,7 +1960,7 @@
 8710873994918|Kaasbolletjes|Zaanlander|563|13|39|39||0.6|15|2.2||
 8711000485798|Guten Morgen XL intense|Jacobs
 8711000486566|Senseo Classic 32|Senseo
-8711000691366|368359 Velvet Gold Crema káva instantná vrecúško|Jacobs
+8711000691366|Velvet Gold Crema káva instantná vrecúško|Jacobs
 8711000708774|Jacobs Krönung entkoffeiniert|Jacobs Douwe Egberts
 8711327318182|Glace Mini Pot Vegan Chunky Monkey|Ben & Jerry's|273|2.3|33|15||27|8.8|0.05||100
 8711327326118|Chocolate cookie dough|Ben & Jerry's|210|4.7|33|6.4||23|3.5|0.15||58

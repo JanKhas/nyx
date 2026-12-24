@@ -714,7 +714,7 @@
 4051808115379|Rindfleisch|
 40526515|Zwiebelsalz Gewürzsalz|
 4052667900595|Basilikum Pesto|Viani
-4052700001715|Edeka Krüger Family Typ Eiskaffee Caramel Cookie Crunch 10er 2,99€ 1kg 11,96€|Krüger|77.5|3.5|11.5|1.9||10.5|1.1|0.2||15
+4052700001715|Edeka Krüger Family Typ Eiskaffee Caramel Cookie Crunch 10er|Krüger|77.5|3.5|11.5|1.9||10.5|1.1|0.2||15
 4054600820915|Konfitüre - Erdbeere|Friedrich Göbber|206|0.5|49|0.5|2.7|49|0.1|0.02||230
 4056489015475|Seed mix|Alesto|579|26.1|6.4|47.7|10|2|5.9|0.05|25|250
 4056489037491|Rinderminutensteaks|Landjunker|109|21|0.5|2.5|0|0.5|1.3|0.8||320
@@ -1744,7 +1744,7 @@
 7613034284723|Mousline purée nature|Maggi
 7613034460851|Grand Chocolat Carrés chocolat noir praliné, noisettes et amandes le paquet de|Nestlé|538|6.2|49.6|33.8|5.3|45.7|17.1|0||180
 7613034727091|Resource junior fibra|Nestlé|150|3|19.8|6.2||4.9|0.8|0.6||200
-7613034728371|Lion cereals karamel&schoko(|Nestlé|412|6.8|72.5|9.8|5.4|26.5|4.1|0.49|480|
+7613034728371|Lion cereals karamel&schoko|Nestlé|412|6.8|72.5|9.8|5.4|26.5|4.1|0.49|480|
 7613034991539|Brasse|Nestlé|106|3|15.7|3.4|0.5|10|2.2|0.1||
 7613035266995|Caramel|Carnation|301|5.5|56.2|6||56.2|3.5|0.15||
 7613036591027|Cafe|Nestlé

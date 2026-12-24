@@ -594,7 +594,7 @@
 4027900111458|Ras El Hannout|Fuchs
 4027900112738|Baharat|Fuchs
 4027900184674|Pfeffer schwarz, gemahlen|Fuchs
-4027900241506|Edeka Gewürze Fuchs Gourmet-Qualität Cayenne Pfeffer gemahlen???g 4.39€ 1kg???|Fuchs
+4027900241506|Edeka Gewürze Fuchs Gourmet-Qualität Cayenne Pfeffer gemahlen???g|Fuchs
 4027900311650|Curry Jaipur|Fuchs Gewürze
 4027900612450|Glutamat|Fuchs
 4028042555490|Erzgebirgischer Kartoffelsalat|Schwarzach Feinkost|128|2.1|9.2|9.2||2.6|1|0.87||500
@@ -1540,8 +1540,8 @@
 5998200565090|Laktózmentes tejföl 20%|Sissy|205|2.5|3.2|20||3.2|13|0.08||175
 5998200750946|Túró Rudi 0% Cukor|Pöttyös|345|11|25|24|10|4.6|17||35|
 5998201206114|1,5% Laktózmentes Tej|Sissy|45|3.2|4.7|1.5||4.7|0.9|0.1||
-5998202600034|Mléko , 2,8%|Kuntej|55.2|2.9|4.6|2.8||4.6|1.9|0.12|250|
-5998207721826|Mléko , 2,8%|Naszálytej|55|2.9|4.6|2.8||4.6|1.8|0.13||1000
+5998202600034|Mléko, 2,8%|Kuntej|55.2|2.9|4.6|2.8||4.6|1.9|0.12|250|
+5998207721826|Mléko, 2,8%|Naszálytej|55|2.9|4.6|2.8||4.6|1.8|0.13||1000
 5998207917410|White Cheese|Hajdú|224|11|4.5|18||4.5|12|||
 5998304056418|Gullash|
 5998400304994|Áfonyás Müzliszelet|Privát|391|4.8|73|8.9||29.5|3.9|0.41|20|
@@ -1703,7 +1703,7 @@
 7630407301474|Aceto Balsamico|Nahrin
 7640102515298|Eier|
 7640103010914|Tre Talenti|
-7640103583586|Appenzellerin elegant 3-5 Monate Switzerland 1kg 23.50€|Switzerland
+7640103583586|Appenzellerin elegant 3-5 Monate Switzerland|Switzerland
 7640106021474|Drink Milch|Emmental|56|3.2|4.9|2.6||4.9|1.6|0||
 7640131741026|Vermicelles|
 7640150670178|Bernerzopf|
@@ -1919,7 +1919,7 @@
 8584002007394|Ovsena kaša sa paradajzom|Dr. Oetker
 8584002008674|Puding citrón|Dr. Oetker
 8586000987746|Desperados Mojito|Heineken
-8586009410146|366015 káva extra špeciál|
+8586009410146|Káva extra špeciál|
 8589730078050|Kombucha Raw & Organic Pineapple|
 8590345412962|Gulášová polévka s brambory|Billa Ready
 8591119902306|Olvarit|Olvarit
@@ -2060,7 +2060,7 @@
 9001414073186|Muskatnuss gemahlen|Kotányi
 9001432037474|Holler Zwetschken Konfitüre|Darbo|221|0.8|53|0.5||52|0|0.02||450
 9001455025250|Schweinsbraten|Berger|124|10|0.8|9||0.5|3.8|2.5|450|
-9001475074658|233328 Dýchací cesty|Teekanne
+9001475074658|Dýchací cesty|Teekanne
 9001475095394|Natürlich immun|Willi Dungl|2|0.2|0.3|0.1|0|0.2|0.1|||
 9001580252514|Teufelsroller|Elfi
 9001641582178|Inführ Gold|

@@ -511,7 +511,7 @@
 4008211004325|Cherry Brownie Eis|Mövenpick
 4008211005605|White Shock, Brownie Eis|Mövenpick|266|2.8|32|14|1.2|26|8.1|0.12||800
 4008233154725|Bio Kräutertee|Kneipp
-4008262015653|Edeka Dölling Lotsenwurst 1/2 300g 5.99€ 1kg 19.97€|EDEKA Dölling
+4008262015653|Edeka Dölling Lotsenwurst 1/2|EDEKA Dölling
 4008287962789|Sunniten spritz|Krombach
 4008355030181|Pain d'épices de Nuremberg|Wicklein|430|10|49|20|6|41|4|||250
 4008355032741|Glückstaler Nougat mit Schokolade|Wicklein|530|10.3|47.8|31.5|7|27.1|14.8|0.25|25|150
@@ -839,7 +839,7 @@
 4061458096805|Original Polnische Krakauer mit grünem Pfeffer||225|26|1|13||1|5.2|2.8||350
 4061458120357|Oliven|King's Crown|155|1.3|3|15||1.5|2.5|2.9||
 4061458121637|Deo Men|
-4061458143141|TK-Gemüse Kartoffel-Mandelbällchen 500g 1.99€ 1kg 3.98€|Aldi Gourmet Finest Cuisine|232|4.9|27|11||0.5||0||500
+4061458143141|TK-Gemüse Kartoffel-Mandelbällchen|Aldi Gourmet Finest Cuisine|232|4.9|27|11||0.5||0||500
 4061458144933|Holuderblüte-Limette Früchtetee|Westcliff|2|0|0.6|0||0.2|0|0||56.2
 4061458217637|Pfannkuchen|Alpenschmaus|169|6.5|27|3.7||6.5|1.3|0.55||190
 4061458268325|Sahne-Leberwurst Minis|Gut drei Eichen|356|14|2.1|32.3||2.1|13|1.7||130
@@ -1270,7 +1270,7 @@
 4820023521445|Würzsoße mit Senf und Honig|
 4850021820325|Légumes Grillés|Deliceik
 4901515000997|Sojasauce|
-4901625316773|Ponsuke wheat crackers (|Seikatsu Shiko|545.1|3.2|59.7|32.8||||||
+4901625316773|Ponsuke wheat crackers|Seikatsu Shiko|545.1|3.2|59.7|32.8||||||
 4930160004005|Rauchfleisch in Aspik|
 5000112665253|Coca-Cola Zero|Coca-Cola|0.2|0|0|0||0|0|0.02||4000
 5000112694949|Coca-Cola lemon|Coca-Cola
@@ -1964,7 +1964,7 @@
 8588005392037|Špaldová múka celozrnná|Mlyn PD Sokolce
 8590421055397|Perla Intenza|
 8592601118373|Pedro jeleuri Bears|
-8593803421605|Jihočeské Máslo|Madeta
+8593803421605|Jihočeské máslo|Madeta
 8593837254309|Droždí sušené pekařské|
 8593893729445|Hanane|Nestlé
 8594001053605|StaréBRUNO|
@@ -2025,7 +2025,7 @@
 8713009019301|Elite bamischijf|Elite|189|7.8|25|6.5|||||130|189
 8713037002917|Bio-Rispentomaten Klasse II|Nature & More|19.3|0.86|2.5|0.26|1.2|2.5||0.01||500
 8713305814693|Lollipop world||400|0|99.8|0||67.6|0|0.1||175
-8713807002789|Pomelo Klasse 1 China -18% 2.19€ 1.79€ 1-Stück|Aldi Obst
+8713807002789|Pomelo Klasse 1 China -18%|Aldi Obst
 8714100531877|Tempero em pó|Knorr
 8714100532133|English breakfast|Lipton
 8714565008037|Mini Geitenbrie|Bastiaansen|313.2|20.7|0|25.6|0|0|16.6|1.2||150

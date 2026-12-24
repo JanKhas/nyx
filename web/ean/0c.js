@@ -426,7 +426,7 @@
 4002624003340|Petersilie getrocknet|
 4002624004620|Gewürze - Sauerbraten Gewürz|Insula (Globus)
 4002676640012|Vegane Spaghetti Bolognese|Minuto|127|4.6|23|1.5|1.7|2.8|0.3|0.66||480
-4002689007628|Unbekannt alk. Spirituosen Lindenhof Kirschwasser 40% Vol. 700ml 10,69€ 15,27€/l|Lindenhof Kirschwasser
+4002689007628|Unbekannt alk. Spirituosen Lindenhof Kirschwasser 40% Vol.|Lindenhof Kirschwasser
 4002809043468|Kokosmakronen|Ruf
 4002823233036|Ente|Wiesenhof
 4002874752012|Thymian|Goutess
@@ -1264,7 +1264,7 @@
 5000159483148|Snickers Caramel Ice Cream|Masterfood|331|5.3|35.8|18.3||26.8|10|0.19||
 5000159561228|Minis|Twix|487|3.8|59.6|25.7||48.1|21.2|0.26|28.5|
 5000159562508|Minis|Bounty|487.7|3.8|59|26||48|21|0.26||227
-5000213009420|Aldi Nord alk. Bier Guinness Draught Irisches Bier Zzgl. Pfand 4 × 0.25€ =|Guinness
+5000213009420|Aldi Nord alk. Bier Guinness Draught Irisches Bier Zzgl. Pfand 4 ×|Guinness
 5000237138700|Flame Grilled Steak Flavour Potato Crisps|McCoy's|524|6.9|53|31|4|2.3|2.5|1.5|45|45
 5000462109452|Fresh food cakes 4 large teacakes|Tesco|127|3.9|26.6|1.2|1.2|1.4|0.4|||
 5006510003468|Müsli Knusper Klassik|Kölln|442|8.4|64|15|6.9|18|5.5|0.42|40|600
@@ -1676,7 +1676,7 @@
 7610845402636|Nelkenpulver|Coop
 7610846965260|Pic-Nic Eier|Coop naturafarm|151|13|0|11|0|0|3|0.3|48|318
 7610900125708|Jogurt|Emmi|100|3|15|3||13|1.8|0.08||
-7610900201228|12000421 Swiss premium greek style yogurt natural 0% fat 10% protein|Emmi|56|10|4|0.13|0|4|0.13|0.08|150|
+7610900201228|Swiss premium greek style yogurt natural 0% fat 10% protein|Emmi|56|10|4|0.13|0|4|0.13|0.08|150|
 7610900245772|Creme entiere sans lactose|Emmi|339|2.1|3|35||3|21|||1000
 7611100459020|Tomatensuppe|Knorr
 7611200338188|Somersby Apple Original|Feldschlösschen
@@ -1982,8 +1982,8 @@
 8480017224460|Atún claro al natural|Día|81|19|0|0.4|0|0|0.1|0.88|80|360
 8585001922060|Tusfürdő|
 8586000928268|Kurkuma mletá|Thymos
-8586010870540|368112 cappuccino vanilka CBA|
-8588000269068|Zincica|
+8586010870540|Cappuccino vanilka CBA|
+8588000269068|Žinčica|
 8590421041932|ALB Madeland 45% plátky|Madeta
 8590421058060|Anglická slanina Maxi|Česká Chuť
 8590764009996|Hovädzí hamburger IRL|Metro Chef
@@ -1998,11 +1998,11 @@
 8594068262668|Oat bio energy|Bombus
 8594162207756|Fíky mini natural|Nitie's
 8594199370508|Plant protein pancake mix|Vilgain
-8594207603468|Tvaroh a visne|MOL
+8594207603468|Tvaroh a višně|MOL
 8594218000652|Brotchips Käse|
 8594404000268|Bière|Urquell
 8595121829644|Jarní pomazánka Cottage|Krajánek
-8595139777548|Extra jam Jahoda|Hamé
+8595139777548|Extra jam jahoda|Hamé
 8595717730828|Grass-fed beef broth|Vilgain
 8595738405132|Nicotine|
 8606015717388|Palenta instant|Dr. Oetker|355|5.2|78|1.5|3.4|0.8|0.3|1.5|60|

@@ -1981,28 +1981,28 @@
 8584008533026|Italská tofu pomazánka|Food Future
 8585002471970|Maggi|Maggi
 8585002524706|Smetana trvanlivá 10% bez laktozy|Boni
-8586000920866|401688 zemiaky pečené|
-8586000922914|406018 majorán|
+8586000920866|Zemiaky pečené|
+8586000922914|Majorán|
 8586020104994|Bagietka z klopsiki|
 8586022211362|Flavour Powder|GymBeam
-8588000056866|368106 káva raňajkova|
+8588000056866|Káva raňajkova|
 8588000970018|Tatranska mineralka|
-8588000993826|233024 čaj záhradná zmes|
+8588000993826|Čaj záhradná zmes|
 8588009184034|Foco kokos|
 8590006751010|Pražská šunka výběrová|Bohemia
 8590421047842|Kmín celý|
 8592601116706|Medvídci želé|Pedro
 8592784900642|Okurky|Penny
 8593803328546|Tylžský sýr uzený 45% plátky|Sýrařův výběr
-8594000327714|Horcke trubicky|Pravé Hořické Trubičky
+8594000327714|Horcke trubičky|Pravé Hořické Trubičky
 8594005165090|Lázeňské trojhránky náplň vanilková|CLIP Luhačovice
-8594021040418|Cyrilovy Bramburky solené|
+8594021040418|Cyrilovy brambůrky solené|
 8594064471842|Rozárky s meruňkovou náplní|
 8594167140386|Activecann Collagen|
 8594176060194|Chlorella|
 8594183204130|Polévka červená čočka s chilli|Ugo
 8595019528994|Marináda tekutá kuře|Avokádo
-8595674901538|Ovesny hrneček|Semix
+8595674901538|Ovesný hrneček|Semix
 8606018617890|Vanilla inghetata|Topgun|264|3.2|31|14||26|10|0.11||
 8613054722594|Gebratene Nudeln Thai-Curry|Maggi
 8682631814946|Köftelik Bulgur|Çiloglu harman bakliyat

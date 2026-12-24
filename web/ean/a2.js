@@ -417,7 +417,7 @@
 4002809020834|Schlemmer Creme||120|3.5|18.6|3.5||14.5|2.7|0.23||
 4002809021602|Natron|Ruf
 4002809037474|Märchen Käsekuchen|Rud
-4002859121314|Doppio Passo Weißwein 750ml 4.99€ 1l 6.65€|Doppio Passo
+4002859121314|Doppio Passo Weißwein|Doppio Passo
 4003011333538|Nieren|Englert
 4003087410850|Cistus Infekt pastillen|Sanotact
 4003134381218|Schinkenknacker|
@@ -1647,7 +1647,7 @@
 6430062176674|Kampi|Tuju
 68003234|Muesli integral Fruta|Crownfield|342|8.9|59.9|5.2|9.9|20.2|1.7|0.08||
 6920802306466|Udon-Nudeln|Chunsi|357|12|73|1||1.7|0.3|1||300
-6924743919266|17000466 Lays Lime Flavour Potato Chips|Lay's|540|6|55|33|0|7|5|1.33||70
+6924743919266|Lays Lime Flavour Potato Chips|Lay's|540|6|55|33|0|7|5|1.33||70
 6924743930018|Gebackene Süßkartoffel Chips|Lay's
 6954769022626|Crispy meat powder|
 6971439750818|Yam, pumpkin and corn porridge|GuChuYuan|115|1.5|26|0.3||3||0.01||
@@ -1694,7 +1694,7 @@
 7610400082594|Connaisseurs|Lindt|554|6.9|51|35||47|18|0.1||230
 7610593551778|Rotwein|Kitchen'Wine
 7610768002210|Cashewkerne Paprika|Peshi
-7610800009634|Puderzucker(|Coop|400|0|100|0|0|100|0|0.01||500
+7610800009634|Puderzucker|Coop|400|0|100|0|0|100|0|0.01||500
 7610900019618|Mascarpone|Emmi
 7610900043682|Le gruyère|Emmi|400|27|0.1|32||0.1|19|1.5||
 7610900881826|Magerquark|Emmi|60|10|3.3|0.5||3.3|0.3|0.09||
@@ -1988,7 +1988,7 @@
 8480000239266|Bebida de almendra 0% azúcares|Mercadona|16|0.5|0|1.5|0|0|0.3|0.08|250|1000
 8585030356386|Ovocný sirup s príchuťou limetky|Natur Farm
 8585037791906|Mate Iq|Bonthé
-8586004533666|233244 čaj urologicky Brusnica|
+8586004533666|Čaj urologicky Brusnica|
 8586008390562|Horec vodka 40%|Old Herold
 8586012213666|Rýže dlouhozrnná Basmati|Horeca
 8586019163810|Přesnídávka Apple jablko|Ovko plus
@@ -1998,13 +1998,13 @@
 8593807675042|Míšánek čokoláda|Olma
 8594009942178|České buchty s makovou náplní|Tritia
 8594011309730|Saint Croix Sekt brut charmat|Templářské Sklepy
-8594032850082|Np Bio Vejce Cerstva|
+8594032850082|Np Bio vejce čerstvá|
 8594042910370|Golden snack rings|
 8594046792354|Creatin Drink with Creapure Cola|AmiX Black Line
 8594048720034|Pšeničná mouka hrubá|Mouka z Věrovan
 8594071245986|Emmental râpé fondant|Carrefour
 8594169231266|Jogurt broskev|
-8595072608930|835004 želatina|Dr. Oetker
+8595072608930|Želatina|Dr. Oetker
 8595601700258|Popcorn Buttergeschmack|aro
 8595618001058|Tambor|
 8595643809698|2er Küchenrolle|

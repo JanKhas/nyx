@@ -400,7 +400,7 @@
 4001419048818|Wasser ohne Kohlensäure|Kaufland
 4001486910834|Erdbär Glühwein|Kaltenburger
 4001486954098|Bowle to go|
-4001499961458|Fleckenentferner & Vorwasch-Spray wie Gallseife 500ml 3.25€ 1l 6.50€|Frosch
+4001499961458|Fleckenentferner & Vorwasch-Spray wie Gallseife|Frosch
 4001499963506|Spüli|
 4001518114162|Organic Soft Cake cherry|Griesson|388|3.5|67|11|2.9|51|6.4|0.18||150
 4001518722930|Griesson Soft Cake Orange|Baxt|381|3|69|10|2|52|6|0.15|25|300
@@ -704,7 +704,7 @@
 4046700003442|Schoki|Schwarzwaldmilch|88|3.6|9.2|3.9|1.1|9|2.5|0.11||1000
 4046700004210|Schwarzwaldmilch Schlagsahne||311|2.4|3.3|32||3.3|20.2|0.1||
 4047247052146|Baumstamm Marzipan-Nougat|Wintertraum|535|6.5|50|33||46|14|0.02||100
-4047247149426|Gewürze weißer Pfeffer 40g 1.29€ 1kg 32.25€|Aldi GUT bio
+4047247149426|Gewürze weißer Pfeffer|Aldi GUT bio
 4047247224178|Weiße Riesenbohnen in pikanter Tomatensoße|Traditionelle Genüsse|130|5.1|12|5.6||2.5|0.9|1||400
 4047247249010|Koriander|
 4047247274098|Maracuja Nektar|Rio d'Oro|53|0.5|12|0.5||12|0.1|||
@@ -1609,7 +1609,7 @@
 6947276536946|Black Fungus|Mr.Mushroom
 69493362|Brioche burger buns|Tesco|261|8.5|49.3|2.6|3.1|8.8|1|0.8||
 6974913170034|ON Serious Mass|Optimum Nutrition|374.7|14.9|75.6|0.8||||0.05|336|
-6977226663026|Honig-Pomelo 1St. 2.99€|EDEKA Honig-Pomelo 1St. 2.99€
+6977226663026|Honig-Pomelo 1St.|EDEKA Honig-Pomelo 1St. 2.99€
 7001654161010|Butter|Kerrygold
 7001814161010|Butter|Kerrygold|753|0.7|0.9|82.9|0|0.83|55.4|0.06||250
 7013740885106|Nori-Blätter (Sushi)|Lien Ying|322|53|3.4|5|26|0.8|0.4|0.4||
@@ -1987,7 +1987,7 @@
 8594014630770|Hobžovy Moravské brambůrky hořčicové|Petr Hobža
 8594404000114|Gambrinus 10% fl|
 8595011112306|Šumivé tablety Ca+Mg+C,s príchuťou Citrus|
-8595072612722|387006 Želatinový|Dr. Oetker
+8595072612722|Želatinový|Dr. Oetker
 8595160103538|Koriandr|Titbit
 8595178201714|Dětský bylinný čaj na imunitu|Apotheke
 85962866|Můj skyr 0% višeň|Milko

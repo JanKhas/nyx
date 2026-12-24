@@ -679,7 +679,7 @@
 4056489117766|Tomate spread|Lidl|212|2.1|6.3|19||6.1|2.2|1.6||
 4056489118534|Aluminiumfolie|Aromata
 4056489119814|Pirogen mit Kraut und Pilzen|Lidl|162|3.8|24.4|5.2||1.4|0.4|0.73||
-4056489121350|Tastino Flour Tortillas (|Lidl|316|8|53|7.4|2.7|1.5|1.3|1.1|40|320
+4056489121350|Tastino Flour Tortillas|Lidl|316|8|53|7.4|2.7|1.5|1.3|1.1|40|320
 4056489145158|Rode Kool|Lidl|51|1|9.9|0.2|||||500|
 4056489168454|Christmas tree pretzels|Lidl|424|9.6|73.8|9.3||6.3|0.9|1.46||
 4056489169734|Gelatelli nata|Gelatelli|291|3.6|35.9|14.5||24.5|10.8|0.16||
@@ -798,7 +798,7 @@
 4061461886790|Zuckermais|
 4061461909574|Filets de Saumon|Golden Seafood|194|20|0.5|13|||1.9|0.05|125|
 4061461971526|Kniekissen|Gardenline
-4061462047046|Choklets Peanuts XXL 3.49€ 600g 1kg 5.82€|ALDI Nord Süßwaren|511|7.8|62|25|3.6|60|11|0.1||600
+4061462047046|Choklets Peanuts XXL|ALDI Nord Süßwaren|511|7.8|62|25|3.6|60|11|0.1||600
 4061462180422|Feine Trüffel Eier||475|3.7|57|26||52|16|0.14||
 4061462247750|Ingwer-Salbei|Westcliff|1|0|0.4|0|0|0.1|0|0||
 4061462451782|Bubble Tea - Passionsfrucht mit Mango-Bubbles|Rio d'Oro|37|0|8.9|0||8.9||0.01||450
@@ -1530,7 +1530,7 @@
 5997010307142|Paprika Creme|Czifra
 5997347541318|Popcorn cu unt|Mogyi|346|10|66|4.3|0|0|1.4|5||
 5997381370950|Matcha lava bites|Unico|391|10|69|7|6|19|2.2|1.5|50|
-5997603563078|812208 eco 28 J|
+5997603563078|Eco 28 J|
 5998003159366|Ungarische Salami Stange|R&S Vertriebs
 5998200564550|Laktos mentej vaj|Riska|741.6|0.4|0.5|82||0.5|53|0.01||100
 5998201449030|Grill sajt|Medve
@@ -1897,7 +1897,7 @@
 8500004620102|Café Serrano|Selecto
 8584014801478|Ricola-Citron vert,Thé vert|
 8586000383814|Mozzarella|Tami
-8586017711174|409038 bobkový list|
+8586017711174|Bobkový list|
 8590421035078|Basmati white rice|
 8590421063750|Go nuts|
 8590421070918|Coaste de porc cu miere|
@@ -1907,7 +1907,7 @@
 8594044440646|Zelí kysané|Viva
 8594052746310|Ementaler plátky|Boni
 8594073177414|Explosin, borůvka|Nutrend
-8594196522566|BIO Kravské kefírové mléko z Bělečka ochucené Jahoda|Bělečko
+8594196522566|BIO Kravské kefírové mléko z Bělečka ochucené jahoda|Bělečko
 8595139751494|Bůčková pomazánka|Hamé
 8595690201414|Bazalka thajská CZ čerstvá kelímok|Metro Chef
 8595717700166|Bio Tomaten Polpa|Vilgain

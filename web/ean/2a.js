@@ -894,7 +894,7 @@
 4068262056490|Mousse de Canard (qualité supérieure) au Porto|Le Marsigny
 4068428018218|Ontbijtkoekreep|Goud gebakken|292|3.8|64|1.2|9.2|22|0.2|0.57|50|
 4068706269738|Pesto alla calabrese|Alle Calabrese|319|2.5|8.7|30||7|4.8|0.83||
-4068706389290|Breit hergestellt in China 200g Packung 1.29€ 1kg 6.45€|ALDI ASIA GREEN GARDEN Reisnudeln|351|6.4|79|0.8|2.2|0.5|0.2|0.08||200
+4068706389290|Breit hergestellt in China 200g Packung|ALDI ASIA GREEN GARDEN Reisnudeln|351|6.4|79|0.8|2.2|0.5|0.2|0.08||200
 4068706444074|Schwarzer Pfeffer bio|Aldi Bio
 4069007384106|Birne Melisse Joghurt|Schärdinger|83|3.5|11|2.7||11|1.7||83|
 4069365034026|Arbeits-Fleecejacke Herren|Topcraft
@@ -1610,7 +1610,7 @@
 6430068540714|Mozzarella Stil Gerieben|Mö|335|3.1|27|24||0.7|22|2.07||
 6901668939562|Sesame Flavored Thin|Oreo|489.8|6.1|69.4|22.4|0|26.5|0|0.97|49|
 6921211102250|Sour Mix|Mentos
-6921211102762|17000131 mentos yogurt ghewy dragees|Mentos
+6921211102762|Mentos yogurt ghewy dragees|Mentos
 6925487991082|Nudel|Wheatsun|354|10.9|73|1.5||3|0|0.98||
 6928804011562|Lime Flavor|Fanta|46.4|0|11.6|0||11.6||0.04||500
 6930252651818|Blanched Groundnut Kernals|Xianglong|610|22.8|14.8|49.1|8.6|5.9|8.4|0.02||1000
@@ -1930,8 +1930,8 @@
 8594006668330|Galaretka bezglutenowa|
 8594007484458|Wild boar sausage|Kmotr
 8594008045610|Mountain dew|PepsiCo
-8594008802602|371283 mak modrý|
-8594009212202|Majoran|Vegana
+8594008802602|Mak modrý|
+8594009212202|Majorán|Vegana
 8594070891306|St Felicien|Carrefour
 8594159365162|Lindor puszka świąteczna zlota|
 8594176568874|Breakfast|
@@ -1976,7 +1976,7 @@
 8710853003050|Rubicon|
 8710991000874|Vega paté|Kips|253|6.1|5.2|23|0.9|1.4|8.9|1.53|15|125
 8711000430378|Pads crema|Senseo
-8711000448298|366393 Velvet Crema duopack káva instantná|Jacobs
+8711000448298|Velvet Crema duopack káva instantná|Jacobs
 8711200468522|Sauce Gourmet Poivre aux Baies Roses Concassées|Amora|273|0.8|7.2|26|1|2.6|2.3|1.8|15|188
 8711327615274|Sorbet Citron de Sicile|Carte D'Or|83|0.5|19|0.5|0.5|16|0.1|0.02||453
 8711508502058|Chocolate sticks menthe|Deluxe|528|2.9|60|29.8||58.2|18.6|0.01||125

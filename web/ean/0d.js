@@ -834,7 +834,7 @@
 4061459976205|Beerenmischung mit Sauerkirschen|All Seasons|51|3.5|7.4|0.5|3.5|7.4|0.1|0||
 4061461120269|Vegane Bio-Schnetzel|Northern Greens
 4061461317133|Garam Masala|Hofer Bio
-4061461320461|Aldi BIO Soft-Datteln Entsteint 1.99€ 250-g-Packung 1kg 7.96€|
+4061461320461|Aldi BIO Soft-Datteln Entsteint|
 4061461467661|Klassischer Bulgur Salat|Wonnemeyer Feinkost|182|3.4|27.7|5.5|4.1|4.2|0.4|1.02|45|220
 4061461543693|Express-Reis - Basmatireis paraboiled|Bon-Ri|156|3.2|31|1.9|0|0.5|0.3|0.4||250
 4061461574925|Rassolnik|Dosensuppe
@@ -1557,7 +1557,7 @@
 5908441000717|Profim Revo W90 - upholstered in Synergy fabric|
 5940631000077|Red Bull 4 pack|Red Bull
 5941021017101|Dark supreme 95%|Heidi
-5941065008141|84481 Napolact Telemea Huedin|Napolact|291|20|1|23|0|1|13.8|3.5||350
+5941065008141|Napolact Telemea Huedin|Napolact|291|20|1|23|0|1|13.8|3.5||350
 5941132022797|Premium Pudding|Dr. Oetker|83.3|3|14.6|1.4||9.7|0.9|||
 5941143022861|Biscuiți digestivi cu scorțișoară|Vel Pitar|460|8.5|67.6|15.6|6.2|21|7.4|0.89|30|60
 5941173402893|Bulgărași de brânză cu smântână|Covalact|96|10.5|0|5.5|0||3.5|0.5|180|180
@@ -1852,7 +1852,7 @@
 8008703000589|Orzo|Pedon|350|10|70|1.8|6.9|0.7|0.6|0.01||250
 8008703001869|Farro|Pedon|150|4.8|27|1.8|3.1|0.3|0.3|0.69|125|250
 8009004815629|Fagioli cannellini del piemonte|Alce nero|80|5.3|11|0.6|4.8|0.2|0.1|0.5||220
-8009926018061|377078 bag goal kecup|
+8009926018061|Bag goal kecup|
 8010471000333|Gavi|
 8011515949069|Mix semi per colazione|Colfiorito|486.7|17.3|43.3|25|20|3|10.7|||
 8011629000205|Bristot|Bristot|393|8.6|52.3|12.1||52.3|0.9|0.2||
@@ -1957,7 +1957,7 @@
 8445290714381|Bites brocoli & quinoa|Garden Gourmet|149|4.5|17|5.9|5|2.3|0.5||66|
 8445291426061|Lion Black White|Nestlé|492|5.5|65.3|22.9|1|50.4|13.1|0.65|42|
 8445291434509|Budyń Pumpkin latte|
-8445291532045|368126 Vanilla Capuccino|Nescafé|400|7.1|72.1|8.6|2.9|57.1|7.1|1.48|14|
+8445291532045|Vanilla Capuccino|Nescafé|400|7.1|72.1|8.6|2.9|57.1|7.1|1.48|14|
 8445291790605|Sabor Menta Capri|Nestlé|470|4.8|62|22|0|55|12|0.17|18|90
 8445291855373|Fix Käse Knusper Hähnchen|Maggi|187|25.4|10.4|4.6|0.5|1.4|0.8|0.82||44
 8445291883277|Aero Milkybar|Nestlé|541|3.5|63.7|30.1|0.1|58.7|17.8|0.19||
@@ -1971,10 +1971,10 @@
 8583883574797|Funghi champignon affettati freschi in tavola|
 8584004023309|Kávenky cappuccino|Sedita
 8585001201677|Želatína potravinárska|Liana
-8586009411853|366116 Zlatý Výber|Popradská
-8586009413901|361357 čaj citrón zázvor|
+8586009411853|Zlatý výber|Popradská
+8586009413901|Čaj citrón zázvor|
 8588007530765|Legenda Rum 38%|Legenda
-8588008292365|Smotanový Jogurt biely|Mlekovo
+8588008292365|Smotanový jogurt biely|Mlekovo
 85920781|Besipky|Lipo
 8593837259533|Medvědí česnek|Vitana
 8593893309197|Forest mix|Bon Pari
@@ -2097,7 +2097,7 @@
 9001466305549|Ananas Stücke in Wasser|Happy Frucht|33|0.5|7.8|0.5||7.1|0.1|||3060
 9001521002765|Mineralwasser mit Geschmack - Zitrus-Mix|Waldquelle
 9001521004813|Brombeere + Schwarze Johannisbeere|Waldquelle
-9001530173197|WR-Sankt Laurent Ausstich 2019-Bianca-05.22/8,99€|Stift Klosterneuburg
+9001530173197|WR-Sankt Laurent Ausstich 2019-Bianca-05.22|Stift Klosterneuburg
 9001745095949|Tiroler Speck|Handel Tyrol
 9002349039117|Bomba Mojito energy||49|0|11.2|0||11.2|0|0.12||
 9002515600653|Jus de fraises|Pago|49|0.5|12|0.5|0|12|0.1|0||750

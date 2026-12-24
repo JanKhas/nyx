@@ -807,7 +807,7 @@
 4061445227007|Filterkaffee|Eduscho
 4061458001151|Boonekamp|
 4061458001663|Dornfelder Spätburgunder halbtrocken 2020|
-4061458002431|Pinot Grigio Valdadige 2019 Trocken 750ml 2.99€ 1l 3.99|Mario Collina
+4061458002431|Pinot Grigio Valdadige 2019 Trocken|Mario Collina
 4061458002943|Nuss Nougat Creme|Amaroy
 4061458019071|Club Sandwich Krusten-Braten|Snack Time|192|8.4|18.9|9.2||6.8|1.5|1.5|175|175
 4061458026239|Stop adding English and deleting correct data! Your edits are wrong and useless|Meine Kuchenwelt|370|9.2|46|16|2.7|9.9|12|0.95|50|200
@@ -890,7 +890,7 @@
 4068706049279|Nuss Gebackenes|Biscotto|536|5|56|32|2|21.8|16.2|0.43|13|200
 4068706084607|Appelmoes||58|0.5|12|0.5|1.8|12|0.1|0.03||
 4068706099199|Vegane Wurzerl - Klassik|My Way|346|13|13|25|8.5|7|3|3.2||80
-4068706511103|Bruschetta-Creme Hergestellt in Italien 1.19€ 150ml Flasche 1 Liter 7.93€|Aldi Cucina
+4068706511103|Bruschetta-Creme Hergestellt in Italien|Aldi Cucina
 4068706690303|Aroma|Back Family
 4068706828287|Heidelbeeren leicht gezuckert|All Seasons|73|0.4|14.6|0.4|3.5|14.1|0|0.01||
 4068706911743|Mandarinen|
@@ -983,7 +983,7 @@
 4260003081215|Grünkohl-Eintopf|Löbke|92|6.3|4.4|5.3||1.3|2|||500
 4260007460351|Lager Hell|Weiherer
 4260011990783|Senfmehl|
-4260011991551|Premium Qualität Liebstöckel (Maggikraut) 20g 2.39€ 1kg 94.50€|Herrmann Gewürze Premium Qualität
+4260011991551|Premium Qualität Liebstöckel (Maggikraut)|Herrmann Gewürze Premium Qualität
 4260015720447|Kürbiskerne|Müfagro|582|37|2|46.3|4.6|1.4|9.4|0.03||250
 4260030820863|Bio Puten-Salami|Mecklenburger Landpute|195|28.2|1.1|8||0.9|2||4|
 4260033484543|Bretzelsalz grob|
@@ -1973,11 +1973,11 @@
 8586017716735|Majoránka|Dle Gusta
 8588007801087|Kvetový|Slovenský Med
 8590421620991|Řepkový olej|Gustona
-8593837259519|Cibule Sušená|
+8593837259519|Cibule sušená|
 8594000251903|Dajana aquasan|
 8594001757695|Star Line Zero|
 8594002780159|Smetana na šlehání 31% tuku|Lactalis
-8594002881023|Rulandské Bílé|Motyl
+8594002881023|Rulandské bílé|Motyl
 8594044191487|Ležák|Zelena Koruna
 8594071403775|Arroz inflado caramelizado|Carrefour BIO
 8594071579647|Queso mozzarella|

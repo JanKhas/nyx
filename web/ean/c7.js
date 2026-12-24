@@ -522,7 +522,7 @@
 4010404051399|Butter-Heidesand|Breidohr's|528|5.8|51.4|32.9||18.6|18.8|0.2||
 4010442415559|Ananas ganze Ringe|Farmer's Snack|372|2.5|89|0.2|2|77|0|0.2||
 4011351030215|Feinster Fleischsalat|
-4011424118727|Ruccola Regional Kl.1 125g 1.39€ 1kg 11.12€|Edeka Gemüse Salat
+4011424118727|Ruccola Regional Kl.1|Edeka Gemüse Salat
 4011800504519|Fruity Rote Früchte|Schwartau|333|4.4|65.3|5.5||39.3|0.6|0.06|24|144
 4011800805319|Extra Aprikose bio|Schwartau|203|0.5|48.8|0.1||47.6|0|||
 4011803092167|ColaOrangen-Limonade|Spezi|40|0|9.8|0||9.8|0|0|330|330
@@ -765,7 +765,7 @@
 4056489844679|Duft Müllbeutel|Pur'io
 4056489868231|Orangic Whole Strawberries|Lidl|45|1|13|0|3|0|0|||
 4056489868743|Boneless Chicken Wings - Buffalo Style|Lidl|222.2|13.3|16.7|11.1|1.1|1.1|2.2|1.33|90|822.1
-4056489897415|Delux Smoked Dry Cured Back Bacon Rashers (|Lidl|251|32.5|0.7|13.1|0.5|0.1|5|||
+4056489897415|Delux Smoked Dry Cured Back Bacon Rashers|Lidl|251|32.5|0.7|13.1|0.5|0.1|5|||
 4056489922759|Paluszki Rybne z fileta z mintaja|Ocean Sea Lidl|189|12|14|9.4|0.4|1.8|0.9|0||
 4056489946311|Mahtistuutti kirsikka & lakritsi|Gelatelli|259|3.4|39|9.8||27.3|5.8|0.21|1.2|
 4056489973959|Dôle Blance du Valais|Cave des Biolles
@@ -1553,7 +1553,7 @@
 5998304297415|Kukurūzai|Globus|69|2.5|9.3|1.7|3.2|4.8|0.3|0.37||
 5998339700423|Csabai lángolt kolbász|Csabahús|486|20|0.5|45||0.5|19.5|3.52||300
 5998704125127|Ritmus cipo||283|9.7|51|3.8|3|1.9|1.4|||
-5998710911943|Boci Hořká čokoláda|Boci
+5998710911943|Boci hořká čokoláda|Boci
 5999033891783|Lentils|Spar Budget|396|26|61|1.3|19|0.1|0.92|0.01||500
 5999076215751|Creatine effervescent|BioTechUSA|12|0|4|0||0.51|0|0||
 5999076221639|Iso Whey Zero,Apple Pie|BioTechUSA|372|84|5.2|1.6||0.8|1|0.71||
@@ -1929,14 +1929,14 @@
 8480000592071|Pechuga de pavo|Hacendado|78|17.8|0.6|0.5||0.6|0.2|1.98||200
 8585002460615|Fuchs|Fuchs
 8586001764551|Pomelo & Grep|Birell
-8586014358471|479047 škoricový cukor CBA|
-8588001128135|137509 Hamky|
+8586014358471|Škoricový cukor CBA|
+8588001128135|Hamky|
 8594001245895|Diplomat paprika|Privatmollkerei Bauer
 8594006666183|Bramborové knedlíky|Amylon
 8594043795143|Těstoviny|Expres Menu
 8594178550471|Lamb chunkies|
 8594181462471|Sonnenblumenkerne|Monarch
-8594183243719|11488 hellstork lime gose|
+8594183243719|Hellstork lime gose|
 8594225440199|Kombucha pomegranate|Spraga
 8594740103623|Bylinková veselost|Leros
 8595002110151|Tvarohová svačinka meruňka jahoda|Hami
@@ -2011,7 +2011,7 @@
 8722700263623|Maionese classica|Calvé|614|0.8|0.6|68|0.5|0.5|8.1|1.1||
 8722700486855|Bouillon de légumes déshydraté|Knorr|7|0.5|1.5|0.5||0.5|0.1|0.17||
 8801052451015|Corn syrup||304|0|76|0||76|0|0||700
-8809275380679|17000058 KCK Barbecue Flavour Seaweed|Kimnori|600|16|18|52|0|2|14||5|40
+8809275380679|KCK Barbecue Flavour Seaweed|Kimnori|600|16|18|52|0|2|14||5|40
 8850006491591|Naturals Aloe & Olive Soap 4 pack|Palmolive
 8850124036551|Red Velvet Dark Chocolate Ice Creame|Nestlé|293.3|2.7|40|14.7||25.3|8|0.2|75|
 8850206808007|Fish Sauce|Dek Som Boon

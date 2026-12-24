@@ -867,7 +867,7 @@
 4068134115355|Anti-pickel zink toner spray|Isana
 4068134167835|Tassenkuchen red velvet|enerBiO|368|3|83|1.1|3.1|31|0.4|1||55
 40685083|Silberzwiebeln|Stollenwerk
-4068706759963|Alkaline-Batterien In der Sorte AA (Micro) Dauertiefpreis 7.59€ 50er-Packung|Aldi Activ Energy
+4068706759963|Alkaline-Batterien In der Sorte AA (Micro) Dauertiefpreis|Aldi Activ Energy
 4069484006171|Ultrapure Creatin Monohydrat|Sunday|0|0|0|0|||||12|
 4070308063515|Sandwich slices cheese|Milkeria|228|16|5.9|15|0|5.9|10|3.24||
 4070308286747|Bio Hähnchen Hackfleisch|Hubers Landleben|138|19|0.6|6.8|||1.8|||
@@ -1929,9 +1929,9 @@
 8480000861467|Patatas fritas extra crujientes|Mercadona|538|6.3|49|34|3.8|0.6|3.1|1.3|150|150
 8480017007643|Pasas sultanas|Día|291|2.5|66|1.1|3.2|63|0.3|2.46|20|200
 8585002470171|Gulyás-Leveskocka|Maggi
-8586000922907|401073 kor pečené kurča|
-8586014355227|399055 škorica cejlonska|
-8586014355739|384312 puding vanilkový CBA|
+8586000922907|Korenie pečené kurča|
+8586014355227|Škorica cejlonska|
+8586014355739|Puding vanilkový CBA|
 8588000027675|Tarkabab|
 8590311103771|Gum|
 8590421047835|Kmín mletý|
@@ -2030,7 +2030,7 @@
 8850987144219|Instant noodles pa-lo duck|Mama|62|1.2|8.4|2.6||0.7|1.4|0.79|55|55
 8852756303131|Corn flakes honey crunch|Kellogg's|391|6|86|3.5|2.2|33|0.5|1.12|40|
 8852756401691|Nutri-grain Original Cereal Bars|Kellogg's|466|4.5|71|17|0.4|8.8|1.8|0.15||
-8858306003483|Jasmin Reis 1kg (|QRice|351|7.3|77|1.3||0.3||||
+8858306003483|Jasmin Reis 1kg|QRice|351|7.3|77|1.3||0.3||||
 8858652600091|Tamarinde||262|2.5|57|0.6||41|0.2|1.7||445
 8886467116315|Cheese|Pringles
 8888000024347|Fanta africa|Fanta
@@ -2042,7 +2042,7 @@
 8935001710875|Pure Fresh Berry Lime|Mentos
 8935024141595|Instant Coffe||399|5.3|67|11|5.3|39|5.3|1||216
 8936101341211|Peanuts with coconut|Tân Tân|550|17.7|44.8|33.3|4.5|12.8|13.6|0.8||265
-8994907001371|16000423 Heinze Tomato Ketchup|Heinz
+8994907001371|Heinze Tomato Ketchup|Heinz
 8999999090203|Demiglace @|Knorr
 9000101537307|Klarspüler|Somat
 9000159014683|Zirkus Räder|Kelly's|523|6.3|54|30|2.8|3.4|2.8|2.2|30|80
@@ -2167,7 +2167,7 @@
 9300675087131|Sprite Zero|Sprite|10|0|0.4|0|0|0|0|0.05|375|375
 9310021043483|Original Ice Green Tea|Lipton|19|0.1|4.6|0.1||4.6|0.1|0.03||
 9310036075547|Choco vanilla flavoured milk|Chupa Chups|72.3|3.3|10.5|1.8||10.4|1.2|0.15||
-9310055102491|Sultana Bran (|Kellogg's|346.6|9.5|77.8|2.8|15|28.5|0.5|0.65|40|
+9310055102491|Sultana Bran|Kellogg's|346.6|9.5|77.8|2.8|15|28.5|0.5|0.65|40|
 9310174121755|Peas And Carrots|McCain|56.1|3.6|7.5|1.3|4.7|2.4|1.3|0.05|75|
 9333328000539|Glass Noodles|The Han Kitchen
 9344962001691|YoPRO Coconut|Danone|64|9.6|4|1||3.3|0.7|0.1||

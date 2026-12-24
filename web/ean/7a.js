@@ -224,7 +224,7 @@
 29040506|Happy-Cola Maxipack|Haribo|340.1|6.9|77|0.5||46|0.1|0.07|25|300
 29057146|Hafer Crisp|Gletscherkrone|382.2|11|73|3.8|6|8|0.8|1|50|500
 29061754|Aldi Nord Gemüse Natur Lieblinge Paprika bunt|Natur Lieblinge|252|10|38|5.1|6.9|1.9|0.5|0.99||500
-29062010|Aldi Nord Gemüse Salat mit Wurzelballen 1.11€ 29062010|ALDI Gemüse
+29062010|Aldi Nord Gemüse Salat mit Wurzelballen|ALDI Gemüse
 29062522|Birne rot|
 29083770|Pausenbrot|Goldähren|232|7|38|4||4|0.4|1.2||400
 29090426|Rahm Mandel|Château|579|11.8|39.5|40.4||38.8|17.3|0.17||200
@@ -1958,7 +1958,7 @@
 8501110082938|Rum 3 Años|Havana Club
 8561542112122|Bagels|
 8584032272762|Triple scoop cake triple chocolate|
-8586007690106|Mattoni perliva citron 0,5|
+8586007690106|Mattoni perlivá citron 0,5|
 8586015362170|Jablká Gala 70+ I. čerstvé|
 8588000080250|Pivo výčapné 10% svetlé|Stein
 8588004486010|Bread multigrain|UNI

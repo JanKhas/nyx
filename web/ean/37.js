@@ -471,7 +471,7 @@
 4006374968119|Hähnchen Hackfleisch|Friki|171|17|1|11||0.4|6.4|||
 4006402101303|Bergbauernkäse|Bergader|344|25.3|0.1|26.9||0.1|17.9|||
 4006542071351|Grauburgundet trocken|
-4006542674231|IKEA alk. Weingetränke Vintersaga 12% vol. Roter Glühwein 12% vol. 750ml 3.99€|Ikea Vintersaga
+4006542674231|IKEA alk. Weingetränke Vintersaga 12% vol. Roter Glühwein 12% vol.|Ikea Vintersaga
 4006606999607|Lime Juice|Stettner
 4006624105271|Hähnchengeschnetzeltes-Pfanne|Star Frost|87|5.7|11|2||1.3|0.7|0.6|400|600
 4006639040567|Delikatess Leberwurst|Stockmeyer
@@ -1330,7 +1330,7 @@
 5201301120311|Feta||276|16.5|0.7|23||0.7|16.1|2.2||
 5201360571703|Mini Croissants With Millefeuille Flavour Filling|7 Days|446|6|46|26||19|15|0.6||60
 5201502250039|High Protein Legume Cakes Pizza|Agrino|421|22|52|13.6|0.7|1.5|1.9|0.17||110
-5202175019831|098645 EL Sabor Nacho'n Dip|
+5202175019831|EL Sabor Nacho'n Dip|
 5204472400695|Olive okl|Creta Verde|828|0|0|92|||13|||
 5208066110007|Kumquat Marmelade|Valley|244|0.4|58.7|0.3|2.4|55.3|0.1|0.03||
 5214001318711|Brownie Praline Bar|Nutree|376|20.1|36.8|14.9|10.5|32.4||0.75|50|
@@ -1916,9 +1916,9 @@
 8480000837943|Panes especiales con Tomate y oregano||483|10|58|23||5|2|2||
 8480012047415|Yogur estilo griego|Ifa Eliges|58.4|5.8|4.2|2||4.2|1.3|0.2|125|1000
 8585067203639|Extra gam's|
-8586000923959|401368 Francúzske zemiaky|
-8586009416759|361333 Urologický + Brusnice|Mistral
-8586014357047|401072 kurča Ázia|
+8586000923959|Francúzske zemiaky|
+8586009416759|Urologický + Brusnice|Mistral
+8586014357047|Kurča Ázia|
 8586019960631|Brazília káva zrnková|Zlate Zrnko
 8588008244791|Zemiaky a 55+ SK čerstvé|Metro Chef
 8594010421303|Chlebíčkový labužník|Crocidille

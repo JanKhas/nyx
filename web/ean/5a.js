@@ -688,7 +688,7 @@
 4051009020762|Geflügelsalat||160|7.9|8.8|10.2|0.7|6.8|1|1.07||
 4051914101082|Sport Grapefruit-Zitrone|Krumbach
 4052600013146|BBQ Burger|Hartkorn
-4052916479322|Mini-Folien-Schweißgerät 4.99€|Lidl Silvercrest Kitchen Tools
+4052916479322|Mini-Folien-Schweißgerät|Lidl Silvercrest Kitchen Tools
 4053656016730|Apfelmark|Green
 4056114006106|Dinkel-Zimtgebäck|Sommer
 4056489013082|Bio Speisequark Magerstufe|Bioland|66.4|12|4.1|0.2|0|4.1|0.1|0.1||250
@@ -1609,7 +1609,7 @@
 6901668943194|Sandwich Cookie (Pistachio & Cheese)|Oreo|500|3.8|65.4|26.9||30.8|11.5|0.38|26|87
 6914973205338|Peanuts Chocolate Fun Size|M&M's|503.7|9.6|61.5|25.9|4.4|51.9|10.4|0.09|13.5|175.5
 6920802310234|Superfine Noodles Weizennudeln Extrafein|Jiangxi Chunsi Foods|357|12|73|1||1.7|0.3|1||
-6921211102298|17001223 Mentos Roll Sour Mix|Mentos
+6921211102298|Mentos Roll Sour Mix|Mentos
 6923744359002|Noodles orientales||110|3|15|4||0.3|1.8|0.7||
 6926384032090|Gas MSF-1a|
 6932028403034|Cocktailsauce|

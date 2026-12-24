@@ -255,7 +255,7 @@
 29012145|Knusprige Waffelbecher|Biscotto|496|7.7|60|24||20|22|0.4|3|60
 29029297|Twaróg półtłusty|
 29040049|Schokolierte Apfelringe und Pflaumen mit Zartbitterschokolade (46%) und weißem|Trader Joe's - ALDI|369|3.6|47.8|15.8||43.8|10|0.21||
-29062577|Aldi Gemüse Cherryrispentomaten 20St. 200g 1.99€ 1kg 9.95€|ALDI Gemüse|19.3|0.86|2.5|0.26|1.2|2.5||0.01||200
+29062577|Aldi Gemüse Cherryrispentomaten 20St.|ALDI Gemüse|19.3|0.86|2.5|0.26|1.2|2.5||0.01||200
 29065905|Bauernhandkäse|Hofburger|125|30|0.1|0.5||0.1|0.2|2.7||200
 29087921|Schupfnudeln mit Kürbis|La Finesse
 29440689|4 white rolls|Marks & Spencers|240|8.9|48.4|0.6|2.6|4.1|0.6|1.95|75|75
@@ -1623,7 +1623,7 @@
 5999886826161|Ice Cream Balls (Cotton Candy)|Ice 'n' go|212|4.3|25.1|10.5|3|25|6.8|0.1|80|
 6002039007665|Vino tinto 2021 Sudáfrica|The Chocolate Block
 6009544953777|Raspberry Dark Chocolate Protein Bar|USN|317.5|32.5|32.5|7|9.2|1.5|4.1|0.37|40|
-6111229000369|Kamil Geschwärzte Oliven ohne Steine 850g ATG 360g 3.59€ 1kg 4.22€ Gtin|Erden Market Obst|205|1.3|3.6|19.8|3.6|0|3.1|2||850
+6111229000369|Kamil Geschwärzte Oliven ohne Steine 850g ATG|Erden Market Obst|205|1.3|3.6|19.8|3.6|0|3.1|2||850
 6111265790897|Sardinen|Fatina
 6194005413041|Poudre Instantannée Chocoline Saïd|
 6214045513393|Vilgain hranolu|Vilgain|513|12|39|31|8.8|15|6.1|0.68||
@@ -1994,10 +1994,10 @@
 8436583540145|Primula Extra Virgin olivový olej|Bene Olive
 8437006278065|Artischockenherzen|Consemur
 8445290344113|Nestle Docello Sauce Hazelnut (noisette) bouteille|Docello|606|3.6|48.7|43.9|1.1|48.4|4.4|0.28||750
-8445290539953|Les recettes de l'atelier  Noisettes grillées, chocolat noir|Nestlé|556|1.7|44.3|36.5|1.6|38.4|17.4||20|
+8445290539953|Les recettes de l'atelier Noisettes grillées, chocolat noir|Nestlé|556|1.7|44.3|36.5|1.6|38.4|17.4||20|
 8445290995377|Bratensauce|
 8445291678385|Felix|
-8445292498609|445095 Granko banán|
+8445292498609|Granko banán|
 8445292546225|Kant-en-klaar maaltijd Heat & Eat Korma Curry|Maggi|128|3.9|16.6|4.6|2.2|2.1|0.9|0.59||280
 8480000260017|Alubia pinta|Hacendado|93|6.2|13.1|0.4||0.9|0.1|0.8||570
 8480000678065|Pan de molde 100% integral|Hacendado
@@ -2034,7 +2034,7 @@
 8690574114481|Zero Sugar Gazlı İçecek|Pepsi
 8690579922609|Redi Cut|Filiz
 8690632056753|Classic Çıtır Sütlü Çikolatalı Gofret|Nestlé|521|5.3|64|25|3.3|47|13|0.3|27|27
-8691216090545|17001137 Starmix|Haribo|356.7|6.7|86.7|0||53.3|0|0||160
+8691216090545|Starmix|Haribo|356.7|6.7|86.7|0||53.3|0|0||160
 8691440776369|Trockenen kichererbsen|
 8692888605105|Pfefferminze|Buhara|245|19.9|52|6|29.8|0|1.6|1||
 8696362805425|Sarımsaklı Ketçap|Heinz|115|1.6|26|0.5||||||

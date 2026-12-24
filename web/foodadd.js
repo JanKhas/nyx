@@ -194,12 +194,16 @@ const adEan=(x,c)=>!x?null:typeof x=='string'?fdMk('p',x):x.id&&x.us?{...x,id:'p
 /** Formulář „Add this product“ s vyplněným kódem a tím, co je o výrobku známo (y). */
 const adUnknown=(c,q,y,e='')=>({d:{...ownBlank(),...(y?ownDraft({...y,id:''}):{}),bc:c},c,e,m:q.m,k:q.k,to:q.to||'',log:1,scan:y?.n?2:1});
 /** Vyhodnotí kód: známá potravina rovnou na množství, jinak doplňková databáze, internet a nakonec formulář nového výrobku. */
+let adLast=0;
 async function adCode(c,q){
+ const me=++adLast,at=S.stk.length?topv():null,tab=S.tab;
  c=String(c).replace(/\D/g,'');if(c.length<6)return toast('This is not a barcode');if(!FDB.all){toast('Loading products');await dbReady(1)}
  const full=y=>y?.v?.[0]!=null;let x=byCode(c),y=null,e='';if(!full(x)){y=x;x=null}
  if(!x&&typeof eanFind=='function')try{const n=adEan(await eanFind(c),c);if(full(n))x=n;else y=n||y}catch(z){log('eanFind '+err(z))}
  if(!x&&NV){toast('Looking it up online');try{const n=await nat('product',{code:c}),z=n&&adNet({...n,bc:c});if(full(z)){x=z;if(y?.n)Object.assign(x,{n:y.n,br:y.br||x.br})}else y??=z?.n?z:null}catch(z){e=err(z)}}
- S.scans=[{c,n:(x||y)?.n||'',br:(x||y)?.br||'',t:Date.now()},...S.scans.filter(s=>s.c!=c)].slice(0,30);if(topv()?.v=='adcode')S.stk.pop();
+ S.scans=[{c,n:(x||y)?.n||'',br:(x||y)?.br||'',t:Date.now()},...S.scans.filter(s=>s.c!=c)].slice(0,30);
+ // Novější sken, nebo obrazovku mezitím zavřel: nic se přes ni neotevře, kód zůstane mezi naskenovanými.
+ if(me!=adLast||tab!=S.tab||(S.stk.length?topv():null)!=at){save();return}if(topv()?.v=='adcode')S.stk.pop();
  if(!x)return push('own',adUnknown(c,q,y,e));hap('success');if(q.to=='one'){const o=topv();return adTake(o,x,adG(x))}push('por',adPor(x,q))}
 Object.assign(A,{
  async scan(m){const o=topv(),a=o?.v=='add',q={m:a?o.m:+m||0,k:a?o.k:dk(),to:a?o.to||'':''};if(!NV)return push('adcode',q);let c;try{c=await nat('scan')}catch(e){return push('adcode',{...q,e:err(e)})}if(c)return adCode(c,q)},
@@ -211,17 +215,21 @@ Z.adcode=o=>head('Barcode',{x:1})+(o.e?note(E(o.e)):'')+`<div class="ad-f">${ic(
 READY.push(()=>{const L=S.stk.filter(o=>o.v=='adnone');for(const o of L)Object.assign(o,adUnknown(o.c,o,null),{v:'own'});if(L.length)draw()});
 
 // ---------- etiketa a fotka ----------
-let ADIMG=''; // poslední fotka, jen v paměti
+let ADIMG=''; // poslední fotka etikety, jen v paměti
+const ADPIC=new Map(),adImg=o=>ADPIC.get(o?.im)||''; // fotky jídla podle obrazovky (o.im), jen v paměti: druhá fotka nesmí přepsat první
 const ADSMP=['Sample label','Výživové údaje na 100 g','Energetická hodnota 1 604 kJ / 379 kcal','Tuky 5,9 g','z toho nasycené mastné kyseliny 4,0 g','Sacharidy 7,5 g','z toho cukry 6,0 g','Bílkoviny 74 g','Sůl 0,50 g','1 porce (30 g)'];
 ON.adlabel=async file=>{const o=topv(),q={bc:o.c||'',m:o.m||0,k:o.k||dk(),to:o.to||''};try{const img=await shrink(file,1800,.85);ADIMG=img;let L=ADSMP;if(NV){toast('Reading the label');L=await nat('ocr',{image:img.split(',')[1]})}
   const p=parseLabel(L||[]),d={...ownBlank(),bc:q.bc,per:p.ml?'ml':'g',v:p.v.slice(),bad:p.bad,us:p.por?[['serving',p.por]]:[],img:1};if(!p.v.some(x=>x!=null))d.none=1;if(o.v=='own'){Object.assign(o.d,{v:d.v,bad:d.bad,per:d.per,img:1,none:d.none});if(p.por&&!o.d.us.length)o.d.us=d.us;return draw()}o.cam=0;push('own',{d,m:q.m,k:q.k,to:q.to,log:1,smp:NV?0:1})}catch(e){toast(err(e))}};
-// Zadání pro model: vrací jen názvy a gramy, hodnoty bere aplikace z databáze.
-const ADPV='List every food in this photo, one per line, as: name | grams\nUse short common English names with preparation, for example: Chicken breast, cooked | 150\nEstimate the grams from the size on the plate. Name each food once. No other text.',ADPT='Rewrite these foods from a diary, one per line, as: short common English name | grams\nThe note may be in Czech. Use the amounts given, otherwise a typical serving. No other text.\n\n';
-ON.admeal=async file=>{const o=topv(),q={m:o.m||0,k:o.k||dk(),to:o.to||'',src:'photo',it:[]};o.cam=0;try{ADIMG=await shrink(file,768,.75)}catch(e){return toast(err(e))}
- if(NV){const s=await nat('ai').catch(()=>null);if(s&&(S.me.ai=='net'?!s.key:s.dev!='ready')){push('photoai');return toast('Set this up once, then take the photo again')}}
+// 768 px stačí: Groq počítá každý obrázek jako 2 048 tokenů bez ohledu na velikost, Apple si ho zmenší sám.
+ON.admeal=async file=>{const o=topv(),q={m:o.m||0,k:o.k||dk(),to:o.to||'',src:'photo',it:[],im:uid()};o.cam=0;let img;try{img=await shrink(file,768,.75);if(img.length<200)throw new Error('The picture could not be read.')}catch(e){return toast(err(e))}
+ // Obrazovku mezitím zavřel: fotka se nikam neposílá.
+ if(topv()!=o)return;for(const k of ADPIC.keys())if(!S.stk.some(x=>x.im==k))ADPIC.delete(k);ADPIC.set(q.im,img);
  if(!NV){await dbReady();return push('chk',{...q,smp:1,it:aiLines('Chicken breast, cooked | 160\nWhite rice, cooked | 200\nBroccoli, cooked | 90')})}
- push('chk',{...q,busy:1});const c=topv();try{const s=await nat('ai').catch(()=>null);if(s&&(S.me.ai=='net'?!s.key:s.dev!='ready'))throw new Error('Photo recognition is not set up yet. You find it in About me.');await dbReady();c.it=aiLines(await nat('ask',{engine:S.me.ai,image:ADIMG.split(',')[1],prompt:ADPV}));if(!c.it.length)c.err='No food recognised. Add it by hand.'}catch(e){c.err=err(e)}c.busy=0;if(topv()==c)draw()};
-
+ push('chk',{...q,busy:1});return adRead(topv())};
+/** Přečte fotku a doplní ji do rozdělané obrazovky c. Ručně přidané jídlo v seznamu zůstane. */
+const adRead=async c=>{const me=c.rd=(c.rd||0)+1,image=adImg(c).split(',')[1],live=()=>c.rd==me&&S.stk.includes(c),on=e=>{c.eng=e;if(topv()==c)draw()};c.busy=1;c.err=c.by='';if(topv()==c)draw();try{await dbReady();if(!live())return;const x=await aiAsk('photo',{image,on,live}),L=aiOnce(aiLines(x.t));if(c.rd!=me)return;c.it=[...c.it,...L];if(L.length)c.by=aiBy(x);else c.err='No food recognised. Take the photo closer, or add it by hand.'}catch(e){if(c.rd!=me)return;c.err=err(e)}c.busy=0;c.eng='';if(topv()==c)draw()};
+/** Fotku model čte tak, že každé jídlo jmenuje jednou. Zacyklený model opakuje stejný řádek. */
+const aiOnce=L=>L.filter((e,i)=>L.findIndex(x=>nz(x.q0)==nz(e.q0)&&x.g==e.g)==i);
 // Rozdělaná práce modelu nepřežije zavření aplikace, obrazovka ano.
 READY.push(()=>{const L=S.stk.filter(o=>o.v=='chk'&&(o.busy||o.aib));for(const o of L){if(o.busy)o.err='The reading was interrupted. Take the photo again or add the food by hand.';o.busy=o.aib=0}if(L.length)draw()});
 
@@ -233,17 +241,18 @@ const itAt=()=>{const o=topv();return o.d?.it||o.it};
 ON.itg=t=>{const L=itAt(),i=t.dataset.i,e=L[i];if(e.gs){delete e.gs;t.classList.remove('gs');if(!L.some(x=>x.gs))$('itgs')?.remove()}$('itg'+i)?.remove();$('itk'+i).textContent=e.no?'–':nb(adKc(e.v,e.g||0));const s=$('its');if(s)s.innerHTML=itSum(L);ON.itlive?.(topv())};
 Z.chk=o=>{const n=o.it.length,no=o.it.filter(e=>e.no).length,ok=n-no;
  return head(o.ti||(o.src=='photo'?'Meal photo':'Check the foods'),{x:1,s:o.to?'':adSec(o.m)+(o.k&&o.k!=tk()?', '+dayName(o.k):''),r:o.src=='meal'&&o.sav?hb('ellipsis','chkmenu','','More'):o.src=='text'||o.src=='photo'||n>1?hb('bookmark','chksave','','Save as a meal',{off:!ok}):''})
- +(o.src=='photo'&&ADIMG?`<img class="ad-im" src="${ADIMG}" alt="Your photo">`:'')+(o.smp?note('Sample result, the app reads your photo.'):'')+(o.busy?`<p class="empty">Reading the photo</p>`:'')+(o.err?note(E(o.err)):'')
+ +(o.src=='photo'&&adImg(o)?`<img class="ad-im" src="${adImg(o)}" alt="Your photo">`:'')+(o.smp?note('Sample result, the app reads your photo.'):'')+(o.busy?`<p class="empty">Reading the photo${o.eng?' with '+aiNm(o.eng):''}</p>`:'')+(o.err?note(E(o.err).replace(/\n/g,'<br>')):'')+(o.by&&!o.busy?note(E(o.by)):'')
  +(o.it.some(e=>e.gs&&!e.no)?`<p class="note" id="itgs">Grey amounts are guesses.</p>`:'')+(n?`<section class="card ad-l">${itRows(o.it,adPath('it'))}</section>`:'')
- +(o.busy?'':adEnd([['chkadd','Add food'],no&&NV&&['chkai',o.aib?'Matching':'Match the rest with AI']]))
+ +(o.busy?'':adEnd([o.src=='photo'&&o.err&&NV&&adImg(o)&&['chkre','Try again'],o.err&&NV&&['mego','Photo recognition settings','photoai'],['chkadd','Add food'],no&&NV&&['chkai',o.aib?'Matching':'Match the rest with AI']]))
  +(n?`<p class="ad-tt" id="its">${itSum(o.it)}</p>${btn(o.to?`Add ${pl(ok,'ingredient')}`:`${o.k>tk()?'Plan':'Add'} ${pl(ok,'food')}`,'chkok','','fill',ok?'':'disabled')}`:'')};
 Object.assign(A,{
  itdel(i){const L=itAt(),e=L.splice(i,1)[0];draw();toast('Removed '+e.n,()=>L.splice(i,0,e))},
  itopen(i,el){const L=itAt(),e=L[i];if(e.no)return push('add',{to:'one',ix:+i,m:topv().m||0,k:topv().k||tk(),q:e.n});return menu(el,[['Change amount',()=>{const x=fdFrom(e);push('por',adPor({...x,us:x.us?.length?x.us:e.us||[]},{to:'it',ed:+i,g:e.g,u:e.u||null}))},{ic:'ruler'}],['Swap food',()=>push('add',{to:'one',ix:+i,m:topv().m||0,k:topv().k||tk()}),{ic:'arrow.left.arrow.right'}],['Nutrients',()=>push('adnut',{id:e.id,n:e.n,val:e.v,g:e.g}),{ic:'list.bullet'}],['Remove',()=>A.itdel(i),{x:1}]],e.n)},
  chkadd(){const o=topv();push('add',{to:'it',m:o.m||0,k:o.k||tk()})},
- async chkai(){const o=topv();if(o.aib)return;o.aib=1;draw();try{const no=o.it.filter(e=>e.no),L=aiLines(await nat('ask',{engine:S.me.ai,prompt:ADPT+no.map(e=>e.n+(e.gs?'':' '+e.g+' g')).join('\n')}));if(L.length)o.it=[...o.it.filter(e=>!e.no),...L];o.err=''}catch(e){o.err=err(e)}o.aib=0;if(topv()==o)draw()},
+ chkre(){const o=topv();if(!o.busy&&adImg(o))return adRead(o)},
+ async chkai(){const o=topv();if(o.aib)return;o.aib=1;draw();try{const no=o.it.filter(e=>e.no),L=aiLines((await aiAsk('text',{live:()=>S.stk.includes(o),text:no.map(e=>e.n+(e.gs?'':' '+e.g+' g')).join('\n')})).t);if(L.length)o.it=[...o.it.filter(e=>!e.no||L.length<no.length||!no.includes(e)),...L];o.err=!L.length?'No match found. Tap a food to choose it.':L.length<no.length?'Some foods were not matched. Tap them to choose, or swipe to remove.':''}catch(e){o.err=err(e)}o.aib=0;if(topv()==o)draw()},
  chkok(){const o=topv(),it=o.it.filter(e=>!e.no&&e.g>0);if(!it.length)return;S.stk.pop();if(o.to){let p=topv();if(p?.v=='add')S.stk.pop();if(topv()?.v=='recp')S.stk.pop();const L=itAt();for(const e of it){const{gs,q0,...q}=e;L.push(q)}return draw()}
-  const p=topv(),R=it.map(({gs,q0,us,br,l,no,t,pl,...e})=>({...clone(e),m:o.m,v:Array.from({length:8},(_,i)=>e.v[i]??null)}));ADIMG='';if(p?.v=='add'&&p.rep!=null)return adSwap(p,R);const T=R.map(e=>foodLog(o.k,e).t),kc=sumBy(it,e=>adKc(e.v,e.g));if(p?.v=='add'){p.n=(p.n||0)+it.length;p.kc=(p.kc||0)+kc;p.q='';p.sf=''}hap('success');draw();toast(`Added ${pl(it.length,'food')}, ${nb(kc)} kcal`,()=>{adUnlog(o.k,T);if(p?.v=='add'){p.n-=it.length;p.kc-=kc}})},
+  const p=topv(),R=it.map(({gs,q0,us,br,l,no,t,pl,...e})=>({...clone(e),m:o.m,v:Array.from({length:8},(_,i)=>e.v[i]??null)}));ADPIC.delete(o.im);if(p?.v=='add'&&p.rep!=null)return adSwap(p,R);const T=R.map(e=>foodLog(o.k,e).t),kc=sumBy(it,e=>adKc(e.v,e.g));if(p?.v=='add'){p.n=(p.n||0)+it.length;p.kc=(p.kc||0)+kc;p.q='';p.sf=''}hap('success');draw();toast(`Added ${pl(it.length,'food')}, ${nb(kc)} kcal`,()=>{adUnlog(o.k,T);if(p?.v=='add'){p.n-=it.length;p.kc-=kc}})},
  chksave(){const o=topv();push('mealed',{d:{id:'',n:'',it:o.it.filter(e=>!e.no).map(mlItem)}})},
  chkmenu(_,el){const o=topv();return menu(el,[['Edit saved meal',()=>A.mealopen(o.sav),{ic:'pencil'}],['Delete',()=>{pop();A.mealdel(o.sav)},{x:1}]])}});
 

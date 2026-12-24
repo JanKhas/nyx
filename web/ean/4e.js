@@ -966,7 +966,7 @@
 4250421973070|Fruchtjoguhrt mild Vanille|Lobetaler|87|3.3|12.1|2.9||11.5|2.1|0.1||500
 4250449910606|Süßkartoffelpulver|Vet Concept
 4250451630158|Elfenbeinküste Noir|Ethiquable|598|9.2|32|46|9.5|25|27|0.07||100
-4250507873102|Plotz Delikatess-Sauce Hausfrauenart 125g 1.99€ 1kg 15.92€|
+4250507873102|Plotz Delikatess-Sauce Hausfrauenart|
 4250519604046|Whey protein|GSN|386.7|77|6|5.7|0|3|2|0.5|30|
 4250519653198|ISO Whey Protein - Milk Chocolate|ESN|360|83.3|2.3|0|0|1.7|0|0.88|30|
 4250519699790|Designer protein waffle mix + Milk|ESN|357.8|55.6|26.7|2.2|1.3|2.9|0.89|1.94|45|450
@@ -1384,7 +1384,7 @@
 5060428435278|Convar-7|Convar|475|7.1|67.6|19.4||20.3|8.2|||120
 5060430291534|Power Shake - Chocolate Peanut butter|BOL|80|4.5|5.8|4|1.5|3.4|1.2|0.06|450|450
 5060469989198|100% Gold Standard Whey|Optimum Nutrition|406.2|75|9.7|4.1||3.8|1.6|0.49|32|896
-5060495113550|Huel , banán|Huel|400|29|37|13||1.3|2.4|0.7||
+5060495113550|Huel, banán|Huel|400|29|37|13||1.3|2.4|0.7||
 5060510581838|Five grain oatmeal|Starbucks|75|2.5|8|3.4||0.8|2|||
 5060727121742|Creatine|Hiro.Lab|0|0|0|0|0|0|0|0||
 5060814030926|Calcium, Magnesium & Zinc With Vitamin D|New Leaf
@@ -1582,11 +1582,11 @@
 5993986932302|Muesli cioccolato|PAM|462|8.5|61|19|6|28|5||40|
 5997347543886|Mexicorn Barbeque|Mogyi|430|7.7|71|12||2.2|4.5|||70
 5997513300046|Puffasztott rizs||366|9.6|74.2|2.2|5.6|0.03|0.35|||
-5997603575118|861081 eco 19 cf|
+5997603575118|Eco 19 cf|
 5997788149326|Természetes ásványvíz|Mizse
 5998200569166|Pure milk stracciatellás joghurt||122|3.7|16|4.8||15|2.8|0.32|150|
 5998200750670|Szendvicskrém|Milli|277|2.8|6.1|27||5|21|0.64|20|
-5998400314702|Boci Hořká čokoláda|Boci|525|5.7|50.1|31.4|8|47|19|0||90
+5998400314702|Boci hořká čokoláda|Boci|525|5.7|50.1|31.4|8|47|19|0||90
 5998821503822|Apentax+ Fit||1|0|0.5|0||0|0|||
 5999033882446|Hot dog kifli||271|8.6|49|3.6|3.9|5.9|0.6|3.25|250|
 5999033899598|Prágai sonka|Regnum|73|15.8|1|1.5||0.6|0.5|5.5||
@@ -1629,7 +1629,7 @@
 6937080576078|Pommes Würzsalz|Hanse&Pepper
 6953442900046|Metélőhagyma sertésborda íz|
 6971710910030|Pink Pomelo||39.8|0.25|8|0.25|0.8|6.6||0.01||
-6974613130062|12000272 Oat-ly Oat Drink Enrich|Oatly|64.5|1|7.9|3|1|||0.1|50|
+6974613130062|Oat-ly Oat Drink Enrich|Oatly|64.5|1|7.9|3|1|||0.1|50|
 7030019532110|Heineken 0,5lx6 boks|Hansa borg|39|0|0|0.2|0|0|0|0||3000
 7046260008014|Benylan|
 7083838930766|Lait de coco|Vemondo|169|1.7|1.8|17|1.1|1.1|17|||
@@ -1959,7 +1959,7 @@
 8436549302350|Rosa Pfeffer|Regional
 8436549302862|Muskatnuss|Regional
 8436590431054|Magnesium complex|
-8437011016782|Netto Mein Beerenglück Heidelbeeren 500g 4.49€ 1kg 8.98€|Mein Beerenglück
+8437011016782|Netto Mein Beerenglück Heidelbeeren|Mein Beerenglück
 8437025036110|Salatgurke Bio|Hit Bio
 8445290163790|So juicy mexican|Maggi|308|7.1|62.3|5.1|8.8|20|1.3|1.66||
 8445290743886|Sustainably sources cocoa|Nestlé|553|8.4|51.6|34|3.2|49.9|15.6|0.11||
@@ -1979,9 +1979,9 @@
 8585041900110|Oats|Naturland
 8586000135758|Rama natural|
 8586020106318|Daily Fresh Gyros|Pierre Baguette
-8588000054862|Salvia|
+8588000054862|Šalvia|
 8588005881166|Piškoty veselé kokosové|Shp
-8588007352398|Tekvicovy protein|
+8588007352398|Tekvicový protein|
 8590132024910|Škorica celá|Kotányi
 8594001692750|Pasta z uzeného masa|Hamé
 8594005166158|Oblaten Schoko|Lazenzke

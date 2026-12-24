@@ -2028,7 +2028,7 @@
 8480017325754|Tortellini prosciutto|
 8584002408634|Puding citrónová tráva|Dr. Oetker
 8588000669882|Bryndza ovčia 100%|Slatina
-8588009648314|447078 semienka lesné ovocie|
+8588009648314|Semienka lesné ovocie|
 8590421063354|Vejce z podestylky|Česká Chuť
 85912250|Smetana ke slehani|Kunín
 8594013393850|Šunková klobása|Řezníkův talíř

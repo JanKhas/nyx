@@ -415,7 +415,7 @@
 4001686370681|Starmix|Haribo|325|7.5|75|0||50|0|0|40|
 4001686518137|Maoam|Haribo|394|1|84|6.4|0|60|3.2|0|25|220
 4001724035961|The good baker|Dr. Oetker|234|10|29|7.9||3.5|3.5|0.88||
-4001724042105|Ristorante Mozzarella (|Dr. Oetker|240|10|23|11|2|3.1|3.6|1.57|335|335
+4001724042105|Ristorante Mozzarella|Dr. Oetker|240|10|23|11|2|3.1|3.6|1.57|335|335
 4001726012281|Zimtzucket|Diamant
 4001754073209|Sport 600 Apfel Orange||19|4.4|0|0||0|0|4.4||
 4001956213113|Feinschmecker Salami, Salami||355|24.1|1|28.1||1|11|4.1||
@@ -795,7 +795,7 @@
 4061289002617|Hydration Tabs Pink Grapefruit|Maxi Nutrition|1.6|0|0|0|2|||0.13|500|
 4061445117049|Iced tea||10|0.5|2.5|0.5||2.5|0.1|||
 4061458015097|Hähnchenbrust hauchzart|Gut drei Eichen|112|22|2|2||2|0.8|2.16|25|150
-4061458016377|Schwarzwälder Schinken Aus der Kühlung 2.65€ 200g Packung 1kg 13.25€|Gut drei Eichen|243|26|1|15||1|6.4|5.5|20|200
+4061458016377|Schwarzwälder Schinken Aus der Kühlung|Gut drei Eichen|243|26|1|15||1|6.4|5.5|20|200
 4061458023801|Hähnchen|
 4061458039673|Lachsfilet in Tomaten-Mozzarella-Sauce|Almare|133|13|4.9|6.3||3.9|1|0.76||200
 4061458046329|Caverna|Meine Käsetheke|366|23|0.5|30||0.5|19|1.6||200
@@ -1582,9 +1582,9 @@
 5908455003001|Pinsa Gourmet|33 Fine Foods|232|9.6|41|2.9|1.8|1.1|0.5|1.67|230|
 5909329339769|Biscuits|Nutella
 5940597080441|Organic Kombucha Tea Acerola + Ghimbir|Vigo
-5941065002873|Mléko Napolact ,3.5|Napolact|62|3.2|4.5|3.5||4.5|2.1|0.06||1000
+5941065002873|Mléko Napolact,3.5|Napolact|62|3.2|4.5|3.5||4.5|2.1|0.06||1000
 5941141014905|Biosept Spray|Fares
-5941194003321|098114 Crackers Pizza|Croco|508|8.3|60|25.4|2.6|5.5|18|1.3||150
+5941194003321|Crackers Pizza|Croco|508|8.3|60|25.4|2.6|5.5|18|1.3||150
 5941209014649|Danone Sana|Danone|62|3.5|3.9|3.6||3.9|2.3|0.11||490
 5941238005113|Cașcaval clasic|Hochland|328|23|1|26|0|0.5|17|1.7||450
 5941311022969|Cocoa puffs|Viva
@@ -1978,14 +1978,14 @@
 8480000167033|Remolacha agridulce en rodajas|Hacendado|70|0.7|16|0.5||9.3|0.1|1.2||
 8480000245113|Lomo de salmón|Leroy|223|20|0|16|0|0|2.3|0.1||250
 8480000523129|Pack paté de atún|Hacendado|205|9.8|7.4|15.1||0.7|1.7|2||375
-8586004535417|233154 čaj hladina cukru|
+8586004535417|Čaj hladina cukru|
 8588000097913|Hyza cremwusti pasare|
 8588006510201|Hradčanská šunka|Baron
 8588133731449|Beurre moulé Doux|Pâturage
 8590421058169|Šunka balená|
 8590421084793|Coconut Smooth&Sour Vanilla|Plants
 8592206342777|Opočenský jogurt bílý 3,6%|Bohemilk
-8592206673017|Zahuštěné Plnotučné Mléko|Sladké
+8592206673017|Zahuštěné plnotučné mléko|Sladké
 8594002839161|Schokoriegel|Clever
 8594179770489|Chocolate|
 8594403313017|Budweiser|Budweiser

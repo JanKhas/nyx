@@ -489,7 +489,7 @@
 4008100154544|Sauerkraut mit Speck (mild)|Hengstenberg|36|1.7|1.4|1.9||1.3|0.8|1.6|200|350
 4008137060016|Eistee Pfirsich & Schwarztee|No Sugar|3|0|0|0|0|0|0|0.1||
 4008155022768|Papua Neuguinea 34% Kakao|Hachez|572|7.8|47|39||46|23|0.23||100
-4008211006640|Aldi EIS Mövenpick Maple Walnut 850ml 3.99€ 1l 4.99€|Mövenpick|265|3.4|29|15|1|25|8.5|0.08|51|433
+4008211006640|Aldi EIS Mövenpick Maple Walnut|Mövenpick|265|3.4|29|15|1|25|8.5|0.08|51|433
 4008287943344|Fassbrause|Kombacher Fassbrause|20|0|4.9|0||4.9||||
 4008298013104|Pikantes Schweinefilet in Aspik|Bedford|101|17|2.5|2.5||2|1|2.5||125
 4008366011568|Rahm Gemüse bunte Karotten & Erbsen|Frosta|99|2.5|6.5|6.4|2.8|4.3|4.3|0.93||300
@@ -691,7 +691,7 @@
 4045800718256|Humus 3 Sorten|Marhaba
 4046700005552|Jogi Aprikose|Schwarzwaldmilch
 4047247078320|Pancetta||456|19|0.5|42||0.2|20|2.7||
-4047247149488|GUT BIO Zimt 40g 1.29€!1kg 32.25€|Aldi GUT bio
+4047247149488|GUT BIO Zimt|Aldi GUT bio
 4047247249072|Churros - Natur|Tesoros del Sur|298.6|6.4|39|13||2.8||1.7||290
 4047247349680|Früchte Kick|Rio d'Oro|30|0.5|7|0.5||6.6|0.1|||
 4047777021872|SG Sensitive kurczak ryz|
@@ -1967,7 +1967,7 @@
 8710624257200|Soja|
 8710647952304|Ambition Kokosmelk|Ambition|56|0.5|1.1|5.5||0.8|5.1|0.12||400
 8711000005552|Classic Tischspender Süßstoff|Natreen|28|0|1.2|0||1.2|0|||32
-8711000562864|366040 káva Jacobs Velvet crema|
+8711000562864|Káva Jacobs Velvet crema|
 8711000891568|Jacobs|Jacobs
 8711200423088|Wok Paste Ketjap & Sambal Badjak|Conimex|201|2.7|46|0.6||28||||130
 8711327374256|Vanilla pecan blondie|Ben & Jerry's|265|4|27|16|0|25|8.9|0.37|89|414
@@ -1989,7 +1989,7 @@
 8715700118192|Tomato ketchup|Heinz|44|1.6|5.4|0.1||4.4|0|||
 8715700119472|Specials|De Ruijter|420|8.9|48|20||43|12|0||200
 8717703638448|Konjac-Nudeln|Heuschen & Schrouff|10|0.5|1.2|0.5||0.5|0|||270
-8718226440112|Bio Borůvky|
+8718226440112|Bio borůvky|
 8718226441904|Myrtilles|Fruits Rouges
 8718819820208|Knoblauch Ketchup|Bieshewel Knoflook
 8718868145840|Sriracha||60|1.3|11.1|1.2||5.7|0.3|||

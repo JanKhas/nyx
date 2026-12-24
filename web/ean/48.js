@@ -405,7 +405,7 @@
 4001165011784|Schnapsbär 15%|Krugmann
 4001350302024|Suppenhuhn|
 4001475118920|Spice Gewürzsalz|Bad Reichenhaller
-4001490016072|Aldi alk. Weingetränke Heil Glühwein Weihnachtlich Gewürzt 750ml 1.99 1l 2.65€|
+4001490016072|Aldi alk. Weingetränke Heil Glühwein Weihnachtlich Gewürzt 750ml 1.99|
 4001490018120|Johannisbeerschorle|Heil|28|0.2|6.1|0.1|0.1|6.1|0.1||330|
 4001518113608|Cereola|Griesson|493|6|58|25||30|9|0.31||24
 4001590504776|Sandwich Feige Gouda|Bauer Funken|269|9.5|28|13||9.2||0.98|145|
@@ -1847,7 +1847,7 @@
 8008698008904|Choco balls glutenvrij|Schär|378|8.4|78|2.5|4.9|21|1.6|0.75||250
 8008743045960|Gran festival cioccolatini assortiti|Laica|553|5|56.4|33.6|0|52.1|19|0.19||275
 8008745022792|Pomodoro sechi|Valbona
-8009452222536|Tagliatelle Rustichella [pâtes Haute Qualité] [|Rustichella D'Abruzzo|407|17|73|4.4|3.6|2|2.8|0.01||
+8009452222536|Tagliatelle Rustichella [pâtes Haute Qualité]|Rustichella D'Abruzzo|407|17|73|4.4|3.6|2|2.8|0.01||
 8010717000264|Pesto|
 8013862004040|Oliven dunkel|Gustini
 8013999067208|Creme Pistacchio|Agrimontana|570|9|48|39||42|8.4|0.2||
@@ -1949,7 +1949,7 @@
 8480000614216|Porte Fino|Hacendado|156|2.5|24|5|2.5|0.5|0.5|0.08||800
 8480000635976|2 pizzas tomate y queso|Hacendado|251|10.8|36|6.4||3.5|3|1.3||570
 8585030352968|Minirolada|Coop SK
-8586009416520|233407 čaj rakytnik|
+8586009416520|Čaj rakytník|
 8586015320392|Exclusive 40%|Karpatské Brandy
 8586022213960|Articular Drink Orange|GymBeam
 8588000013128|Maxi Chrumky Arašidové|Pepe

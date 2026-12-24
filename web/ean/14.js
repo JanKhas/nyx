@@ -723,7 +723,7 @@
 4053736998420|Entenbrust Steak|Food Fox|180|16.6|0.8|12.3|||||230|
 4055500012820|Thymian Honig|Bihophar
 4056233262612|Gaskartusche|Rothenberger
-40563220|Netto Marken-Discount Cornelius Pfälzer Leberwurst 200g 1.49€ 1kg 7.45€|Cornelius|342|13|0.5|32||0.5|12|2||200
+40563220|Netto Marken-Discount Cornelius Pfälzer Leberwurst|Cornelius|342|13|0.5|32||0.5|12|2||200
 4056489030164|BIO classico cafe|Bellarom|1|0.2|0.3|0|19.8|0|0|0||250
 4056489032724|Zitronenöl|
 4056489048596|Chili con carne|Chef Select|111|3.4|13.6|4.6||0.6|0.8|0.84|350|350
@@ -1454,7 +1454,7 @@
 5901657019412|Bloom Smart, Klasa B, CIE 153, papier biurowy|
 5901694398228|Greinplast Greincare Lateksowa - Farba do ścian i sufitów w systemie barwienia|
 5901696000020|Wielkopolski pasztet z drobiem i papryką|Profi|211|8.5|5.6|17||0.9|5.7|1.4|131|131
-5901753001748|Ser Kasztelan Klasyczny (|Sierpc|352|26|1.2|27||0|18|1.38||
+5901753001748|Ser Kasztelan Klasyczny|Sierpc|352|26|1.2|27||0|18|1.38||
 5901799001108|Kiełbasa zwyczajna|Yano|240|12|3|20||0.5|7.2|2.3||500
 5901886030868|Jablko zurawina wsnia||40|0.5|9.9|0.5||9.9|0.1|||
 5901902001940|Makaron ekologiczny 100% durum 2-jajeczny|
@@ -1944,13 +1944,13 @@
 8501110083348|Havanna Club Limited Edition|Havana
 8582000096532|Aftershock 2.0 Premium Tropical|Evolved
 8585000207380|Banán v čokoládě|Dolcezza
-8586009411860|361043 čaj zelený Brusnica|
-8586018957588|Chia Semínka|Mr. Nutly & Friends
+8586009411860|Čaj zelený Brusnica|
+8586018957588|Chia semínka|Mr. Nutly & Friends
 8588007731476|Kimifinne|
 8593803148564|Lahůdka zakysaná smetana na 60% čokoládě|Madeta
 8594003464980|Vaječné špagety|Zátkovy
-8594006260244|Celozrnna psenicna mouka jemna|Predmericka Pekarna
-8594009244180|233400 čaj borovice brusnice|
+8594006260244|Celozrnná pšeničná mouka jemná|Predmericka Pekarna
+8594009244180|Čaj borovice brusnice|
 8594010512148|Patifu - prémiová tofu paštika|Veto Eco
 8594060003092|Peptide Protein|Amix
 8594060005652|Sport Power banana choco|

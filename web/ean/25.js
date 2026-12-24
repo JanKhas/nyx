@@ -1968,12 +1968,12 @@
 8585002443557|Groente Bouillon Voordeelpak|Maggi
 8586000140325|Jogurt biely smotanový|Zvolenská miliekáreň
 8586000987685|Kelt 10° Plz|Kelt
-8586009410085|366023 Popradská Extra Špeciál|
-8586009411877|361044 čaj zelený pomaranč|
-8586010423333|137074 vepy bacon|
+8586009410085|Popradská Extra špeciál|
+8586009411877|Čaj zelený pomaranč|
+8586010423333|Vepy bacon|
 8586017368101|Chlieb Kriváň|Oremus
 8588000032549|Černý porcovaný|Pigi Čaj
-8588006888485|081003 ryža praboiled|
+8588006888485|Ryža praboiled|
 8590311104037|Mega slime apfel|
 8590345420837|100% Apple & Beetroot juice|Billa Ready
 8590421074213|Perla|
@@ -1986,7 +1986,7 @@
 8594057143589|Chilli gemahlen|Pohoda
 8594155023141|Crispins cizrnové palačinky|Extrudo
 8594404011301|Cider Original|Kingswood
-8595072600101|Kypřicí prášek do perniku|Dr. Oetker
+8595072600101|Kypřicí prášek do perníku|Dr. Oetker
 8595178205477|Čaj borůvka a brusinka|
 8595178205989|Dětský čaj ovocný|Apotheke
 8595178210853|Dětský bylinný čaj Heřmánkový|Apotheke

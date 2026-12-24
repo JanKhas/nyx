@@ -528,7 +528,7 @@
 4010534012093|Schweinefleisch|Mehlig & Heller|207|17.6|1.3|14.7||0.4|4.2|2.1||250
 4010534013373|Wurst Opas Weißer|Mehlig & Heller
 4011100001213|Minis|Mars|443|3.9|70.9|15.7||61.9|7.7|0.43||250
-4011424121789|Pak Choi 300g 2.19€!1kg 7.30€|Edeka Gemüse
+4011424121789|Pak Choi|Edeka Gemüse
 4011436005565|Lachsfleisch mit Pfeffer|Berschneider Fleischspezialitäten|112|21|2|2|0|1.5|0.8|4||100
 4011474400445|Glühwein rot|Kessler Zink
 4011700848317|Otto Kern Parfum|
@@ -707,7 +707,7 @@
 4047247274173|Sauerkirsch|Rio d'Oro|40|0.5|9.7|0.5||8.8|0.1|||1000
 4047247297981|Hähnchen Grill- Ofenplatte||196|17|0.5|14||0|3.6|0||800
 4047247548861|Milde Hagebutte|Westminster|3|0|0.8|0|0|0.2|0|0||
-4047247598781|Käse Streukäse Gouda Der Herzhafte gerieben 48% Fett i.Tr. 500g 3.33€ 1kg 6.66€|ALDI Hofburger|353|22|2.3|28||0|19|1.87||1000
+4047247598781|Käse Streukäse Gouda Der Herzhafte gerieben 48% Fett i.Tr.|ALDI Hofburger|353|22|2.3|28||0|19|1.87||1000
 4047247653053|Eistee Premium Wildkirsche|Flirtea|27|0|6.7|0||6.6||0.13|250|1000
 4047247926461|Cherry Vanilla - Energy Drink mit Kirschen-Vanille-Geschmack|Flying Power X-TREME|44|0|10|0|0|10|0|0.21||250
 4047247984829|Siciliano Espresso|Barissimo
@@ -863,7 +863,7 @@
 4061462018237|Tomate Frito|King's Crown|77|1.5|9.5|3.5||6.9|0.3|1||400
 4061462020285|Smoothie|Rio d'Oro|57|1.9|11.4|0.5||11|0.1|0.02|250|250
 4061462020797|Smoothie White #5|Rio d'Oro|82|0.9|11.6|3.2||11|2.9|0.01||250
-4061462118333|Fair&Gut Rind. Rinderhackfleisch 1kg 12,38€|Westfalenland|234|18|0|18|0|0|8.5|0.15||800
+4061462118333|Fair&Gut Rind. Rinderhackfleisch|Westfalenland|234|18|0|18|0|0|8.5|0.15||800
 4061462346941|Pfaumen||200|2.8|49|0.5||26|0.3|||
 4061462501821|Hafer pops||389|12|68|5.6|9.5|15|0.9|0.98||
 4061462802621|Aperitivo Spritz|Aperini
@@ -1998,7 +1998,7 @@
 8445290677693|Sensational Terrine|Garden Gourmet|422|5.9|5.7|41.3|1.8|1.7|15.3|0.79|30|180
 8445290686909|Papilla 8 cereales 0%|Nestlé|399|10|76.4|4.6|6|18.4|0.8|0.25||
 8445290704061|3in1 Original Coffee|Nescafé|33|0.2|5.7|1|0.6|4.3|0.7|||
-8445290835901|368274 káva crema|
+8445290835901|Káva crema|
 8445291968189|Smarties|Nestlé|467|5.4|68.2|18.7|1.9|59.3|11.3|0.12||
 8445292278461|Gnocchi Pfanne Tomate Mozzarella|Maggi|131|4.7|20.9|2.9|1.3|3|1.3|1.08||31
 8445292285629|Chicorée Nature|Ricoré
@@ -2009,7 +2009,7 @@
 8480000341181|Canela|Hacendado|0|0|0|0|25.9||0|0||
 8486620620989|Kanapka troj z kurcz|
 8588007271101|Tuba lískový oříšek|Kolatch
-8588008048061|131451 placky špaldové polomacane|
+8588008048061|Placky špaldové polomacane|
 8588009417149|Just aronia|
 8592206342845|Opočenský jogurt vanilka|Bohemilk
 8594006848701|Mlsni.si Vla vanilka s jahodou|Tatra
@@ -2019,7 +2019,7 @@
 8594192640189|Fruit drink apple|
 8594198372541|Lorbeerblätter|Swagat
 8594205651645|Snuggs Menstruatieondergoed|
-8594404019901|Birell Malina|Birell
+8594404019901|Birell malina|Birell
 8595175255741|Indické kuře tikka masala s basmati rýží|Heli Food Fresh
 85959613|Lesní ovoce|Frisco
 8606015715773|Ovesna kaša malina|Dr. Oetker|385|13|61.7|8|7.5|18.3|2.8|0|60|

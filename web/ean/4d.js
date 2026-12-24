@@ -66,7 +66,7 @@
 0070847034957|Energy Ultra|Monster|6|0|2|0||0|0|0.19||
 0073366117453|Mirin|Masamune
 0074570939213|Chocolate cookie topped with vanilla ice cream, dipped in luscious dark|Häagen-Dazs|380|3.8|38|22.8|2.5|26.6|15.2|0.3|79|
-0074928000077|Sno-Seal Das Original Bienenwachs Pflegemittel 100g 5,95€ 1kg 59,50€|
+0074928000077|Sno-Seal Das Original Bienenwachs Pflegemittel|
 0075925307213|Crema Mexicana|Old El Paso|200|3.3|6.7|20|0|3.3|13.3|0.88||396.9
 0076580192589|Quadratini double choc|A. Loacker Konfekt|517.2|6.9|62.1|27.6||27.6|20.7|0.39||250
 0076808009293|Lasagne|Barilla
@@ -968,7 +968,7 @@
 4260144637005|Frankeneier aus Bodenhaltung|Hofmann
 4260158880589|Traumsand|Florida Eis|228|5.5|31|9.2|0.5|26|0.5|0.2||
 4260165694797|Hähnchen-Gewürzsalz|Hermann Gewürze
-4260165695053|Harissa (Tunesien) 100g 3.99€ 1kg 39.90€|Herrmann Gewürze Premium Qualität
+4260165695053|Harissa (Tunesien)|Herrmann Gewürze Premium Qualität
 4260168540749|Tomatensoße extra|Leis
 4260171021389|Lemon-Joghurt|Shake
 4260171022669|Zimtstern|Precon
@@ -1907,7 +1907,7 @@
 8585027931725|Fantazia|
 8586019509069|Salám mix|Mecom
 8586028128589|Tagatose|GymBeam
-8588000276301|081049 ryža guľatá CBA|
+8588000276301|Ryža guľatá CBA|
 8588006485325|Arthro Complex|GymBeam
 8592459001933|Kokos strouhaný|IBK Trade
 8593837255757|Fenykl celý|Vitana

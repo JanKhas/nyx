@@ -723,7 +723,7 @@
 4061458029179|Heringsfilet in Senf-Dijon-Creme|Almare Seafood|229|14.5|2.9|17.9||2.9|3|0|200|200
 4061458033275|Merlot 0,5 Liter trocken|
 4061458064507|Waffelblätter Zartbitter|Choco Bistro|541|6.8|52.3|32.7||35.2|19.7|0.05|3.6|200
-4061458085755|Schoko-Rosinen 200g 1.69€ 1kg 8.45€|ALDI Château|467|4.9|66|20||61|12|0.1||200
+4061458085755|Schoko-Rosinen|ALDI Château|467|4.9|66|20||61|12|0.1||200
 4061458132091|Weihnachtskugel mit Cookies|
 4061458134651|Baumstamm Edelnougat & Edelmarzipan|Wintertraum|528|6.3|57|30||54|12|0.09||100
 4061458141819|Fresh & Free Active Air|Fresh & Free|155|0.08|65|0|0|0|0|0||79
@@ -1494,7 +1494,7 @@
 6971754733435|Konjac Cold Noodles (Sesame Flavor)|Mana|115|0.9|6.7|9.5|4.4|||2.8|90|
 6972343071099|Scharfes Hotpot Gewürz mit Rattan Geschmack|
 6973069775483|Einmalhandschuhe L|
-6974613136507|12001251 Oat-ly Oat Drink High Fiber|Oatly
+6974613136507|Oat-ly Oat Drink High Fiber|Oatly
 7061318157179|Stremellachs||325|10|5.8|29||5.2|3|2.1||150
 7066307878523|Bio Maisstangen|
 7290114314619|20 Protein Pineapple|Müller|99|10|10|1.6|9.8|9.8||0.1|200|
@@ -1836,14 +1836,14 @@
 8480000640123|Helados de naranja|Hacendado|89|0|22|0||20|0|0.02|77|750
 8481583265147|Mango & cream|Häagen-Dazs
 85373563|HiPRO Saveur Coco|Danone|58|9.6|3.6|0.4||3.3|0.4|0.09|160|
-8586000923515|401028 borievky|
+8586000923515|Borievky|
 8586001762939|Birelláda cola|Birell
-8586009415547|361089 čaj na hrdlo|
+8586009415547|Čaj na hrdlo|
 8586022212475|Himalayan Salt|GymBeam
 8586022215803|FuePump|GymBeam
 8588000036219|Kokosová zmes|Tatry Line
-8588000105595|409036 bobkový list|
-8588000993147|361035 čaj žihľava|
+8588000105595|Bobkový list|
+8588000993147|Čaj žihľava|
 8588004918139|Balila Milk cream|
 8590421047675|Turistky čokoládové|Mokate
 8590421048443|Meruňkový výběrový džem|Nature's Promise
@@ -1853,7 +1853,7 @@
 85924475|Žervé z Poděbrad s paprikou|Milko
 8592620000635|Konopné mazanie hrejivé|H&C
 8593845001339|Zlatý olej|Glencore Agriculture
-8594001020539|Pomeranc|
+8594001020539|Pomeranč|
 8594002153083|Těstoviny vřetena bezvaječná|Premium
 8594002310011|Müsli bar apple and grape juicy|Fit
 8594002834043|Colombia káva zrnková|Marila

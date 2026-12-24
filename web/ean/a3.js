@@ -588,7 +588,7 @@
 4027685008035|Leberwurst|Viereochener
 4027900311971|Majoran|
 4027900592035|Dillspitzen|Fuchs
-40279459|Edeka Gewürze Fuchs Cayennepfeffer 60g 4.19€ 1kg 69.83€|Fuchs
+40279459|Edeka Gewürze Fuchs Cayennepfeffer|Fuchs
 4028042308515|Kesselgulasch|Schwarzbach Feinkost
 4028996690339|Bourbon Barrel Doppelbock|Vulkan
 4029401132451|Frischkäse Jalapenos|Teka
@@ -1524,7 +1524,7 @@
 6921211115939|Crazy dips|Chupa Chups
 6921211120803|Soft Drink Flavour Mix|Mentos|407.4|0.74|97|4.4||||0.12||
 6935768924067|Öt ízű orchideabab|
-6942032700067|16000015 broth flavor hot pot seasoning|Lian Hua
+6942032700067|Broth flavor hot pot seasoning|Lian Hua
 6953179900579|Chinesische Nudeln|Red duck
 6954427513251|Süße Bohnen|AsiaLaden
 69576355|Apple Jacks|Kellogg's|384.6|5.1|87.2|3.8||33.3|1.3|1.35||
@@ -1869,11 +1869,11 @@
 8480012037027|Crema cacahuete 100%|Eliges|619|27|15|49||4.7|7.9|0.05||
 8480017157027|Hogaza de centeno|Día|309|10.5|49.8|5.9|7.8|4.7|1.9|1.35||
 8480017284259|Bebida de soja calcio|Dia Retail España S.a.u|37|3.5|1.2|2||0.8|0.4|0.13||
-8584002020003|Rýžová kaše Čokoláda Jemná|Dr. Oetker
+8584002020003|Rýžová kaše čokoláda jemná|Dr. Oetker
 8585000210083|Yami čierno ríbezlovo-jahodová|Figaro
 8585002442659|Bouillon Kub Thai|Maggi
-8586009411747|366108 káva colombia|
-8586009412003|233107 čaj malina černice|
+8586009411747|Káva colombia|
+8586009412003|Čaj malina černice|
 8586014353827|Timijan, sušeni|World of Spices
 8588008293539|Mozzarella|
 8590047900835|Vejce Volný Chov 6ks -u|
@@ -1883,8 +1883,8 @@
 8593807056803|Pierot jahoda|Olma
 8594005164963|Lázeňská dvojčátka á la Harlekýn|CLIP Luhačovice
 8594020820387|Drůbeží junior|
-8594053490083|Bakalar pale lager|
-8594062562467|Dolce Čokoládová pěna|Mlékárna Kunín
+8594053490083|Bakalár pale lager|
+8594062562467|Dolce čokoládová pěna|Mlékárna Kunín
 8594071254179|Riz basmati complet|Carrefour BIO
 8594159082403|Baby Diaper Dada Pure, Newborn|
 8594178790051|Pragerova limonáda šípek|F.h. Prager

@@ -1458,7 +1458,7 @@
 5607780041497|Clear whey isolate|Prozis|366.7|80|10|0|0|0|0|0.08|30|
 5694230555161|Fig jam|Good Good
 5701211011865|Marmelade med jordbær|Den Gamle Fabrik|200|0.5|48|0||47|0|0.03||600
-5701211012633|Boysenbær marmelade 380g 5,79€ pro 1kg 15,24€|Den Gamle Fabrik|213|0|51.3|0|0|50.7|0|0|15|
+5701211012633|Boysenbær marmelade|Den Gamle Fabrik|213|0|51.3|0|0|50.7|0|0|15|
 5702008260633|Greenshell Mussels|Nordic Seafood|123|19|4.3|3.2||0.8|0.9|1.38||
 5711953036569|Brie Cheese|Real Farmers
 5712872541721|Bulgur|Rice Market
@@ -1976,21 +1976,21 @@
 8480010202649|Tostadas crujientes centeno & sesamo|Eroski|382|13|58|7.6|21.8|2.7|1.1|1.1||250
 8586001763097|Ledový čaj s příchutí broskve|Birell
 8586008306969|Zeleninová směs s kukuřicí|Dle Gusta
-8586009418265|233007 čaj čerešňa|
-8588000013081|137244 Pepe chrumky arašidovė|
+8586009418265|Čaj čerešňa|
+8588000013081|Pepe chrumky arašídové|
 8588001585945|Torta vanilková|Radoma
 8588002218521|Spotten|Sokra
 8588009572121|Protein Nut Flavour|Maxsport
 8588009774617|Prírodná šťava jablko, mrkva, marhuľa|Bovina
 8592084419097|Šípkový nápoj s borůvkami|Sunar
-8594004170521|Bylinný čaj Heřmánek|Jemča
+8594004170521|Bylinný čaj heřmánek|Jemča
 8594005024281|Republica mojito|Božkov
 8594071650841|Eclairs|Marlenka
 8594403709209|Budvar 10° Plz|Budvar
 8595022762521|Linecké rohlíčky s višňovou náplní|Klasa
-8595072634649|387010 Smetafix|
+8595072634649|Smetafix|
 8595190707225|Holandský salát|Gastro
-8595606212121|098673 Pom-Bär smotana cibuľa|
+8595606212121|Pom-Bär smotana cibuľa|
 8595643813657|Tomatenmark|Kitchin
 8595646203417|Baby pyré + rýžová krupice|Kubík
 8595674661401|Himalájská sůl|Bonjam

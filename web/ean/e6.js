@@ -208,7 +208,7 @@
 27280102|Safran fein gemahlen|
 27947494|Grana padano||398|33|0|29|0|0|18|1.5||
 28308966|Natives Olivenöl extra|Mitakos
-29051366|Rote Zwiebeln verpackt 500g 0.66€ 1kg 1.32€|ALDI Gemüse
+29051366|Rote Zwiebeln verpackt|ALDI Gemüse
 29052134|Gemüsezwiebeln unverpackt pro kg|ALDI Gemüse
 29053414|Weiße Bohnen|Golden Farm|337|26|49|1.4|22|1.2|0.3|0.01||500
 29073382|Skimmed Long Life Milk|Goldähren|33|3.5|4.5|0.1|0|4.5|0.1|0.1|200|750
@@ -868,7 +868,7 @@
 4066447233766|Reinigungsmilch|Balea Dm
 4066447379174|Hand lotion|Balea Dm
 4066447383270|Grillsenf|dmBio
-4066580140006|Rouleaux printaniers  Chine|Soto|168.2|4.4|20|5.7|2.1|3.3|0.73||110|
+4066580140006|Rouleaux printaniers Chine|Soto|168.2|4.4|20|5.7|2.1|3.3|0.73||110|
 4066600642022|Weißbier-zitrone Alkoholfrei|Paulaner
 4067517005030|Pfirsich Joghurt|Landliebe|95|2.9|13|3.1||12|2.1|0.11|150|
 40677606|Jägermeister|Jägermeister
@@ -1904,12 +1904,12 @@
 8586019508710|Miniberner mix|Mecom
 8588007570662|Pro Amino|GymBeam
 8594001248742|Bibi vanilková|Bohušovická mlékárna
-8594001249510|Bobík Smetanový krém termizovaný, čoko vanilka|Bohušovická mlékárna
+8594001249510|Bobík smetanový krém termizovaný, čoko vanilka|Bohušovická mlékárna
 8594002114022|Omáčka švestka chilli|Záruba Food
 8594009164006|Chléb vícezrnný|Labeta
 8594009212646|Zimt|
 8594033404390|Termix s vanilkovou příchutí|Boni
-8594038911718|Pernik s ovocnou náplní|
+8594038911718|Perník s ovocnou náplní|
 8594181012454|Panna Cotta with cream & vanilla flavour|Keto Diet Original
 8594196522214|BIO čerstvé plnotučné mléko z Bělečka|Bělečko
 8594218000102|Brotchips Meersalz|

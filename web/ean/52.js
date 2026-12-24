@@ -564,7 +564,7 @@
 4022813381714|Simple Pops Tomate|Campofrio Food
 4022834110034|Eier|Beelitzer Frischei
 4024297012306|Salz|Naturata
-4024398410322|Carters Root Beer 330-ml-Dose 1 Liter 3.00 €) zzgl. 0.25 € Pfand|Carters Root Bee|36|0|9|0||9|0|0||330
+4024398410322|Carters Root Beer 330-ml-Dose 1 Liter|Carters Root Bee|36|0|9|0||9|0|0||330
 4024698483026|Frühlinks-Kartoffelsalat|Golßener|130|1.6|16|6.8||4.4|0.6|1||700
 4024776007250|MSC Fischpfanne Sylter Art|Frosta
 4024807113042|Grützwurst|Original Pommernland|152|11.2|4|9.7||1|4.2|1||400
@@ -640,7 +640,7 @@
 4047046006098|Kaffeepads Caffè Pads|Senseo|36|0.8|4.7|1.5||3.6|1.5|0.09||92
 4047247042642|Aqua Sparklung Zitrone||8.5|0.5|0.5|0.5||0.5|0.1|0.01|250|
 4047247339858|Eistee Pfirsich|Westminster|26|0.5|6.3|0.5||6.2|0.1|||
-4047247421522|Pute Frische Puten-Ministeaks 400g 3.29€ 1kg 8.23€|Aldi Meine Metzgerei|110|23|0|2|0|0|0.8|0.2||400
+4047247421522|Pute Frische Puten-Ministeaks|Aldi Meine Metzgerei|110|23|0|2|0|0|0.8|0.2||400
 4047247489362|Gourmet Lebkuchen Klassiker|Gourmet Finest Cuisine|417|7.3|60.8|14.9|4.7|38.6|7|0.38||175
 4047247997522|Winterland|Westminster
 4047777211730|Real nature kaczka ryba|
@@ -756,7 +756,7 @@
 4061458079570|Dosenbrot Vollkorn|Goldähren|186|5|33|1.6||3.9|0.3|1.3||500
 4061458106962|Zwiebelmettwurst pikant|Gut drei Eichen|280|15|1|24||1|9.6|2.5||120
 4061458185042|Herzchen mix|Back Family
-4061458212946|Mini-Brotchips - Meersalz 250g 1.79€ 1kg 7.19€|Sun Snacks|451|14|64|15|0|7|2|1.5||250
+4061458212946|Mini-Brotchips - Meersalz|Sun Snacks|451|14|64|15|0|7|2|1.5||250
 4061458283090|Debreziner|Böklunder|245|13|1|21|0|1|8.4|2||665
 4061458284370|Kasländer - Würzig|Bonifaz Kohler|364|25|0.5|29||0.5|19|0.8|25|175
 4061459146066|Käsecreme|Milfana|253|12|4|21||||||200
@@ -1661,7 +1661,7 @@
 7613033635410|Nestle Lait Concentré Sucré lait demi écrémé 6 sticks de|Le lait concentre sucre
 7613034044242|Groeimelk 3+ brik|Nestlé|61|2.1|6.6|2.9||6.6|0.7|0.07||1000
 7613035184466|Dark Chocolate With A Smooth Mint Filling Straws, Dark Chocolate With A Smooth|Nestlé|527|5.2|55.2|30.7|4.7|53.6|20.5|0.73|100|100
-7613035491922|Nestle Original Wagner BIG City Pizza Hawaii 435g 1.99€ 1kg 4.57€|Original Wagner|214|9|29.7|6.2|1.9|5.1|2.1|0.98|435|435
+7613035491922|Nestle Original Wagner BIG City Pizza Hawaii|Original Wagner|214|9|29.7|6.2|1.9|5.1|2.1|0.98|435|435
 7613035642706|Min Grøt God Natt Fullkorn 8mnd 480g Nestle|Nestle norge
 7613036275538|Fitness granola|Nestlé|410|8.9|68.7|9.6|6.4|22.9|1.8|0.2||440
 7613036345170|Thai Dip|Thomy|644|0.7|2.8|70||0|0|0||185
@@ -1951,8 +1951,8 @@
 85725522|Nutri grain|Kellogg's
 8580231286098|Pasta de rocoto La latina|
 8584681938002|Crisp ice cream|Snickers
-8586009413970|233120 čaj mandarinka Brusnica|
-8586011413074|401369 cesnak granulovany|
+8586009413970|Čaj mandarinka Brusnica|
+8586011413074|Cesnak granulovaný|
 8588006418002|Pineapple Fruit bar|Raw me
 8588006998610|PR: Super 50 Removable core - Popieriniai rankšluosčiai - Europapier|
 8590421023570|Hořické trubičky s náplní čokoládovou|Albert

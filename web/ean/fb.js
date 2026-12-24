@@ -1674,7 +1674,7 @@
 7640150491131|Mate Ginger|ElToni
 7640156350715|Grill sauce|
 7640171350011|Nudeln grüne Bohnen|Edamame|350|43|20|6.4|19|7.7|1.1|0.01||200
-76408571|Pfirsich(|Granini|49|0.5|11.2|0.5||11.1|0.1|0||200
+76408571|Pfirsich|Granini|49|0.5|11.2|0.5||11.1|0.1|0||200
 7649989655035|Tree Gum Cinnamon||178|0.5|71|0.5|3.1|0.1|0.1|||
 7649997814011|Hochwacht Bohnenkaffee|Röstbar
 7680686220027|Dafalgan direkt 500|
@@ -1877,7 +1877,7 @@
 8480000222459|Patatas fritas clásicas|Hacendado|558|6.7|52|35|0|0.5|3.2|1||300
 8480010204667|Bebida de Soja|Eroski|33|3.2|1.1|1.7|0.3|0.5|0.3|0.1|250|1000
 8500683303419|Tomatensaus||40|1.8|7.2|0.1||||||500
-8584002008315|383020 zlatý klas bez lepku|
+8584002008315|Zlatý klas bez lepku|
 8584123147771|Tork DinnerNap 2P 8F King Ludwig 150/12|
 8586011331323|Lesní malina|Rajec
 8588001691387|Vajcia podstielkové M-L|Ovogal

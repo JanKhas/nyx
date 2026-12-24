@@ -1838,7 +1838,7 @@
 8000380194261|Tortina original|Loacker|552|10|48|35||41|20|0.27||190
 8000380218325|Minis Mix|Loacker|517|8.3|58|27||27|22|0.38|10|
 8000380220373|Classic Erdbeere|Loacker
-8000500010709|17000113 Ferrero roche T3|Ferrero|605.3|7.9|47.4|42.1|2.6|39.5|13.2|0.16|38|37.5
+8000500010709|Ferrero roche T3|Ferrero|605.3|7.9|47.4|42.1|2.6|39.5|13.2|0.16|38|37.5
 8000500254165|Tik tak fraise|Tic Tac|384.6|0|94.8|0.6||91.3|0.6|||
 8000500282069|Surprise x6 oeufs|Kinder|552|8.1|52.3|34.2|0|52.1|22.6|0.32|20|120
 8000500379349|Tic Tac Fresh + goût menthe polaire avec cristaux fraicheur|Tic Tac|242|0.1|95.3|0.5||0.2|0.5|||41
@@ -1914,7 +1914,7 @@
 8009004100053|Fusilli Complets|Alce nero|349|12|66|2.1|7.7|3.2|0.4|0||500
 8009076000213|Menabrea|Menabrea
 8009140021205|Artischoken|Zuccato
-8009452227029|Spaghettini Rustichella [pâtes Haute Qualité] [|Rustichella D'Abruzzo|352|13.5|71|1.5|3|4|0.3|||500
+8009452227029|Spaghettini Rustichella [pâtes Haute Qualité]|Rustichella D'Abruzzo|352|13.5|71|1.5|3|4|0.3|||500
 8009550007509|Farina di grano tenero|Il Molino Chiavazza|339|9.5|72.5|0.8||1|0.2|0||
 8009750930133|Crema nocciole|Econoce|703|16|8.5|66||4.1|5.7|0||
 8009750931925|Crema arachidi|EuroCompany|601|28|17|46|3.4|4.9|8.6|0.01||

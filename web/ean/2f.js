@@ -1901,24 +1901,24 @@
 8480000399663|Salmorejo fresco|Hacendado|134|1.5|9.5|10||2.1|1.4|0.95|330|330
 8480012035887|Vanillezucker|Im Glas
 8585002441263|Bouillon BIO Volaille Dégraissé|Maggi
-8585037770543|Ovocný čaj aromatizovaný Skořice-jablko|Oxalis
+8585037770543|Ovocný čaj aromatizovaný skořice-jablko|Oxalis
 8586000055087|Essig 20%|
 8586000514607|Lahůdka višeň|Boni
-8586009412911|366124 káva extra špeciál|
-8586014352943|401395 grilovana zelenina|
+8586009412911|Káva extra špeciál|
+8586014352943|Grilovaná zelenina|
 8588002084911|Pleuran|
 8588003852335|Galastop 50 ug/ml|
 8588004691247|Aliejus natur|Naturalisimo
 8590077701679|Buchtičky tvarohové|Karlova Koruna
 8590345412399|Brazil nuts|Nice Bites
-8592084413743|Do ručičky 100% ovoce Jablko|Sunar
+8592084413743|Do ručičky 100% ovoce jablko|Sunar
 8593837259823|Grilovací koření na steak|Vitana
 8594001029679|Mattoni|
 8594005166639|Lázeňské trojhránky s višněmi v náplni s příchutí čokoládovou|CLIP Luhačovice
 8594009138991|Balkánský sýr|Ranko
 8594010890031|Hořčice plnotučná|Penny
 8594014865967|De-Nuts mandle v hořké čokoládě|Nutrend
-8594014867503|EAA Mega Strong Powder Ananas a hruška|Nutrend
+8594014867503|EAA Mega Strong Powder ananas a hruška|Nutrend
 8594060004143|Glutamine + BCAA|
 8594069933871|Cytosan inovum|
 8594073179951|Flapjack Gluten Free - švestka+lískový ořech|Nutrend
@@ -1927,7 +1927,7 @@
 8595019629103|Mámení|Sladká Tečka
 8595116523823|Ibalgin gel|
 8595139711023|Sladký kečup|Hruška
-8595178205231|Dětský ovocný čaj Jahodový|Apotheke
+8595178205231|Dětský ovocný čaj jahodový|Apotheke
 8606018616879|Vanilla & Chocolate Ice Cream|Milka|255|3.4|29|14|0.5|19|11|0|94|
 8681506264367|Kurkuma|Baladna
 8690146160175|Wacky Sticks Fizzy Crazy Raspberry|Bebeto|389|1.2|88|3.6||57|2.1|||

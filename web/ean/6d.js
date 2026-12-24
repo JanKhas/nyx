@@ -565,7 +565,7 @@
 4018905504109|Rotwein|Ca Ernesto
 4018905526125|Speisequark 40%|aro
 4019313006445|Diet Orange|Deit|3|0|0.5|0||0.5|0|0||
-4019339306093|Couscous-Pearl - 2,38€/23.8|Davert|348|11|70|2||2.5|0.3|||200
+4019339306093|Couscous-Pearl -|Davert|348|11|70|2||2.5|0.3|||200
 4019339308141|2 Minuten Polenta|Davert|349|7.6|75|1.3|4.5|1.1|0.2|0.01||500
 4019353052013|Rotwein|Roter Bur Glottertäler Winzer
 4019474615661|Schwein||107|20|0|3|0|0|0.7|||1000
@@ -1916,13 +1916,13 @@
 8585002471789|6 cuburi legume|Maggi
 8585030350957|Olaj|
 85852525|Creme de marron|Lidl|254|1.2|53.7|3.1||31.7|0.8|||
-8586000920941|401265 Biele korenie|
+8586000920941|Biele korenie|
 8586007291501|Mitická perlivá|
-8586009412973|233279 čaj urológia|
-8586014355821|401185 ligurcek|
+8586009412973|Čaj urológia|
+8586014355821|Ligurcek|
 8586018184045|Bru|
-8588000054381|233079 čaj mäta|
-8588000061037|233152 čaj žalúdočnú|
+8588000054381|Čaj mäta|
+8588000061037|Čaj žalúdočnú|
 8590421048429|Pure Juicy Hrozno Pomerancˇ|Albert
 8590421053805|Salát s uzeným lososem kapary a olivami|Jihočeská zelenina
 8590421081709|Mix pro asijskou kuchyni|Albertova Tržnice

@@ -1641,7 +1641,7 @@
 6774447200593|Conopida|Farm Freeze
 6932066999889|Gefriergetrocknete Erdbeere in knuspriger Waffelhülle mit Rosenblütengeschmack|
 6935133804369|Walnut Moon Cake|October Fifth|415|6.7|60.6|16.2||35.4|2.6|||
-6942032700753|16000015 Hot Pot Sauce - clear soup|
+6942032700753|Hot Pot Sauce - clear soup|
 6959650200145|Black Fungus White Back|Furui|331|6.3|68.8|0||0|0|0.06||100
 6973360696401|Panko Flakes|Beary
 6974018051153|Mushrooms pieces & stems|Acroyali
@@ -2002,7 +2002,7 @@
 8470003112017|Optifast Barrita Cappuccino|Nestlé
 8480000073297|Soja texturizada fina|Hacendado|326|51|20|1.3|15|10|0.2|0.01||250
 8480000602961|Vegetales|Hacendado|193|3.9|28|7||5.9|0.87|1.1||
-8586011411025|402043 rasca drvena|
+8586011411025|Rasca drvena|
 8586020783953|Frankovka modrá rosé vratná plechovka|Matyšák
 8588004312401|Smotana|Fresh
 8588008159057|Space Protein Cocco|
@@ -2010,16 +2010,16 @@
 8590311103825|Zoombeast candies|
 8593085019729|Haselnussoblaten glutenfrei|Kleis
 8593807056209|Pierot borůvka|Olma
-8593837236817|Poctivá Hovězí polévka|Vitana
+8593837236817|Poctivá hovězí polévka|Vitana
 8593870001489|Negra botella|Praga
 8593893792081|Fruit joy|Twix
 8594000780625|Eidam 30% bloček|Jaroměřická mlékárna
 8594001179985|BIO Farmář jogurt borůvka|Hollandia
-8594001406289|Dobrá Voda Malina Neperlivá|Dobrá voda
+8594001406289|Dobrá Voda malina neperlivá|Dobrá voda
 8594003841873|Kofola Citrus|Kofola
 8594004174673|Kräutertee|K-Bio
 8594007292497|Špekové bramborové knedlíky|Agro-Měřín
-8594009922385|Krusovice original|Krušovice
+8594009922385|Krušovice original|Krušovice
 8594199370065|Syrovátkový protein - skořicová rolka|Aktin
 8595227001937|Chléb švédský|Bartoňova pekárna
 8600043040593|Plazma Kocka|Bambi|555.9|7.6|58.8|32.4||41.2|17.1|0.38|34|

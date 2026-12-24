@@ -1264,7 +1264,7 @@
 5000232414809|Corned beef|Princes|222|25|0|13.5|0|0|6.5|1.9||200
 5000237124697|Honey Roast Peanuts|KP|595|27|15|46|7.6|14|7.3|0.75|30|225
 5000281020761|No. Ten|Tanqueray
-5000328014937|Cheese Flavour Potato Snacks Multipack (|Walkers|536|2.5|62.1|30.8|1.2|2.7|2.7|2.14|16|96
+5000328014937|Cheese Flavour Potato Snacks Multipack|Walkers|536|2.5|62.1|30.8|1.2|2.7|2.7|2.14|16|96
 5010034030169|Bowl-Reis Mexikanisch|Ben's Orginials|158|4.7|29|2.3|3|0.7|0.4|0.46|110|1320
 5010338304089|Red Curry Paste|Haugen-Gruppen|264|4.2|11|23|8.3|8.8|19|3.74|50|50
 5010338404697|Light Soy sauce imp||59|1.8|13|0.5|0|12.5|0.1|13||375
@@ -1552,7 +1552,7 @@
 5998200481369|Túró Rudi - Natúr - 0% Hozzáadott Cukor|Mizo|255|8.9|31|15||1.9|12|0.07|30|
 5998200483929|Coffee Selection Cappuccino|Mizo|60|3.2|8.7|1.4||8.5|1||250|
 5998202960473|Rántott brokkoli||168|4|19|7|0|1.7|0.8|0.7||450
-5998710980697|368214 Nescafe|Nescafé
+5998710980697|Nescafe|Nescafé
 5998821511001|Mangó ízű szénsavas üdítőital|Topjoy|32|0|7.9|0|0|7.9|0|0||330
 5999076212569|Protein Gusto - Cheese Soup|BioTechUSA|364|58|12|9.4||5.3|6.3|5.6||
 5999076214617|Mug Cake|BioTechUSA|346|46|27|5.9||5.5|1.6|0.55||315
@@ -1957,13 +1957,13 @@
 8480000336729|Varitas sabor ketchup|Hacendado|444|1.8|73.8|15.6|1.5|4|1.7|3.6||75
 8480000340313|Cacahuete tostado 0% sal añadida|Hacendado|618|24|10|50.4|10.8|6.2|9.9|0||400
 8581637226329|Good Bite|
-8586000220249|472046 melta|
+8586000220249|Melta|
 8586007870041|Ryža guľatozrnná|Bask
-8586009416537|233408 čaj spánok|
-8586014357849|401348 zálievka bylinky|
+8586009416537|Čaj spánok|
+8586014357849|Zálievka bylinky|
 8586014358105|Majorán drvený|aro
 8588002767449|Papriková nátierka|Sojaprodukt
-8588003231321|386004 Zeamyl|
+8588003231321|Zeamyl|
 8590421078617|Čerstvá podestýlková vejce|Albert
 8591199410265|Pappteller|
 8592459009113|Fíky sušené|IBK Trade

@@ -345,11 +345,11 @@
 3905299370780|Shtrudlle|
 4000040045852|Farci poitevin||127|4|5.8|9.3|4|3.7|3.5|||
 4000140705052|Bitter Lemminge|
-4000211000604|Chile Stangen 150g 0,99€ 6,60€/kg|Jahnke
+4000211000604|Chile Stangen|Jahnke
 4000242094108|Rosinenbrötchen|Krakend Vers|237|6.7|47.2|1.8|3.6|24.4|0.7|0.77||360
 4000251008028|Wildlachsfilet Provencale|Paulus|105|17.1|5.8|1.5||0.1|0.3|0.23||600
 4000281321500|Treets Dark Chocolate and Espresso||502|10|49|28||45|10|||
-4000398255132|Oberschwäbische Land-Nudeln Dinkel Band 8mm 500g 1.99€ 1kg 4.98€|Dorfmühle|347|12.4|65.3|2.5|6.7|0.8|0.6|0.01||500
+4000398255132|Oberschwäbische Land-Nudeln Dinkel Band 8mm|Dorfmühle|347|12.4|65.3|2.5|6.7|0.8|0.6|0.01||500
 4000400112156|Teig-Mix - Pfannkuchen|Mondamin|171|5.9|30|3|1.1|5.1|1.2|0.43||198
 4000417652508|Choco cubes chocolate for you|Ritter Sport|556.2|6.5|53.1|34.3||48|17|0.31|8|176
 4000446011932|Brot|
@@ -551,7 +551,7 @@
 4013109014300|Donauwellen|Kathi|339|3.4|31|22||18|11|0.39||490
 4013162026012|Kuschelweich|
 4013182020892|Salted Caramel Erdnuss|Nabio|229|5.1|19|14|3|15|4.6|0.62||175
-4013200552220|Kapern Capotes Vegan Glutenfrei 1,89 €* 60 g Grundpreis 31,50 €* / 1 kg|Ibero|30|2.1|4.2|0.6||0.1|0.3|5.9||60
+4013200552220|Kapern Capotes Vegan Glutenfrei|Ibero|30|2.1|4.2|0.6||0.1|0.3|5.9||60
 4013200880156|Bambussprossen in Streifen|Lien Ying
 4013200880668|Ingwer kandiert|Lien Ying|304|0|76|0||72|0|0.1||100
 4013200881436|Fisch-Sauce Nam Pla|Lien Ying|71|7.1|11|0|0|4.6|0|24.7||200
@@ -1189,7 +1189,7 @@
 4311501791004|Küchenrolle|
 4311504000028|Champions|
 4311532504604|Speisekartoffeln, mehlig kochend|Edeka Regional
-4311532555804|Gemüse Zwiebeln 2kg 1.49€ 1kg 0.65€ 4311532555804|Edeka Gut & Günstig
+4311532555804|Gemüse Zwiebeln|Edeka Gut & Günstig
 4311532682524|Trauben kernlos|Edeka G&G
 4311596020508|Tomaten Ketchup|Papa Joe's|113|1.4|24.8|0.2||||||
 4311596616220|Tomatenmark|Edeka Food
@@ -2041,12 +2041,12 @@
 8480000591388|Lomo de Pavo|Hacendado|215|40|0.7|5.8||0.7|2.8|4.3||100
 8480000609564|Pudding Sabor Caramelo|Mercadona|76.7|10|5.8|1.5||3.6|1|0.1|120|480
 8480010198300|Queso fresco batido Natural|Eroski|46.4|7.5|4|0||4||0.1|500|500
-8586000923676|401096 tzatziky korenie|
+8586000923676|Tzatziky korenie|
 8586004730652|Inulin vlaknina z cakanky|ASP
 8586010860060|Bevit|Vamex
 8586012610588|Kečup sladký|Snico
 8586022215452|FueCarb|GymBeam
-8588000013852|377077 snack tyčinky kečup bazalka|
+8588000013852|Snack tyčinky kečup bazalka|
 8588008631324|Zeler očistený štvrte|
 8590421081372|Fruit jellies Strawberry flavour|Nature's Promise Kids
 8592373022236|Marhule 50+ čerstvé|
@@ -2054,12 +2054,12 @@
 8594002234652|Rizling vlašský|Herbarium Moravicum
 8594004494108|Hrách zelený|Lagris
 8594024740124|Červená cibule|
-8594171275036|Refit Jablko, pomeranč, mrkev, zázvor|Beskyd Fryčovice
+8594171275036|Refit jablko, pomeranč, mrkev, zázvor|Beskyd Fryčovice
 8594176064796|Bio kokosový olej|Nupreme
 8594194360092|Kamenická 12|Pivovar Kamenice
-8595022784028|Kavova Zrna Desert|
+8595022784028|Kávová zrná Desert|
 8595054909468|Granola Piros Gyümölcsökkel|
-8595072633628|Vanilka mleta|
+8595072633628|Vanilka mletá|
 8595231213340|F.h. Prager Original|F.h. Prager
 8595241523484|Wasabi Paste|Asia Time
 8600939345948|Popcorn|Chio|537|7|55|32||53|20|0.26|30|200

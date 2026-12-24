@@ -650,7 +650,7 @@
 4047247034555|Aprikosenkompott|Sweet Valley|31|0.8|5.2|0|1.3|5|0|0.03|310|
 4047247035835|Grapefruit|Sweet Valley
 4047247083195|Nudeln|
-4047247638715|Riodoro Maracuja Nektar 1l 1.49€|ALDI Rio d'Oro
+4047247638715|Riodoro Maracuja Nektar|ALDI Rio d'Oro
 4047247666619|Vegane Steaks Typ Hähnchensteak mit Kräutermarinade|Mein Veggie Tag|238|11|4|19||1.5|1.6|4|80|160
 4047247687355|Chocolate-Marzipan Liqueur|Bastei
 4047291054523|Traumsterne|
@@ -783,7 +783,7 @@
 4061461450427|Maissstange||374|7.3|83|1.2||1.2|0.2|0.01||
 4061461646523|Semolina pudding||136|3.9|16|6.4||10|4.2|0.28|175|
 4061461851835|Himbeeren|Sweet Valley|66|0.5|14|0.5||14|0.1|||410
-4061462010811|Aldi Alpenschmaus Rösti Toast Alpen 400g Schinken-Schmelzkäse 3.59€ je 1kg 8.98€|11er Nahrungsmittel|216|7.1|19|12||0.8|2.9|1.1||400
+4061462010811|Aldi Alpenschmaus Rösti Toast Alpen 400g Schinken-Schmelzkäse|11er Nahrungsmittel|216|7.1|19|12||0.8|2.9|1.1||400
 4061462056123|Vitaminwasser - Himbeer-Granatapfel|Quellbrunn|16|0|4|0||4|0|0|500|500
 4061462210747|Stieleis Classic|Mucci
 4061462483387|T-Shirt Extra Slim Fit, schwarz, 2er-Pack|Up2Fashion
@@ -1870,7 +1870,7 @@
 8585000211387|Banán v čokoládě|Enjoy
 8586000511675|Řecký jogurt borůvka|Zvolenský
 8586001302203|Farmers|Agrofarma
-8586009412027|361067 čaj fenikel|
+8586009412027|Čaj fenikel|
 8586010873275|Tiger cactus|Tiger
 8586021967291|Cashewkerne|
 8586026390971|Protein pasta fusilli|GymBeam
@@ -1879,8 +1879,8 @@
 8590132015291|Koriandr mletý|Kotányi
 8590345414843|Jahodový jogurt|Clever
 8590421074107|Kaffeebohnen|Perla
-8593807056827|Pierot Černá třešeň|Olma
-8593837236923|Zelnacka|
+8593807056827|Pierot černá třešeň|Olma
+8593837236923|Zelňačka|
 8593837256891|Kuře pečené|Vitana
 8594001441723|Absinthe|Absinthe
 8594003973819|MemoPlus|

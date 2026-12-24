@@ -1115,7 +1115,7 @@
 4260698610028|FFP2 Atemschutzmaske (Model JFM02)|JIFA Group
 4260705330796|Bra Tea Grünteegetränk mit Limetten Minzgeschmack||34|0|8.2|0|0|8.2|0|||750
 4260705333612|Passionfruit Mango|Super Pop|7|0.01|0.01|0.01|1.8|0.01|0.01|0.01|330|330
-4260718531180|Kulturheidelbeeren 1kg 8.56€|Edeka. Obst
+4260718531180|Kulturheidelbeeren|Edeka. Obst
 4260723830636|Waffeln|
 4260726721900|Kichererbse|Föhr Genussmanufaktur|90|14.5|2.3|2||2|0.87|1.06||360
 4260730771052|Tee Cherry Chai|Infused Energy
@@ -1164,7 +1164,7 @@
 4311501115244|Choco Crumble|Edeka Herzstücke|264|4.2|26.8|15.4||22.3|9.3|0.19||500
 4311501167724|Süßkartoffel Pommes|Edeka Herzstücke|138|2|20|5||8|0.5|0||
 4311501342572|Cashew Kerne geröstet & gesalzen|Edeka Herzstücke|631|20|21|51|4|7|10|0.7||125
-4311501672556|GUT&Günstig Gnocchi 600g 1.99€ 1kg 3.32€|Edeka Gut & Günstig|150|2.8|31|1||4|0.3|0.7||600
+4311501672556|GUT&Günstig Gnocchi|Edeka Gut & Günstig|150|2.8|31|1||4|0.3|0.7||600
 4311501769836|Veganes Geschnetzeltes|EDEKA (My Veggie)|108|18|1.4|2.2|5.3|0|0.3|1.4||
 4311505000300|Espresso gemahlen|Naturkind
 4311505000812|Naturkind Karotte Pur|Bioland
@@ -1935,7 +1935,7 @@
 8574100912492|Boulghour a l orientale|Knorr|380|13|59|8.6||10|4.7|1.3||
 8584002008940|Puding v prášku s čokoládovou příchutí|Dr. Oetker
 8586005100140|Fat burners L-carnitine|
-8586014071660|233049 čaj zimný sen|
+8586014071660|Čaj zimný sen|
 8586017258860|Tofu pomazánky XXL|Lunter
 8587072702572|Lait entier d'excellence entier|Echiré
 8590132015468|Pepř černý mletý|Kotányi

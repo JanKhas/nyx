@@ -221,7 +221,7 @@
 29034482|Tee|Echter Ostfriesen Schwarz
 29035762|Feinste Baumkuchenspitzen|Feinbäckerei Otten|464|6.3|46.5|26.9||38.9|16.3|0.25|22|150
 29036530|Sesamstangen|Feurich|383|12|66|9.7||1|2.3|3.3|30|250
-29062898|Natur Liebling Pflaumen Ruby Sun 500g 2.59€ 1kg 5.18€|Aldi Obst|51.7|0.66|9.9|0.29|1.5|9.9||0.01||500
+29062898|Natur Liebling Pflaumen Ruby Sun|Aldi Obst|51.7|0.66|9.9|0.29|1.5|9.9||0.01||500
 29064434|Sülzkotelett in aspik||88|13|3|2.4||2.8|1|2.2||110
 29065202|Noord-Hollandse Gouda|Gourmet Finest Cuisine|423|27|0|35|0|0|24|2|30|190
 3011360030450|Mayonnaise classique|Lesieur|658|1|2.7|71||2|5.6|1.3||710
@@ -368,7 +368,7 @@
 4000540002034|Milchzucker|Edelweiss
 4000540002546|Schmelzflocken Dinkel-Hafer Bio|Kölln|352|12|62|4.3|9|1.8|0.5|0||225
 4000540003314|Crunchy Berry Hafer-Müsli|Kölln|446|9|65|15|6.3|19|5.8|0.2||400
-4000540023282|Edeka Müsli Kölln Müsli Schoko Kirsch 500g 2.49€ 1kg 4.98€|Kölln|378|8.7|64|7.8|9.1|16|3|0.1|40|500
+4000540023282|Edeka Müsli Kölln Müsli Schoko Kirsch|Kölln|378|8.7|64|7.8|9.1|16|3|0.1|40|500
 4000582189298|Finesse Putenbrust hauchzart mit Honig|Herta|111|22|1|2|0.5|1|0.6|2.5|20|100
 4000646822130|Sonntags nudels|Rossberg
 4000735231218|Satino by Wepa comfort Kitchen towel - 167040|
@@ -1264,7 +1264,7 @@
 4400050320114|Reines Distelöl|Kundella Feinkost|828|0|0|92||0||0||250
 4601197000178|Hot red pepper paste|Maeil|227|6.4|44|2.8|0|23|0.6|||500
 4601713007858|Prjanik tulskij|
-4605246010866|Tea Keniaj  Gemchugina Nila|
+4605246010866|Tea Keniaj Gemchugina Nila|
 4627145071090|Sefir Karamell|
 4670099001330|Zero Sugar Syrup|0g|16.1|0|4|0||||||
 4710018187506|Fiber Plus|Coca-Cola|3.6|0|1.9|0|1.9|0|0|0.02|330|
@@ -1668,7 +1668,7 @@
 6971486429170|Juice Candy Grape|Deer DaDa|358|6.3|82|0||56||||
 6974613130994|Oatly Banana Milk|Oatly|60|1|10|1.5|0|10||0.15||
 6976811817714|Grüne Bohnen fein|Globus
-7004010072562|Spitzpaprika rot Klasse 1 Marokko Spanien 1.79€ 500-g-Packung 1kg 3.58€|
+7004010072562|Spitzpaprika rot Klasse 1 Marokko Spanien|
 7038010031090|Gudbrandsdalsost|
 7061256237810|Arsbisches Fladenbrot||291|10.3|59.4|1.3|0|0|0.3|1.6||
 7105160331506|Rahm-Sauce Zu Braten|Maggi
@@ -2057,12 +2057,12 @@
 8590311106802|Apa inghetatat|
 8590421080818|Zapečené šunkofleky|Albert
 8592890004722|Vysočina|Řezníkův talíř
-8593837270514|401286 kor. grilovacie|
+8593837270514|Kor. grilovacie|
 8593838985202|Dressing Francúzsky 235ML Hellmann's|
 8594003420658|Dýňové pyré|Sunfood
 8594012742642|KFC macro file Tabasco|
 8594044447218|Konzerva s vepřovým masem|Viva
-8594064472306|Mini Rozárky s Třešňovou Náplní Čajové pečivo|Beresnice
+8594064472306|Mini Rozárky s Třešňovou náplní Čajové pečivo|Beresnice
 8594181603058|Flexain|
 8594209292530|Suhariki wit wasabi flavor|Peanuts
 8595012210162|Srnínský chléb Šumava krájený|Pekárna Srnín

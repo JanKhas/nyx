@@ -1261,7 +1261,7 @@
 4388860275728|Käse Grünländer mild und nussig|Grünländer|364|25|0.5|29||0.5|19|0.8|25|140
 4388860447248|Energydrink Berry mix|Bullit|53|0|13|0|0|13|0|0.04|330|330
 4388860622096|Sofort gelatine|Ja! / Rewe|387|38|58.7|0||2.5|0|0.15||30
-4400050340112|Edeka Kunella FeinkostOriginal Spreewälder Sahne-Meerrettich 100g 1.29€ 1kg|EDEKA Kunella Feinkost|267|2|13|23||12|5|0.8||1000
+4400050340112|Edeka Kunella FeinkostOriginal Spreewälder Sahne-Meerrettich|EDEKA Kunella Feinkost|267|2|13|23||12|5|0.8||1000
 4400191050000|Ketchup|
 4400314574352|Soupe tomates|Prix Garantie|53|1.1|7.1|2.1|0.7|||||
 44228880|Sos chili słodko-pikantny|TaoTao|192|0.3|47.4|0.1||44.7||3.7||175
@@ -1984,21 +1984,21 @@
 8556083355664|Bosvruchten|Freshona|51.2|0.8|9.1|0.2|1.9|8.8|0.12|0.01|250|750
 8577893738256|Marshmallow|JOJO
 8585849710096|Schwepea|
-8586009411600|366102 káva extra špeciál|
-8586011890448|151355 kakaoCBA|
-8586014352400|151005 kakao holandské|
+8586009411600|Káva extra špeciál|
+8586011890448|kakaoCBA|
+8586014352400|Kakao holandské|
 8586015136528|Bagietka bekon strips|
 8590014818576|Hello Viva Orange|Linea Nivnice
 85917712|Becherovka|Becherovka
 8593837256976|Provensálské bylinky|Vitana
 8593837261840|Poctivá majonéza|Vitana
-8594003212048|Choceňské tradiční pomazánkové Šunka|Choceňská mlékárna
+8594003212048|Choceňské tradiční pomazánkové šunka|Choceňská mlékárna
 8594004222992|Pramenitá voda|Nartes
 8594008049168|7up|7UP
 8594009065488|Kaviár černý z kapelínů|Nekton
 8594014864144|Hydro Whey - čokoláda|Nutrend
 8594071276560|Saveurs|Carrefour
-8594193510160|10924 hellstork beat to juice|
+8594193510160|Hellstork beat to juice|
 8594216331024|Kulajda|Cibule Bistro
 8595121890064|Vepřová paštika se zeleným pepřem|Krajanka
 8595231219472|Jupík citrón|

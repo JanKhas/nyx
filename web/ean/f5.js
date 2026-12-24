@@ -2002,17 +2002,17 @@
 8501110083317|Havanna Rum|Havanna Club
 8584444014325|Eidam slices|Clever
 8585002520821|Crème zum Kochen|Alpenland
-8586000920309|401317 cesnak sušený|
+8586000920309|Cesnak sušený|
 8586011132661|Feferonovy Krem|ADY
 8586015136245|Cezar|Tomcio Paluch
-8588002328053|Celo Ražný chlieb|Mravec a synovia
+8588002328053|Celo ražný chlieb|Mravec a synovia
 8588003769589|3-omega Premium Extra|Generica
 8588005602037|Alla|
 8590068553461|Major Extra|
 8590421017845|Pardubice|Albert Bartlett
 8590421621493|Polotučné trvanlivé mléko|AH Basic
-8593807056117|Pierot Hruška|Olma
-8594001741045|Zeli Bile|Znojmia
+8593807056117|Pierot hruška|Olma
+8594001741045|Zelí bílé|Znojmia
 8594004855541|Caniverm tbl|
 8594006961141|Fruit CANoY|
 8594009922293|Böhmisches Schwarzbier|Krušovice

@@ -217,7 +217,7 @@
 28355427|Senf Scharf|
 29008483|Raps Bratöl||819|0|0|91||0|6.1|0||
 29020003|Senfsoße Aprikose|
-29020515|Aldi Zart! Salat Pflücksalat 125g 0.99€ 1kg 7.92€|ALDI Zart! Salat
+29020515|Aldi Zart! Salat Pflücksalat|ALDI Zart! Salat
 29036899|Mandelblättchen|
 29040995|Zarbitter Schokolade mit gerösteten und gesalzenen Mandelstückchen|Scholetta|549.8|7.7|41.1|39.4||37|19.5|1.05|8.8|70
 29041251|3-Fruchtcocktail|Sweet Valley|66|0.5|15.2|0.5||14.3|0.1|||480
@@ -637,7 +637,7 @@
 4047247571043|Mini-Kabanossi, Scharf|Landbeck|379|24|1|31||1|12.4|3.75|125|250
 4047247588195|Ofenbackfisch, knuspriger Backteig|Golden Seafood|163|11.3|17.4|5.2||1.6|0.6|0.98||240
 4047247620963|Hähnchenoberkeulen Steaks|
-4047247989091|Aldi SUN Snacks Crunchy Pretzels Cheddar Cheese 125g Beutel 1kg 7.92€|Sun Snacks|509|9.4|61|25|2.6|5.3|2.6|1.75||125
+4047247989091|Aldi SUN Snacks Crunchy Pretzels Cheddar Cheese 125g Beutel|Sun Snacks|509|9.4|61|25|2.6|5.3|2.6|1.75||125
 4047247997539|Winterland Zimt Pflaume Tee|Westminster|2|0|0.6|0|0|0|0|0||
 4047777011811|Real nature oryginal kurczak kaczka senior|
 4047777186915|Fun snack|
@@ -1446,7 +1446,7 @@
 5900972001379|Warzywa Do Piekarnika|Frosta|51|1.3|8.6|0.8||3.1|0.1|0.57||
 5901028916067|Junge Erbsen|Pinguini
 5901042003811|Port salut ser dojrzewający|Arla|340|25|0.1|26||0.1|17|1.6|18|
-5901086000739|233330 Fruit Kiss|Teekanne
+5901086000739|Fruit Kiss|Teekanne
 5901135013475|Kolendra|Prymat
 5901248001123|Ketchup pikantny|Włocławek|106|1.7|23|0.5||23|0.1|1.6||970
 5901359154787|Piwo bezalkoholowe fit|
@@ -1929,18 +1929,18 @@
 8585002444387|Kanapuljong|Maggi
 8585002446947|Bouillon KUB volaille|Maggi
 8585002451811|Velouté d'Asperges Maggi - Boîte de 700g pour 7 L soit 35 assiettes|Maggi
-8586009415011|233264 čaj žalúdok|
-8586009415523|233228 čaj šípka|
-8586011415139|402045 rasca celá|
-8586022086243|401706 korenie zemiaky pečené|
+8586009415011|Čaj žalúdok|
+8586009415523|Čaj šípka|
+8586011415139|Rasca celá|
+8586022086243|Korenie zemiaky pečené|
 8588006998627|PR: Super 100 Removable core - Popieriniai rankšluosčiai - Europapier|
 8590047999075|Pohodová vejce z podestýlkového chovu|
 8590079004259|Peperoni|Efko
-8590421605219|Albert Smetanovy|Albert
-8593875510115|Litovel premium svetly ležak|
+8590421605219|Albert smetanový|Albert
+8593875510115|Litovel premium světlý ležák|
 8594001020515|Přírodní|Mattoni
 8594001041251|Zelenina pod svíčkovou|Nowaco
-8594008359267|Piškotík Čokoláda|Pribináček
+8594008359267|Piškotík čokoláda|Pribináček
 8594009626467|Müllerův dětský čaj_jitrocel, mateřídouška|
 8594011301475|Víno|Nevim
 8594033199715|Crema Delicado 100% Arabica káva zrno|Marila
@@ -1972,7 +1972,7 @@
 8710466269027|Amandelspijs|Dr. Oetker|450|8|50|24||46|2.5|0.07||300
 8710532471651|American Style Peanut Butter - Crunchy|Nuts About Nature|602|24.9|15.2|47.2|8.4|9.5|8.5|0.72|15|350
 8711000372067|Café Latte 3in1|Jacobs
-8711000516195|368152 Jacobs Krönung Gold káva instantná|Jacobs
+8711000516195|Jacobs Krönung Gold káva instantná|Jacobs
 8711000539491|Cafe long doux|Tassimo|396.6|14.4|40.2|15.4|19.8|||0.19|5|89.6
 8711000550755|Ristretto|L'OR
 8711200486243|Bouillon Met Rundvlees|Knorr|344|8.4|15|27||3|19|40.03|10|

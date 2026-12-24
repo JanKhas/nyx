@@ -28,6 +28,8 @@ const strokes=I=>I.map(i=>i.sets.filter(work).map(()=>1)).filter(a=>a.length);
 /** Rozsah opakování položky [od, do]. Snese vymazané pole i prohozené hodnoty. */
 const rng=it=>{const lo=it.lo||S.me.lo||5,hi=it.hi||S.me.hi||8;return lo>hi?[hi,lo]:[lo,hi]};
 // ---------- cíl na další trénink: dvojitá progrese v rozsahu opakování ----------
+/** Je trénink cviku q lepší než p při stejné váze první série? Těžší některá další série, nebo víc opakování ve stejném počtu sérií: kdo ubral sérii, nezeslábl. */
+const bett=(x,p,q)=>{const k=Math.min(2,p.sets.length,q.sets.length),m=z=>Math.max(...z.sets.map(s=>load(x,s))),n=z=>sumBy(z.sets.slice(0,k),s=>s.r);return m(q)>m(p)||n(q)>n(p)};
 /** it = položka rutiny nebo tréninku. Vrací {t název, k druh, why důvod, s cílové série}. Nikdy nic nezamyká. */
 function goal(it){
  const x=X(it.ex),h=sess(it.ex),l=h.at(-1),st=x.step||2.5,def=bal().k=='def',as=x.type=='as',[lo,hi]=rng(it);
@@ -39,8 +41,8 @@ function goal(it){
  // U dopomoci znamená víc zátěže méně kilogramů dopomoci.
  const up=(v,d)=>Math.max(0,Math.round(((v||0)+(as?-d:d))*100)/100),e0=s=>e1(x,s,undefined,1),ld=s=>load(x,s);
  const pat=S.me.years<1?3:S.me.years<3?4:5,nl=!h.some(q=>q.sets.some(s=>ld(s)>0)),b=h.map(q=>Math.max(...q.sets.map(nl?s=>s.r||0:e0))),mw=Math.max(...h.slice(-pat*2).map(q=>ld(q.sets[0])));
- // Stagnace = stejná váha bez jediného opakování navíc, nebo dlouho žádné nové maximum (mimo návrat po odlehčení).
- const L=h.slice(-pat-1),tr=q=>sumBy(q.sets.slice(0,2),s=>s.r),same=L.length>pat&&L.every(q=>(q.sets[0].w||0)==(w[0].w||0))&&Math.max(...L.slice(1).map(tr))<=tr(L[0]);
+ // Stagnace = stejná váha bez jediného opakování navíc (srovnává se stejný počet sérií, těžší další série je pokrok), nebo dlouho žádné nové maximum (mimo návrat po odlehčení).
+ const L=h.slice(-pat-1),same=L.length>pat&&L.every(q=>(q.sets[0].w||0)==(w[0].w||0))&&!L.slice(1).some(q=>bett(x,L[0],q));
  const stall=same||b.length>pat*2&&Math.max(...b.slice(-pat*2))<=Math.max(...b.slice(0,-pat*2))&&h.slice(-pat).every(q=>ld(q.sets[0])>=mw*.95);
  const rep=(s,nw)=>{const k=load(x,{w:nw});return k>0?clamp(Math.floor((e0(s)/k-1)*30+.01),lo,hi):lo},top=w.every(s=>s.r>=hi);
  if(top||w.every(s=>s.r>=lo&&s.rir>=3)){if(as&&!w[0].w)return{t:'Add reps',k:'reps',why:'No assistance left. Switch to the bodyweight version.',s:same0};

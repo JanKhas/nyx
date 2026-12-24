@@ -593,7 +593,7 @@
 4014400921892|Merci finest selection assorted chocolates|Storck|562|7.4|49.7|36.3||47.9|19.8|0.17||250
 4014500501284|Old El paso mild|Zott|39|1.5|6.8|0.5||4.1|0|1.32||
 4014807218212|Pazifik-Ale|Störtebeker
-4014807222820|Edeka Hayunga alk. Bier Strandräuber Bio Naturradler Mango 500ml 1,29€ 2,58€/l|EDEKA Hayunga Strandräuber Bio Naturradler
+4014807222820|Edeka Hayunga alk. Bier Strandräuber Bio Naturradler Mango|EDEKA Hayunga Strandräuber Bio Naturradler
 4014857045028|Landjäger 10 Paar|Bösinger die Schwarzwaldmarke
 4015087789348|Weihnachtssenf|Nachbar im Kostüm|149.1|5|22|5||21||2||
 4015087792676|Veni, Vidi, Whisky|Altenburger
@@ -1677,7 +1677,7 @@
 7613035976740|Mousline Purée céréales, potiron et pommes de terre - 2 sachets de 3/4 personnes|Maggi
 7613035982116|Falafels Pois chiches|Garden Gourmet|187|7.5|18|7.5|8.7|2|0.6|1.2|95|190
 7613036141604|Collection fraise Marc de Champagne|Nestlé|181|2.5|27.5|6.1|0.8|22.1|3.5|0.1||
-7613036312868|368278 káva gold|
+7613036312868|Káva gold|
 7613036966948|Clinutren Fruit saveur pomme|Nestlé|150|4|33.5|0||6.5|0|0.04|200|200
 7613037046564|House Blend by Nespresso Medium Roast Capsules 12 x 10 koffiecups|Starbucks
 7613037399844|Lachs-Spinat Mini-Quiched|Maggi|527|5.5|44.5|35.9||21.8|3.3|9.9||
@@ -1930,7 +1930,7 @@
 8480024752420|Tortitas de arroz|Alteza|382|8.2|81|2||1|0.4|1.3||130
 8584004113444|Rodinné|Sedita
 8586005100324|Bercoff čaj|Bercoff
-8586009030948|098342 Slovakia kaja. paprika|
+8586009030948|Slovakia kaja. paprika|
 8590421339428|Duetky s náplní makovou|Albert
 8593837230372|Bistro polévka s kuřecí příchutí|Vitana
 8594001661220|Douwe egberts grand aroma|D.e Master Blenders 1753
@@ -1945,7 +1945,7 @@
 8594198174756|Whey Protein + kolagen|Venira
 8594218000676|Brotchips Königsgarnelen|
 8594740105252|Čaj klidná menstruace|Leros
-8595072635684|137592 kaša ovsené višňa|
+8595072635684|Kaša ovsené višňa|
 8595601100324|Mohn gemahlen|Dary
 8595603530020|Flow'en|
 8595646204452|100% z ovoce extra hladký višeň|Relax

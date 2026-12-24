@@ -200,7 +200,7 @@
 28958710|Lachsschinken|Histris|110|14.4|0.95|5.5|||||80|
 29015030|Pfeffer Makrelenfilets|Fjörden's|227|12|4.2|18||2.6|2.8|1.5|130|
 29043446|Tomaten geschält|King's Crown|21|0.9|3.1|0.1||3|0.1|0.05||480
-29043958|Aldi King's Crown Passierte Tomaten Passata di Pomodoro 0.69€ 500-ml-Packung|King's Crown|26|1.5|3.8|0.5||3.7|0.1|0.4||500
+29043958|Aldi King's Crown Passierte Tomaten Passata di Pomodoro|King's Crown|26|1.5|3.8|0.5||3.7|0.1|0.4||500
 29066230|4× Baguettes Salami|Pizz'Ah|199|8.1|30|5.2||3.6|2.6|1.3||500
 29066742|Pizza al Gusto - Backfertiger Pizzateig|Mama Mancini (Aldi)|188|6.7|30.1|3.4||2.7|0.5|0.98||400
 3017620402678|Pâte à tartiner aux noisettes et au cacao|Nutella|539|6.3|57.5|30.9|0|56.3|10.6|0.11|15|220
@@ -839,7 +839,7 @@
 4061461502454|Smoothie Plus - OrangeMango-Ingwer + Vitamin C|Rio d'Oro|53|0.6|11|0.5||10|0.1|||
 4061461580278|Cereal Biscuits Cocoa|Golden Bridge|483|7|66|21||30|9|1.3|50.6|
 4061461582326|Oliven im Glad|Gormet
-4061461649142|Xxl 2kg 4.99€ 1kg 2.49€ Gtin 4061461649142|Aldi Bon-ri Reis|353|8|78|0.5|||0.1|||2000
+4061461649142|Xxl|Aldi Bon-ri Reis|353|8|78|0.5|||0.1|||2000
 4061461683702|Katzenzungen marmoriert|Château|556|6.2|56|34||55|21|0.2||
 4061461932534|Immun-Komplex Orange Karotte Mango|Good Choice|54|0|11|0.5||11|0.1|0.01|250|
 4061461949686|Veganes Geschnetzeltes|My Vay|204.3|25|3.2|8.5||1.3|1.1|2.2||140
@@ -1224,7 +1224,7 @@
 4793000066294|Ceylon Tea Lemon|Damron
 4800016601590|Chippy|Jack&Jill|533|3.3|60|30||3.3|16.7|1.5||
 4801981192694|Lemon-Dou Honey Lemon|Coca-Cola
-4820120756214|098363 lup. sobota zem|
+4820120756214|Lup. sobota zem|
 4820210200054|Grzanki Domowe|Domashni|272|6.9|33|11.1||0.48|0.7|1.97|272|
 4890008109302|Coca-cola Cola|Coca cola zero|0|0|0|0||0|0|0.03||
 4890008109814|Coke Zero|Coca-Cola|0|0|0|0||||0.03|200|
@@ -1947,7 +1947,7 @@
 8588001884918|Kysané zelí bílé ve slaném nálevu|Karlova Koruna
 8588005128438|Tatratea Apple & Pear Tea Liquor|Karloff
 8588008523254|Medový špeciál 11% pivo vratná PET fľaša|Vŕšky
-8590014812406|Ovocný sirup Malina|Hello
+8590014812406|Ovocný sirup malina|Hello
 8590421048054|Pure Juicy Smoothie Mango Banana Maracuja|Albert
 8594006662390|Čokoládový pudink v prášku|Amylon
 8594025572342|Guudie|

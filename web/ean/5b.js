@@ -1600,7 +1600,7 @@
 7314710720091|Hallongrotter|Gille
 7315120004955|Långur: a blend of fruits and vegetables|IKEA|44|0.5|9.6|0|0|9.6||2.5||200
 7315122010459|Allemansrätten Savoury Sauce Mix|IKEA|80|0.9|5.1|6.2||1|4.1|0.74||
-7315122234459|Vintersaga Mulled fruit drink 750 ml 1 l Einwegpfand 0,25€|Ikea Getränk
+7315122234459|Vintersaga Mulled fruit drink 750 ml 1 l Einwegpfand|Ikea Getränk
 7322550078555|Currybockwurst mit Kartoffel|Erasco|153|4.8|9.5|10|1.3|5.2|4.1|0.92||300
 7340005407323|Cheez Doodles|OLW
 7392343301979|Witte Peper Gemalen|Rena
@@ -1956,12 +1956,12 @@
 8480000878939|Levadura de panaderia|Mercadona|0|0|0|0||0|0|0||
 8480012032091|Harina de trigo especial repostería|Eliges|331|9.5|70|1.3|3.8|2.2|0.3|||
 8584002007387|Ovsena kaša sa tropskim voćem|Dr. Oetker
-8584002009947|479042 cukor škoricový|
+8584002009947|Cukor škoricový|
 8585002514523|Zakysané mlieko|
 8585880051547|Miel et gingembre|
 8586006393435|Makaróny bezvaječné cestoviny|Cessi
 8586008421211|Rajčiaky koktejlové červené|
-8586011332443|Materina duska|Rajec
+8586011332443|Materina dúška|Rajec
 8586028128091|Bio Oat Flakes|GymBeam
 8588006560091|Aronia|
 8588007275611|Complex vitamina B|GymBeam

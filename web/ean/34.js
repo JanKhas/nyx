@@ -229,7 +229,7 @@
 28335924|Mango Schnitten||62|0|15|0||15|0|0||
 28458036|Mascarpone Joghurt auf Erdbeere|Weihenstephan|133|2.5|13.5|7.3||12.5|4.9|0.11||150
 29015092|Thunfischfilet mit Gemüse|Almare
-29050420|Käse Schweizer Käsescheiben Wildberger In Scheiben 150g 3.29€ 1kg 21.93€|Meine Käsetheke|396|27|0|32||0|19|1.5|38|150
+29050420|Käse Schweizer Käsescheiben Wildberger In Scheiben|Meine Käsetheke|396|27|0|32||0|19|1.5|38|150
 29050932|Salatwürfel||271|19|1.4|21||1.4|14|2.9||
 29051700|Bunte gekochte Eier|Hofland|140|12.7|0.27|9.8|0|0.27|2.6|0.31||
 29074228|Geflügel-Mortadella|Güldenhof|228|12|0|20||0|8|2|20|200
@@ -828,7 +828,7 @@
 4061458242868|Erdbeeren|
 4061458266932|Bio Champions|Einfach Regional
 4061458272308|Salatherzen|
-4061458293556|Käse Französischer Weichkäse 160g 1.89€ 1kg 11.81€|Roi de trefle|363|17|1|32|0|1|21|1.4||160
+4061458293556|Käse Französischer Weichkäse|Roi de trefle|363|17|1|32|0|1|21|1.4||160
 4061459003444|Gänsekeulen|
 4061459052596|Essigzubereitung Erdbeere|Gourmet
 4061459082548|Boston Zigaretten|Boston
@@ -859,7 +859,7 @@
 4061463485748|Canneloni 4 Käse||209|7.3|15|13||2.3|5.5|0.83||
 4061463534132|Mangostreifen|Hofer Bio|318|2|72|0.9|7|56|0.5|0.01|30|
 4061463584052|Minz Geschmack Dragees||407|0.5|98|0.5||96|0.5|||
-4061463812148|Bio-Dinkel Pasta 500 g, Spiralen 500 g (2,90 €/1 kg) 1,45 €|Aldi Bio|358|11.9|72.4|1.7|2.8|2.7|0.4|0|65|500
+4061463812148|Bio-Dinkel Pasta 500 g, Spiralen 500 g (2,90 €/1 kg)|Aldi Bio|358|11.9|72.4|1.7|2.8|2.7|0.4|0|65|500
 4061463834676|Tapas-Mix|Tesoros del Sur
 4061463862068|Hüttenwurst|Landbeck
 4061463985972|Tempura chicken tenders|Roosters|198|17.1|12.9|8.6|0.7|0.6|0.6|0.64|150|
@@ -1008,7 +1008,7 @@
 4260003088436|Mango-Kokos Sauce|Loebke|47|0.71|8.8|0.64||7.5|0.24|||220
 4260039761204|Dinkel Vollkornmehl|Scheller Mühle|335|11.9|61.2|2|12.3|1|0.4|||1000
 4260042090292|Hausmacher Blutwurst|Birk
-4260044672052|Rewe alk. Frei Sekt Prosecco Alko frei 750ml 11.49€ 1l 15.32€|Prisecco Alko frei 750ml
+4260044672052|Rewe alk. Frei Sekt Prosecco Alko frei|Prisecco Alko frei 750ml
 4260057668660|Protein Flash, Chocolate|Inkospor|372|26|47|8.3||30|5.1|0.6||
 4260065510708|Sommerblütenhonig|Mohr & Müller
 4260065878068|Onkel- Ochutená soľ|
@@ -1976,12 +1976,12 @@
 8480017469236|Mousse chocolate con leche|Día|159|4.8|21.2|6|1.5|20.5|3.6|0.15||240
 8501110086196|Rhum Cubain|Havana Club
 8585006756660|Laios|
-8586009418548|366086 káva barista|
-8586011415092|398042 korenie čierne mleté|
+8586009418548|Káva barista|
+8586011415092|Korenie čierne mleté|
 8586019226676|Whisky jon rye wanted 40%|
 8586025609012|Creștine|GymBeam
-8588000013364|137502 zizi|
-8588000064052|Alus zlaty bažant|
+8588000013364|Zizi|
+8588000064052|Alus zlatý bažant|
 8588004269620|Sladké ovocné kuličky|Labaš
 8588008631348|Petržlen očistený celý|
 8594073170484|Preworkout|Nutrend

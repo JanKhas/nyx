@@ -77,7 +77,7 @@
 0076840002368|Peanut butter half baked|Ben & Jerry's|273.4|5|32.4|14.4|1.4|25.2|7.9|0.88|139|
 0076840003136|The tonight dough|Ben & Jerry's|428.6|3.6|67.9|16.1||39.3|8.9|0.54||
 0076840101184|Pistachio Pistachio Pistachio Ice Cream with Lightly Roasted Pistachios|Ben & Jerry's|263.9|5.6|20.4|17.6|0.9|17.6|9.3|0.15|108|
-0077377113152|16000138 Vermont Curry Sauce Mix|House Foods|526.3|5.3|42.1|36.8|5.3|15.8|21.1|11.58|19|
+0077377113152|Vermont Curry Sauce Mix|House Foods|526.3|5.3|42.1|36.8|5.3|15.8|21.1|11.58|19|
 0077745257280|Sweet Potato Harissa With Lentils|Bonduelle|110|5|16|4|2|3|1|0.4||
 0078000046656|Zero Sugar Mandarin Orange Soda|7UP|0|0|0|0||0||0.03|354.9|
 0078000219456|Tonic diet water|Schweppes|0|0|0|0||||0.07|240|
@@ -388,7 +388,7 @@
 3856015323200|Kids Ketchup|Zvijezda|81|1.1|18|0.5||14|0.1|1.97||
 3859893230400|Eko Džem od Višnje|Nana|270|0.5|66|0.5|0.9|65|0.1|0.54||230
 3900143810368|Icetea|
-3902779390016|go+ Mystery Go plus|go+ Mystery
+3902779390016|Go+ Mystery Go plus|go+ Mystery
 3904383330112|Lajthi|
 3905758470464|Keksa|
 3905826850112|Exotic|
@@ -504,7 +504,7 @@
 4005924710208|Bratkartoffel Würzmischung|Merschbrock
 4006040174912|Langkorn Spitzenreis|Rapunzel|349|7.4|78|0.6||||||1000
 4006196086336|Tortelloni mit Fleisch|Mamma Lucia|315|12|54|5.7||2.5|1.8|1.6||1000
-4006237630016|Edeka Reis Oryza Natur Reis 250g 1.29€ 1kg 5.16€|EDEKA Oryza|344|9.1|69|2.5|4.4|0.5|0.5|0.01|62|250
+4006237630016|Edeka Reis Oryza Natur Reis|EDEKA Oryza|344|9.1|69|2.5|4.4|0.5|0.5|0.01|62|250
 4006363103552|Schoko Müsli|
 4006446005056|Heidel Smartphone|Heidel|578|6.2|50|39|0|49|24|0.16||30
 4006446011712|Schokolade|Heidel
@@ -640,7 +640,7 @@
 4023600018240|Natur Gries Pudding|Dr. Oetker|123.2|3.8|16|4.8||12|3|0.15|125|
 4023600202304|Paula Vanill|Dr. Oetker
 4023900552000|Somen Nudeln|Bamboo Garden
-4024698051904|Spreewälder Zwiebelschmalz Traditionell 200g 1.89€ 1kg 9.45€ Gtin 4024698051904|EDEKA Golßener|866|3.8|1|94.1||0.3|42.9|0.61||200
+4024698051904|Spreewälder Zwiebelschmalz Traditionell|EDEKA Golßener|866|3.8|1|94.1||0.3|42.9|0.61||200
 4024772099136|Eier|Mein Land
 40255040|Yogurt bianco nocciole cioccolato|Müller|151|4.5|18.7|6.1||18.5|3.4|0.17|150|150
 4027109001024|Unser Gutes Husumer medium|Husumer
@@ -662,7 +662,7 @@
 4030800202560|Fruchtiger Geflügelsalat|
 4030800606016|Premium Remoulade|Homann|470|0.9|5.2|49||3|3.8|1.44||
 4030917044800|Antipasti Arrabbiata|Sanchon|134|2.6|13|7.3||12|1.1|1.38||190
-4030957511232|Gurken  malosolnije|Zakuska|20|0.5|3.4|0.5|1.5|2.6|0.1|1.9||870
+4030957511232|Gurken malosolnije|Zakuska|20|0.5|3.4|0.5|1.5|2.6|0.1|1.9||870
 4030957579584|Würzmischung für Plov||207|8|29|4.2||21|0.5|4||
 4030957841216|Zefir, Vanilla-Strawberry|Da|334|0.4|82.1|0.4||69.5|0.3|0.32|52.5|
 4031655002176|Dinkel Volles Korn|Bäckerei Große Wietfeld|235|9.2|35|7.2|6.2|3.7|0.9|1.4|53|
@@ -1405,7 +1405,7 @@
 5674473400640|Bouillon volaille dégraissé|Maggi|212|5.7|31.5|7|0.5|16.9|3.8||10|
 5678075029056|Pasta|Müscheli
 5690845000256|Skyr fragola|Ísey|79|9.3|10|0.2||9.7|0.1|0.12||
-5690845002304|Skyr Sea Salt Caramel (|Ísey|69|8.6|3.5|2.3||0|1.5|0.24||125
+5690845002304|Skyr Sea Salt Caramel|Ísey|69|8.6|3.5|2.3||0|1.5|0.24||125
 5701073065280|Pistasjnøtter Hakkede|Dr. Oetker|624|22|11|53|9.5|3.3|7.5|0.01||25
 5701073066560|Glace|Dr. Oetker|237|2.6|57|0||56|0|0.12||150
 5701090074432|Matador mix|Haribo|345|4.3|80|0.5||50|0.1|0.11||
@@ -1543,7 +1543,7 @@
 5997010313280|Erős pistás majonéz|Univer|625|0.6|6.4|66||5.2|7.2|1.9||
 5997264105792|Mirinda Orange|Mirinda|20.9|0|5.2|0||4.8|||330|
 5997312768832|Party mix|Chio
-5997603520064|863091 eco v 4X150 C+C|
+5997603520064|Eco v 4X150 C+C|
 5998038317632|Rizskása Banános gluténmentes|Cornexi|341|4.7|79|0.6|8.3|2.3|0.2|0.8|50|
 5998094550080|Uborka savanyúság, 3-5 cm|Regina|17|0.5|2.9|0.1||2.6|0|1.65||370
 5998200750144|Túró Rudi|Pöttyös|295|13|26|19|4.5|4.3|16|0.14|35|
@@ -1974,9 +1974,9 @@
 8480000682048|Flan de huevo|Mercadona|136|4.7|20.4|4|0|19.6|2|0.07||900
 8491366274624|Harina de avena|Tesco|374|13|64|7.5||1|2|0.01||
 8584004041280|Tatranky|Sedita
-8584444013120|Biely jogurt Bila|Billa
+8584444013120|Biely jogurt bílá|Billa
 8586000986688|Apple ciders|Strongbow
-8586009412928|233274 čaj ženský|
+8586009412928|Čaj ženský|
 8586011332160|Kláštorná kalcia|
 8586022210112|Multivitamin|GymBeam
 8588008159552|Deluxe space protein|

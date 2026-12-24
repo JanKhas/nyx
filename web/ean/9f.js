@@ -440,7 +440,7 @@
 4002684020127|Lüngerl|Kraus
 4002784024223|Extreme hot Salami|Bille|327|20|1|27||1|10|3.8||
 4002809018527|Easy Going Porridge Blueberry Yoghurt|Ruf|387|14|61|8.5||18|3.8|0.41|65|65
-4002859120799|Doppio Passo Primitivo Rotwein alkoholfrei 750ml 4.77€ 1l 6.67€|Dopio Passo
+4002859120799|Doppio Passo Primitivo Rotwein alkoholfrei|Dopio Passo
 4002918604703|Feincremiger Wiesenblütenhonig aus Baden Württemberg|Honig Wernet
 4002968025503|Eiffel quelle still|
 4003082008991|Chilli con Carne|Buss|88|4.8|6.9|3.9|3.2|1.8|1.1|1|800|800
@@ -567,7 +567,7 @@
 4013256642975|Fresh'n FruiTea||17|0|4.1|0||4.1|0|0||
 4013485000607|Honiggurken|Spreewald
 4013492007071|Blue Caracao|
-4013493000095|Edeka Meierei Horster Buttermilch 0,5% 1l Buttermilch, 0,5% Fett 1l 1.69€|Meierei Horst|32|3.4|4|0.5|0|4|0.3|0.1||1000
+4013493000095|Edeka Meierei Horster Buttermilch 0,5% 1l Buttermilch, 0,5% Fett|Meierei Horst|32|3.4|4|0.5|0|4|0.3|0.1||1000
 4013584572319|Rivaner Riesling|Martin Schmidt
 4013752019103|Zwieback|Brandt|395|11|74|5.2||14|0.7|0.66||450
 4013832384671|Schinken-Fleischwurst||287|12|1|26||0.8|10.9|2.25||
@@ -665,7 +665,7 @@
 4044633178527|Langzeit Fertiggericht|
 4045198975903|Schnittknobi Gyoza|BU Chu Gyo JA|190|7.3|29|5||2|2.5|0.29||
 4045400007071|Gewürzgurken|Durach|31|0.6|5.5|0.2||5.4|0.1|1.3||360
-4045800767391|Aioli 250g 2.29€ 1kg 9.16€|Feinkost Popp|568|4|5|59|0|5|5|1.2||250
+4045800767391|Aioli|Feinkost Popp|568|4|5|59|0|5|5|1.2||250
 4045851055775|Bouddha Bowl Rainbow|Natsu|128|3|9|8.4|1.8|2.9|0.7|0.59|350|
 4046234837919|Kaffee For Black 'N White|Tchibo|1|0.2|0.3|0||0|0|0||
 4047247082143|Wok-sauce kokos-curry|Green Garden|103|1.1|7.5|7.4||4.3|2.4|1.6||400
@@ -1122,7 +1122,7 @@
 4311501137567|Wurstsalat ungarischer Art|Edeka Herzstücke|237|8|3.5|21.1||2.6|8.2|1.85||
 4311501139103|Griechischer Hirtenkäse|Edeka Herzstücke|276|16.5|0.7|23||0.7|18|2.26||
 4311501515679|Müllbeutel BIO|
-4311501667231|Brioche Hot Dog Buns 6ST 270g 2.19€ 1kg 8.12€ 4311501667231|EDEKA hayunga|336|9.9|50|9.9||10|2.5|1.1|45|270
+4311501667231|Brioche Hot Dog Buns 6ST|EDEKA hayunga|336|9.9|50|9.9||10|2.5|1.1|45|270
 4311501769119|Nieren- u. Blasentee|Vivede
 4311505000607|Mini Mozarella|Naturkind|243|17.5|1.5|18.5||1.5|12.5|0.5||125
 4311532255391|Rote Zwiebeln|
@@ -1898,15 +1898,15 @@
 8586000986527|Zlatopramen|
 8586020431007|Flexible Collagen Peptides|
 8590132041375|Smes na salat (Kräutersalatmischung)|
-8590132515999|Kurkuma Mletá 5X|Kotányi
+8590132515999|Kurkuma mletá 5X|Kotányi
 85920927|Párizsi kocka, kávés|Nestlé
 8594006848671|Mlsni.si pikao|Tatra
 8594008049311|Lime|Pepsi
-8594010431647|Bageta Kuřecí nugety|Karlova Koruna
+8594010431647|Bageta kuřecí nugety|Karlova Koruna
 8594740105375|Dětský čaj Fenykl|Leros
-8594740106655|Máta Bylinný Čaj|
+8594740106655|Máta bylinný čaj|
 8595164307871|Jsem Madam|Chocoland
-8595229930143|Super Ovoce|Emco
+8595229930143|Super ovoce|Emco
 8595646204063|Broskev / broskyňa|Relax
 8606011520159|Limon|
 8606106964127|Paprika u Pavlaci|Meggle|136|5|2.7|11|||6.9|||

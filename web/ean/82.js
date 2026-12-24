@@ -835,7 +835,7 @@
 4062300093058|Frucht-Pause Apfel-Pfirsich-Mango|Hipp|49.1|0.3|10.9|0.1|1.7|9.4|0|0.05||400
 4063367319426|Pasta Tartinabila Pe Baza De Caise|K-Favourites|168|0.7|41|0.5|0|39|0|0|25|
 4063367373442|Wein|el Carisma
-4064035186562|Shiitake & Pilz Bouillon 140g 4.19€ 1kg 29.93€|EDEKA Lien Ying
+4064035186562|Shiitake & Pilz Bouillon|EDEKA Lien Ying
 4064562007682|Gummi Bärchen|Ecoterra
 4064841101186|Weichkäse würzig|La Campagna|418|14|0|40||0|26|1.7||150
 4065019038082|Bosvruchten soebetijs|Mucci
@@ -1542,7 +1542,7 @@
 5906441340802|Napój gazowany o smaku cytrynowym|Zbyszko|24|0|6|0|0|6|0|0|200|1500
 5906827018370|Kasza Perłowa|Melvit|356|12|72|1.5||||||
 5907443605890|Delicious gift|
-5907471413122|Doppelkekse  Grzybek dekorowany|Mon
+5907471413122|Doppelkekse Grzybek dekorowany|Mon
 5907602017922|Honig mit Erdbeere|Pasieki Rodziny Sadowskich|332|0.6|82|0|0|75|0|0||430
 5907709952898|Ekologiczny sezam niełuskany|Batom|594|18|12|50||0.3|7|0.03||1000
 5907709954434|Ekologczny popcorn|Batom|337|12|57|4|13|1.3|0.7|0||250
@@ -1976,8 +1976,8 @@
 8480000592514|Pechuga de pavo finas lonchas|Hacendado|78|17.8|0.6|0.5||0.6|0.2|2||400
 8480000640130|Helados de limón|Hacendado|71|0|17|0||15|0|0.05||
 8585002450050|Velouté de Cresson Maggi - Boîte de 750 g pour 10L soit 50 assiettes|Maggi
-8586000220034|471023 cigoria|B. M. Kávoviny
-8586009415554|233220 čaj pečeň žlčník|
+8586000220034|Cigoria|B. M. Kávoviny
+8586009415554|Čaj pečeň žlčník|
 8586021150082|Plátok|Keksík
 8586021151362|Špaldová chia|
 8586021960322|Směs ořechů a rozinek|Naturalia

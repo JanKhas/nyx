@@ -643,7 +643,7 @@
 4024297150121|Salz fein|Naturata
 4024698464681|Mexikanischer Salat mit Gemüse|Golßener|117|1.8|14|5.3|2.8|5|0.3|1.4|400|400
 4025084328105|Langer pfeffer|Gewürzgarten
-4025127041961|Alk. Sekt Scavi & Ray Prosecco Frizzante DOC 0,2 Liter Mini Scavi & Ray 2,19 €|Scavi & Ray Prosecco Frizzante DOC
+4025127041961|Alk. Sekt Scavi & Ray Prosecco Frizzante DOC 0,2 Liter Mini Scavi & Ray|Scavi & Ray Prosecco Frizzante DOC
 4025127089321|Lugana Doc Wein|Scavi & Ray
 4026701006505|Orangenmarmelade|Mühlhäuser|252|0.4|62|0.1||49|0|0.03|20|450
 4026741000617|Orangen Kracherl|Rahner|34|0.1|8.3|0.1||8.3||||
@@ -1297,7 +1297,7 @@
 5010677924009|Martini|Martini
 5010995031977|Ten|MB giochi
 5011013510313|Bailey's Saveur Noisette, La Bouteille De|Baileys|327|3|25|13||||0||700
-5011038139049|Frisch & Cremig - Mediteranes Gemüse 150g 1.29€ 1kg 8.60€ (2023 150g 0.99€ 1kg|Kerrygold|237|4.1|3.1|23.1||3|14.6|0.98||150
+5011038139049|Frisch & Cremig - Mediteranes Gemüse|Kerrygold|237|4.1|3.1|23.1||3|14.6|0.98||150
 5011273002153|Authentic Manuka|Rowse|348|0.1|86.9|0.1||85.9|0|0.1||225
 5017689005993|Garam Masala|
 5017689012137|Dalchini Cinnamon Sticks|TRS
@@ -1558,7 +1558,7 @@
 5994012300201|MemoLife Max|Pharmax
 5997010307753|Szamóca lekvár|Univer|203|0.6|48|0.2|1.6|48|||50|
 5997381315241|Tortazselé|Dr. Oetker
-5997603563177|812277 econatural 23 j|
+5997603563177|Econatural 23 j|
 5998003111593|Salamini Ungheresi|Pick|544|23|0.5|50|23|0.5|21|||100
 5998038312361|Cornexi sargabarack joghurtos|
 5998200570537|Görög Joghurt|Pure Milk|117|3|3.4|10||3.4|7|0.13|150|
@@ -1700,7 +1700,7 @@
 7617600005033|Anis|
 7622201735593|Whole almonds|Milka|556|9.6|47|35|4.2|45|16|0.22||270
 7622201787561|Milka|Milka
-7622202202537|131638 Tuc bake rolls pizza|Tuc|441|12|63|15|3.8|5.3|1.6|1.5|80|
+7622202202537|Tuc bake rolls pizza|Tuc|441|12|63|15|3.8|5.3|1.6|1.5|80|
 7622202269097|Milk chocolate with Alpine milk and hazelnut paste|Milka|557|7.6|51|35|3.2|49|17|0.24|15|
 7622210386601|Choqsplash à la Haselnuss|Milka|505|5.6|58.5|27|1.8|53.5|15.5|0.38|90|90
 7622210533289|Snack salgado de trigo e batata sabor queijo parmesão|Mondelez|476|8.4|64|21.6|2.8|2.8|4.8|1.45|25|115
@@ -1944,7 +1944,7 @@
 8594218000041|Brotchips Käse|
 8594403113129|Budvar 12° Nf Sk|Budvar
 8594404001449|Velkopopovický Kozel Premium|
-8595072634281|Rodinné Halušky tradiční|Dr. Oetker
+8595072634281|Rodinné halušky tradiční|Dr. Oetker
 8595602559145|Birt sensitive venison|
 8595643817129|Kürbiskerne|Yutto
 8595648611241|Kuřecí křídla na medu a chili|Adventure Menu

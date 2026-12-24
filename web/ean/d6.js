@@ -1919,12 +1919,12 @@
 8588007275734|Colla pink|Beast Pink
 8590014818774|Broskev|Hello
 8590132015574|Bratkartoffelgewürz|Kotányi
-8590421071830|Královské Vejce z Louky|
+8590421071830|Královské vejce z Louky|
 8593837256662|Grilovací koření speciál|Vitana
 8594012390102|Krimskoye Igristoe|
-8594053493718|Bere Staroceske|
+8594053493718|Bere Staročeské|
 8594170981334|Lečo s klobásou|Veseko
-8594711023318|Karlovarské minerální vody Perlivá|Karlovarské minerální vody
+8594711023318|Karlovarské minerální vody perlivá|Karlovarské minerální vody
 8595004650198|De luxe|Moscato
 8595006330326|Entenkeulen|Gefroren
 8595081570518|Kešu jadrá Natural|Metro Chef

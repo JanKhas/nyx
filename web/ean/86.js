@@ -744,7 +744,7 @@
 4050684001158|Kalbsleberwurst||309|12|1.7|28.4||1.5|11.3|2.12||
 4050886144134|Pfeffer Melange Noir|Altes Gewürzamt
 4051895011974|Fresubin 2 kcal Vanille|Fresenius|200|10|22.5|7.8|0|5.8|0.6|0.19||200
-4052600007046|Tonka Bohne, Gewürzstreuer 3,69 € 0,74 €|Hardkorn
+4052600007046|Tonka Bohne, Gewürzstreuer|Hardkorn
 4052667021702|Creme con Aceto Balsamico di Modena I.G.P|Rocca di Vignola
 4052700022918|Erdbeer|Kaba
 4053089168006|N/'avançait con pulpa|Solevita
@@ -909,7 +909,7 @@
 4068261043590|Pate A Tartiner|Tartichoc|553|6.5|51|35|3.7|49|8.3|0.17||
 4068263052422|Bio-Schokolade, Fairtrade Verschiedene Sorten; Sorten: Alpenmilchschokolade, 38|ALDI Nord BIO|587|6.7|38|43|10|29|26|0|100|100
 4068706088070|Hot Chili Sose|
-4068706844294|Senfsauce Mit Mit Birne 0.99€ 105-ml-Glas Liter 9.43€|Aldi Gourmet Finest Cuisine
+4068706844294|Senfsauce Mit Mit Birne|Aldi Gourmet Finest Cuisine
 4068706923142|Schinken-Speck||289|29|0.5|19||0.5|7.6|4||100
 4069365010822|Gemüsemais|Bio Aldi|71|2.5|11|1.2||5.7|0.3|0.01||340
 4069365133958|Knoblauch Kräuter|BBQ
@@ -1188,7 +1188,7 @@
 4311501183366|Kirsche Getränkesirup|Edeka Herzstücke
 4311501458822|Gefüllte Lebkuchen Herzen|Edeka Herzstücke|374|4.7|66.8|9||39.7|5.4|0.25||150
 4311501612934|Entenbrust|Galliance
-4311501656198|Wok-Gemüse "Asiatische Art" 750g 3.90€ 1kg 5.20€|Edeka Herzstücke|66|2.6|12.3|0.5|1|3.4|0.1|0.03|250|400
+4311501656198|Wok-Gemüse "Asiatische Art"|Edeka Herzstücke|66|2.6|12.3|0.5|1|3.4|0.1|0.03|250|400
 4311532349830|Schalotten|
 4311536005510|Blaumohn|Backstube Edeka
 4311596465286|Booster Energy Drink|Booster|44|0|10.4|0||10.4|0|0.17||1500
@@ -1963,7 +1963,7 @@
 8585002480262|Gultas leves|
 8586000751750|Cream 33 percent for whipping|Sabi
 8586000981126|Pivo 10% Sklo|Kelt
-8586009418630|361032 čaj pestrec|
+8586009418630|Čaj pestrec|
 8586011416198|Oregano drvené|Mäspoma
 8586011417478|Kmín celý|Dle Gusta
 8588003558022|Aloe vera apple|

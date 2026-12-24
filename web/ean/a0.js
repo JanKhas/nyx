@@ -653,7 +653,7 @@
 4023372710304|Dönerbox mit Pommes|Prima Menü|182|6.2|15.5|10||2.3|1.3|1.29||300
 4023900548256|Fried Noodles|Bamboo Garden
 4023900553120|Galgant|
-4024698400160|Spreewälder Zwiebelschmalz mit Röstzwiebeln 200g 1.89€ 1kg 9.45€|EDEKA Golßener|873|1.9|1.5|96.5||0.5|41.5|0.83||1000
+4024698400160|Spreewälder Zwiebelschmalz mit Röstzwiebeln|EDEKA Golßener|873|1.9|1.5|96.5||0.5|41.5|0.83||1000
 4025500165536|Corner Banana Chocolate Flakes|Müller|140.3|4.3|19.3|5.1||16.8|3.2|0.2||135
 4025500309152|Cappucino Tiramisu|Lavazza|75|3.4|8.7|2.8||8.1|1.8|0.19|220|220
 4025545402016|Chicken Nuggets|Guntermann
@@ -2009,10 +2009,10 @@
 8480000260000|Alubia roja|Hacendado|89|6.3|11.5|0.4||0.9|0.1|0.8||570
 8480000331168|Banderillas picantes|Hacendado|39|0.8|4.5|1.9|0.5|0.5|1|1.9||345
 8585002415264|Hähnchen Brustfilet italienische Kräuter|Maggi
-8586009413536|361603 čaj zlatý|
+8586009413536|Čaj zlatý|
 8586022212000|GymBeam Glucomannan|GymBeam
-8588000027552|081032 ryža dlhozrnná|
-8588000105120|399039 škorica mletá|
+8588000027552|Ryža dlhozrnná|
+8588000105120|Škorica mletá|
 8588002084256|Imunoglukan|
 8592084416416|Hráškové lusky|Sunar
 8593837264544|Hořčice bylinková|Vitana
@@ -2238,7 +2238,7 @@
 9120123450016|Naturjoghurt|Krenners
 9300601389728|Profiteroles|Coles|298|5.5|34|14.6|1.1|18.6|12.1|0.29||
 9300650430112|Light Philadelphia|Philadelphia|226.6|6|4|22||4|15.2|0.95|25|
-9300658407840|12000497 Greek Style All Natural Yogurt|Farmers Union|55.4|8.3|4.9|0.2|0|4.9|0.1|0.15|200|500
+9300658407840|Greek Style All Natural Yogurt|Farmers Union|55.4|8.3|4.9|0.2|0|4.9|0.1|0.15|200|500
 9300675014816|Sprite|Sprite|29|0.01|6.9|0|0|6.9|0|||
 9300675084192|Coca-cola no sugar|Coca-Cola|1.3|0.2|0.4|0||0|0|||
 9312209000608|Great Northern Beans|Gaganis

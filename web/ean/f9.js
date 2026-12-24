@@ -1,4 +1,4 @@
-/* (c) Open Food Facts contributors, ODbL 1.0 */(window.EAN??={})['f9']=`0002600083193|Aldi Obst Zespri Kiwifrut Green Klass1. Neuseeland 6 St. 1.79€ 1St. 0.30€|ALDI Nord OBST ZESPRI SunGold Kiwi
+/* (c) Open Food Facts contributors, ODbL 1.0 */(window.EAN??={})['f9']=`0002600083193|Aldi Obst Zespri Kiwifrut Green Klass1. Neuseeland 6 St.|ALDI Nord OBST ZESPRI SunGold Kiwi
 0003339671545|Schnitzel|
 0006100008441|White Tiger Garnelen Provence|
 0011110850041|Enriched, Spaghetti|Kroger|357|12.5|75|1.8|3.6|3.6|0|0|56.7|260
@@ -1936,14 +1936,14 @@
 8586000514553|Lahůdka čokoláda-pomeranč|Boni
 8586000515321|Smetanový Kuba bezlaktozový jahoda banán|Boni
 8586000515833|Jogurt s čokoládovou príchuťou 0.9% tuku|
-8586000921337|400680 chilli mleté|
+8586000921337|Chilli mleté|
 8586009037305|Zemiakové krekery z pece|
-8586009415417|233221 čaj Lipový|
-8586009415929|366064 káva extra špeciál|
+8586009415417|Čaj lipový|
+8586009415929|Káva extra špeciál|
 8586022214905|MarineMag+ Drink|GymBeam
 8588004691193|Bio olaj sungarden|
 8588006035193|Macadamia|
-8588008919545|Whey Protein Borůvka, jogurt|Descanti
+8588008919545|Whey Protein borůvka, jogurt|Descanti
 8590421019641|Višně v hořké čokoládě|Albert
 8590421068281|Ceai verde|Perla
 8591119002105|Peer 4+ Maanden|Olvarit
@@ -1957,7 +1957,7 @@
 8594016345849|Beef with chipotle peppers|Polička
 8594023945209|Tesco - Cherry tomatoes|
 8594033172473|Exotic|Big Shock
-8594045870329|Houby sušené Lesní směs|
+8594045870329|Houby sušené lesní směs|
 8594060009209|Isolyte Sport|
 8594071185657|Chocolate 90% cacao|Carrefour
 8594159082489|Baby Diaper Dada Pure, Junior|
@@ -1967,7 +1967,7 @@
 8595566403577|Tekutý pudr Chladí a zklidňuje|
 8595573400569|Rýžový chlebíček s jogurtovou polevou|
 8595617903865|Melasa třtinová|Natural Jihlava
-8595671330041|Mléko BIO Plnotučné 1,5%|Mlékárna Kunín
+8595671330041|Mléko BIO plnotučné 1,5%|Mlékárna Kunín
 8595681006585|ICE TEA Black tea peach|Big Shock
 8600038003961|Malina Zamrznuta|Flora|51|1.2|8.8|0.6|2.7|4.1|0.4|0.01|150|
 8606017379065|MAX Deep-Cut Extreme Cheese & Onion|Lay's|523|6.7|50|31.7|4.3|3|2.3|0|30|

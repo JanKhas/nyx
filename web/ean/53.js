@@ -600,7 +600,7 @@
 40272979|Kaffeesahne||71|3.5|4.9|4.1||4.9|2.7|||
 4027425000787|Kräuter Limo|Brunntaler
 4027671061587|Grau Schlemmertöpfchen Huhn & Putenherzen|
-4027900247379|Edeka Gewürze Fuchs Koriander 50g 2.79€ 1kg 57.80€|Fuchs
+4027900247379|Edeka Gewürze Fuchs Koriander|Fuchs
 4028042525011|Wiener salat|
 4028324002131|Wellness Apfel||29|0|7|0||6.9|0|||
 4028549406035|Geschälter Spargel küchenfertig|Kirchdorfer Spargel & Beerenfrüchte
@@ -652,7 +652,7 @@
 4044782309971|High Protein Low Carb Stracciatella flavour|Body&Fit|343|40|20|9.5|0|0.8|6.2|0.7||
 4044782316627|Whey Aminos|Weider
 4044941705811|Einmal Nitril Handschuhe grün XS|Med-comfort
-4045800767315|Tzatziki-Salat 500g. 2.69€ 1kg 5.38€|EDEKA Popp Feinkost|206|4.4|5.7|18.2||3.9|1.5|0.9|60|500
+4045800767315|Tzatziki-Salat 500g.|EDEKA Popp Feinkost|206|4.4|5.7|18.2||3.9|1.5|0.9|60|500
 4046802213459|Salztabletten|Dextro Energy
 4047247000659|Weiße Schoko-Datteln|Gourmet Finest Cuisine|399|5.5|58|15|5.2|56|7.2|0.08||150
 4047247045971|Latte Macchiato|
@@ -1716,7 +1716,7 @@
 8000139910739|Casarecce integrali|Garofalo|350|13|66|2|8|3|0.4|0.01||500
 8000300415315|Uovo di pasqua|Perugina|533|5.3|50|32|8.4|47|19|||
 8000300415827|Biscotto con gocce di cioccolato al latte|MiO|442|7|72|13|4.5|17|8|0.9||
-8000340829011|Waldmeister Sirup Sirupe von oswald zuegg Glasflasche 425ml 2.79€. 1l. 6.56€|Edeka Zuegg|86|0|21|0||19|0|0||425
+8000340829011|Waldmeister Sirup Sirupe von oswald zuegg Glasflasche|Edeka Zuegg|86|0|21|0||19|0|0||425
 8000350008147|Mr. Day Protein|Mr. Day|409.5|13.1|45.2|20|||||42|
 8000500283219|Colazione più con 5 cereali|Ferrero|416.2|10.3|47.2|19.7||24.5|9.7|0|29|290
 8000500330067|X-Fresh Strong Mint|Tic Tac
@@ -1905,13 +1905,13 @@
 8445291038035|Forever Boisson Pétillante Aromatisée Citron|Maison Perrier|0.5|0|0|0|0|0|0|0|250|3000
 8445291245907|Hot cup|Maggi|286|5.7|33.2|14|2.1|1.7||2.13||
 8445291392083|Extrafino bombones Dinosaurus|Nestlé
-8445292226387|367067 káva nescafé|
+8445292226387|Káva nescafé|
 8446426052179|Fanta orange|Fanta|27|0|6.5|0||6.5|0|0.01||
 8480000108883|Leche enriquecida con calcio 100% natural|Hacendado|40|3.9|5.3|0.3||5.3|0.2|0.13||1000
 8480000213587|Griego Ligero Natural|Mercadona|60|5.8|4.7|2||4.7|1.4|0.16|240|1000
 8480017120083|Galleta Relieve|Dia Retail España S.a.u|468|6|69|18|4.4|20|2.5|0.4|8.3|700
 8584004060755|Wafers with milk cream filling (70%) in cocoa coating|Mila
-8586001542227|Bánovecký Smotanový jogurt biely|Milsy
+8586001542227|Bánovecký smotanový jogurt biely|Milsy
 8588000289363|Sardinela ve vlastní šťávě s přídavkem oleje|Sokra
 8588002218323|Tuna in extra virgin olive|Sokra
 8588003786579|Tatratee|Tatratea
@@ -1919,7 +1919,7 @@
 8594001346387|Neperlivá voda|Tanja
 8594002839123|Ethiopia Sidamo kawa ziarnista 100% arabica|Biedronka
 8594006245203|Zon limetka|
-8594008272467|Svěží Žervé s jogurtem|Lučina
+8594008272467|Svěží žervé s jogurtem|Lučina
 8594170821715|Cake cup pistácie-malina|Fruitisimo
 8594403707731|Czech lager|Budvar
 8595003418195|Ketchup Ajvar mild|Spak

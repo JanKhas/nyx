@@ -770,7 +770,7 @@
 4061462013249|Butter|
 4061462059841|'Gurke' Veganer Aufschnitt|Mein Veggie Tag|159|3.6|4.1|14||2|1.4|2.4||125
 4061462134593|Dekor weiß und rosa|Back Family
-4061462241857|Bio-Honig im Spender Cremig kontrolliert ökologische Erzeugung 2.49€ 340g|ALDI Nord Aufstriche BIO|318|0.5|79|0.01||79||0.02||340
+4061462241857|Bio-Honig im Spender Cremig kontrolliert ökologische Erzeugung|ALDI Nord Aufstriche BIO|318|0.5|79|0.01||79||0.02||340
 4061462271809|Rio d'Oro Orange|Rio d'Oro
 4061462309953|Aldi Frozen Raspberries|Four Seasons Aldi|34|0.8|5.1|0.3|3.7|5.1|0.1|0||350
 4061462438721|Sparkling cider|Nature's Nectar|54.2|0.42|12.5|0||12.5||0.01|240|
@@ -1215,7 +1215,7 @@
 5052003786561|No Added Sugar or Salt Swiss Style Muesli|Tesco|362|10.5|66.3|4.2|8.5|13.3|0.8|0.03||1000
 5052320587841|Onion Granules|Tesco|303|10.4|57.3|0.2|15.2|6.6|0.1||3|52
 5053526133825|Korma Paste|Tesco|118|1.7|17.2|4.1|2.9|10.1|1|1.1||
-5053827137089|Crunchy Müsli (|Kellogg's|492|7|60|24|4|28|12|0.7||500
+5053827137089|Crunchy Müsli|Kellogg's|492|7|60|24|4|28|12|0.7||500
 5053827192897|Céréales Extra Mini Kellogg's Chocolat au Lait|Kellogg's|484|7|62|22|4.9|25|12|0.68|55|275
 5053827193153|Frosties|Kellogg's|400|5.7|72|9.2|3.2|26|6.4|0.55||
 5053990118977|Tuiles Pringles Hot Spicy|Pringles|533|4.7|55|32|2.9|2.7|3|1.4|30|175
@@ -1474,7 +1474,7 @@
 5998339720001|Original Ungarische Paprika Kolbasz Pikant||510|21.5|0.5|47||0.5|19.3|3.8||
 5998571760193|Bubble 12 tonic|Frutta Max|157|0.5|35|0|0.5|30|0|0.2||
 5998703533121|Rozskenyer|Reka kenuyere|240|7.7|47|1.2|4.5|1.3|0.2|3.25||
-5998710980673|368224 Nescafe classic|Nescafé
+5998710980673|Nescafe classic|Nescafé
 5998818171713|Heineken|Heineken
 5998858706753|Ekologiczne chrupki kukurydziane solone|Biopont|425|8.1|60|15.8|4.6|2.1|1.8|1.5|70|70
 5999076213313|10004020810 Nitro Pure Whey Protéine Saveur Caramel Capuccino|BioTechUSA|366|78|3.7|4.3||3.5|2.1|0.3||
@@ -1888,10 +1888,10 @@
 8500000651841|Handmade Cuban Rum|Ron Vacilón
 8585047304769|Datteln|
 8585047306817|Mango|Frutree
-8586000920385|409068 Nové Korenie|Marco Polo
-8586009416513|233416 čaj zázvor|
-8586014354497|467405 marináda gril|
-8588002193729|Malokarpatská salama|Tauris
+8586000920385|Nové Korenie|Marco Polo
+8586009416513|Čaj zázvor|
+8586014354497|Marináda gril|
+8588002193729|Malokarpatská saláma|Tauris
 8588007105345|Tatratea|
 8590014811713|Ananas s příchutí|Hello
 8590345422145|Senf Tschechien|Srdce Domova
@@ -1905,11 +1905,11 @@
 8594012795457|Ulei masline pomace|Giana
 8594014868289|Preworkout Blue Raspberry|
 8594043793729|Paprikahähnchen|Expres Menu
-8595002104129|Activia Meruňka|Activia
+8595002104129|Activia meruňka|Activia
 8595042668353|Bow wow|
 8595072600385|Kyselina citrónová|Dr. Oetker
 8595116532801|Paralen Grip chřipka a bolest|
-8595139789633|Csirke Majkrem|
+8595139789633|Csirke Májkrém|
 8595602526529|Brit prem by nature adult xl|
 8595603893057|Collagen|Nutriessens
 8600197462081|Hazelnut spread|Kitbis|549|5.4|54|34||53|7|0.1||
@@ -1941,7 +1941,7 @@
 8710616164929|Nordseekrabben|Zeeland's Roem|95|20|0.5|1.6|0|0.5|0.4|4.25||100
 8710624880705|Essiggurken|Plus|31|0.6|5.5|0.2|0.9|5.5|0.1|0.69|40|
 8710912048961|Edam|Frico|321|25|0|24|0|0|17|1.9|20|100
-8711000597057|366044 káva Jacobs|
+8711000597057|Káva Jacobs|
 8711200340545|Soupe snack|Knorr|50|1.7|10|0.5||3.8|0.1|0.95|49|49
 8711327386945|Glace Cone|Ben & Jerry's|272|4.2|31|15||28|9.3|0.4||
 8711327506497|Ice tea raspberry & cherryblossom|Lipton|20|0.5|4.7|0.5||4.5|0.1|||1320

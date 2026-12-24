@@ -941,7 +941,7 @@
 4260148020025|Bio Senf Saarschleife|
 4260150473017|Orangen essig|Fruchtwerker
 4260153155385|Orangen Klasse 1|Lanelate
-4260158881081|Rewe Mälzer & FU Lemon Basil Bash 500ml 5.99€ 11=11.98€|Florida Eis|159|3.7|25|4.8|0.49|23|3.2|0.2||450
+4260158881081|Rewe Mälzer & FU Lemon Basil Bash|Florida Eis|159|3.7|25|4.8|0.49|23|3.2|0.2||450
 4260161850425|Unser täglich Weiss|Lorenz
 4260171022393|Riegel Cranberry|Precon
 4260188160057|Achselpads|My Dry
@@ -1879,18 +1879,18 @@
 8498334070073|Sucre Semoule pâtissière 400|Béghin Say|400|0|100|0|0|100|0|0||25000
 8500000191033|Ron Anjo|Legendario
 8501110081849|Havanna|Rum
-8584002008889|384343 Puding malina|Dr. Oetker
+8584002008889|Puding malina|Dr. Oetker
 8586008515385|Meruňky sušené|Dr. Ensa
 8586015364921|Jablká Evelina 75/85 I. čerstvé|
 8586017258297|Tofu Lunter baked and marinated|Lunter
-8593803623481|Tvaroh a Jogurt broskev s kousky ovoce|Madeta jihočesky
+8593803623481|Tvaroh a jogurt broskev s kousky ovoce|Madeta jihočesky
 8594001179961|Farmář jogurt jahoda|Hollandia
 8594001691449|Csicseriborsós zöldségpástétom|Hamé
 8594001692729|Kaldini smoher|
 8594003029561|Ovocný jogurt - lesní plody|Mlékárna Valašské Meziříčí
 8594009795385|Petržlen hladkolistý balený čerstvý|
 8594044191289|Bohemian Premium Lager|Old Prague
-8594045606201|Vesna Jahoda|Vesna
+8594045606201|Vesna jahoda|Vesna
 8594052746297|Gouda plátky|Boni
 8594157150265|Torte Medovnik Walnuss Premium|
 8594183700793|Bio borůvkový lesní džem výběrový (extra)|Šafránka

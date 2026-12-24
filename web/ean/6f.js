@@ -956,7 +956,7 @@
 4260055377007|Bio Wiener Würstchen||248|14|0|21||0|13|2||550
 4260056470127|Eiernudeln|Altmühltaler Teigwaren
 4260085383535|Vitamin C gepuffert|Zeit Pharma
-4260095520111|Famila Berief Bio Tofu geräuchert 350g 2.99€ 1kg 8.54€|Berief|188|20.7|1.3|10.6||0.6|1.8|1.18|350|350
+4260095520111|Famila Berief Bio Tofu geräuchert|Berief|188|20.7|1.3|10.6||0.6|1.8|1.18|350|350
 4260097850223|Eier|
 4260099271279|Gurken|
 4260099272047|Meerrettich mit Roter Bete|
@@ -1866,7 +1866,7 @@
 8590014839151|Ovocná přesnídávka Cuuc s jahodami 100% ovoce|Hello
 8590421040751|Gouda 45% polotvrdý|Albert
 8593837254767|Parboild Reis Beutel|Vitana
-8594000093039|Chlebičky rýžové s jogurtovou polevou|Nový Věk
+8594000093039|Chlebíčky rýžové s jogurtovou polevou|Nový Věk
 8594006880879|Apple cider vinegar|Burg
 8594007310191|Celia Lager Beer|
 8594062082927|Salmon & potato|
@@ -2108,7 +2108,7 @@
 9400556059759|Rich dark Gravy simmer sauce|Maggi
 9548216005231|Yogur griego natural con azúcar de caña|Milbona
 9555022311791|Seafood Jiamppong Ramyeon|Daebak|441|9|62.6|16.4|||||65|
-9556001253743|12000890 Milo active go Kaw|Nestlé|64.2|2.2|10|1.7||7|||240|
+9556001253743|Milo active go Kaw|Nestlé|64.2|2.2|10|1.7||7|||240|
 96183151|Energy Gel|High5|224|0|57|0||7|0|0.11|40|40
 9783737342575|Buch||238.8|14|14|14||14|14|||
 9810062633327|Zero Azúcar|Coca-Cola|0.2|0|0|0|0|0|0|0.05|200|3000

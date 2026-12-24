@@ -213,7 +213,7 @@
 29020133|Ajvar, scharf|Grill Time!|64|1.4|7.3|2.4||6.8|0.4|1.5|30|350
 29021413|Tomatensuppe|La Finesse|59|1.2|6.2|3.2||4.2|1.1|1|200|400
 29039333|Black&White|Ursi|179|2.8|21|9.2||16|5.6|0.28|145|145
-29067237|Huhn Hähnchenbrustfilet 150g 2.29€ 1kg 15.27€|Güldenhof|108|21.5|1|2||1|0.8|2.25|26|150
+29067237|Huhn Hähnchenbrustfilet|Güldenhof|108|21.5|1|2||1|0.8|2.25|26|150
 29070053|Bratwurst|
 29071333|Wildlachsfilet San Marco|Freihofer Gourmet
 29447909|35+ Gut Booster Mega Mix|Good Gut|470.8|20.3|28.7|27.4|15.4|3|3.4|0.3||300
@@ -576,7 +576,7 @@
 4014400936421|Lach Gummi Milchbubid|Nimm2|327|6.8|73.4|0.2||52.4|0.1|0.23|8|
 4014628001765|Gemüsezwiebel|Pepe
 4014689000165|Hausgemachte Eiernudeln|Rhönland|369|17.1|65|4.4||2.8|1.3|0.47||500
-4014807211237|Alk. Bier Strandräuber Naturradler Zitrone 2,0% 500ml 1,32€ 2,64€/l|Strandräuber
+4014807211237|Alk. Bier Strandräuber Naturradler Zitrone 2,0%|Strandräuber
 4015100890853|Kids|Shauma
 4015217702117|Schinkenwürfel|Landfrau|242|23.8|0.6|16.1||0.4|6.6|3.62||
 4015481017573|Bio Geflügelwiener|Natur pur|227|15|1|18||0.8|7|2.26|50|
@@ -768,7 +768,7 @@
 4056489387749|Tandori Hähnchen Wrap|Select & Go|191|8.3|26|5.7|1.3|3|0.7|1.32|190|190
 4056489406693|Drink - Fresa Plátano|Milbona|73|2.6|10.9|1.9||10.3|1.2|0.1||1000
 4056489412069|Hackfleisch gemischt||184|19|0|12||0|4.8|0.13||400
-4056489413349|Křenová Pomazánka se Šunkou|Chef Select|245|7.2|7.3|20.7||4.9|6.4|1.28|50|
+4056489413349|Křenová pomazánka se šunkou|Chef Select|245|7.2|7.3|20.7||4.9|6.4|1.28|50|
 4056489435365|Fresh Cut Salad|Lidl|17.2|0.9|1.9|0.3||0.5|0|0.06||
 4056489457893|Brin au piment D espelette|Lidl|496|30.1|2.2|38||2.1|15.2|4.5||200
 4056489458661|Tomato Ketchup|Batts|95|1.2|21.6|0.1|1.2|19.3|0|1.63||550
@@ -878,7 +878,7 @@
 4061464316645|Leichtes Karree Zitronenpfeffer|Arlberger|161|33|0.5|3|||1.2|2.95||
 4061464420069|Lachsfilet|Almare Seafood|198|11|16|10||1|2|1.5||
 4061464638181|Pizza Leberkäse|Greisinger|287|17|1.6|23|3|1.5|10||25|250
-4061464923621|Käse Büffelbura 125g 1.99€ 1kg 15.92€|Gourmet Finest Cuisine|289|11|0.6|27||0.6||0.65||125
+4061464923621|Käse Büffelbura|Gourmet Finest Cuisine|289|11|0.6|27||0.6||0.65||125
 4062139004645|Pepsi Max|Pepsi|0.5|0|0|0||0|0|0.01||
 4062139027941|Ice Tea Maracuja Mango|Lipton|13.6|0|3.2|0||3||0.02|500|
 4062300467941|Compote fruit gourde|Hipp|61|0.7|12.6|0.3|2.6|10.6|0|0.05||
@@ -2027,17 +2027,17 @@
 85399525|Juicy Agrumade Pamplemousse|Volvic|19|0.5|4.4|0.5||4.4|0|||
 8576029104101|Bekon - pieczony bekon, sałata, jajko|Tomcio Paluch
 8585002500069|Whipping cream|Fine&deli
-8586000920293|401415 Divina korenie|
-8586000921061|401259 kor. var. vino|
-8586000922341|397132 Paprika edelsüss|Thymos
-8586009415653|366066 Crema Espresso káva zrnková|Popradská
-8586009416933|361329 čaj imunita|
+8586000920293|Divina korenie|
+8586000921061|Korenie var. víno|
+8586000922341|Paprika edelsüss|Thymos
+8586009415653|Crema Espresso káva zrnková|Popradská
+8586009416933|Čaj imunita|
 8586015368165|Jablká Evelina 70/75 I. čerstvé|
 8586021150693|HD kW w from 324bdknassskns3ke4k2kewpwegw|He
 8586023810021|Hoptimista|Prvý piešťanských pivovar
-8588004316645|233370 čaj detský|
+8588004316645|Čaj detský|
 8588005128421|Tatratea, rosehip & sea buckthorn tea liqueur|
-8588006244069|128043 tyčinky slané CBA|
+8588006244069|Tyčinky slané CBA|
 8593807543013|Active jahoda s bifido kulturou|Boni
 8594001021925|Magnesia Red jemně perlivá Grapefruit|Mattoni
 8594012797413|Rajčata sušená v oleji|Franz Josef

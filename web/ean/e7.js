@@ -581,7 +581,7 @@
 4018077016295|Potato crisps with sweet spicy flavour|Lorenz|532|5.6|51|33|4.3|3.4|2.6|0||250
 4018356009703|Hansematz Schaumkuss-Rollos|
 4018462149607|Fusilli Nudeln|Byodo|363|20|63|2.3|2.9|3.2|0.5|0.08||400
-4018742025959|Feldsalat Nussig und Knackig 2.49€|Edeka Gemüse
+4018742025959|Feldsalat Nussig und Knackig|Edeka Gemüse
 4018905589991|Avocado|Metro Chef
 4018905623527|Meeresfrüchte|
 4019041004775|Farfar||388|1.1|89|1.1||1.4|0.4||200|
@@ -973,7 +973,7 @@
 4260159537895|Regenbogenforelle|
 4260159538151|Eisdessert tiramisu||192|1.8|27|8.4||25|7.6|||
 4260161341671|Linseneintopf mit Bauchspeck|Dauerbrot
-4260165696487|Wildgulasch-Gewürz Gewürzzubereitung 100g 3,69€ Inhalt: 100 Gramm 36,90 €|Herrmann Gewürze Premium Qualität
+4260165696487|Wildgulasch-Gewürz Gewürzzubereitung|Herrmann Gewürze Premium Qualität
 4260165697255|Curry Wurst Soße|Hermann
 4260170290151|Bleibt natürlich! Stilles Wasser|
 4260176723431|Pfifferlinge|Herr Edelmann|32|1.7|0.5|1||0.5|0.2|1.1||

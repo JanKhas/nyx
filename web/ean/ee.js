@@ -1151,7 +1151,7 @@
 4306205708526|Sonnenblumenkerne|
 4310542151662|Nötmix|Estrella
 4311501138670|Spargel||21|1.9|2|0.2||1|0.1|0.03||
-4311501700334|Schwarzwälder Schinken 200g 2.49€ 1kg 12|Edeka Gut & Günstig|243|26|1|15||0.5|6.4|5||
+4311501700334|Schwarzwälder Schinken|Edeka Gut & Günstig|243|26|1|15||0.5|6.4|5||
 4311501799406|Salzbrezeln|Gut & Günstig Edeka|408|12.2|71.4|7.2|4.6|1.2|1.2|4.4||250
 4311504010478|Schmand|Edeka mein Bayern|240|2.6|3.4|24||3.4|15.6|0.08||
 4311532308462|Pflaumen Bio|Angeleno
@@ -1980,7 +1980,7 @@
 8480000531438|Salchichas Gourmet|Hacendado Gourmet|237.7|12.3|0.7|20.8|0|0.5|8.5|2.1||350
 8480000683502|Mousse de chocolate|Hacendado|178|4.8|24|6.7|1.4|23|4.2|0.11||250
 8585002520814|Tripack creme dual|Meggle
-8586025851374|401386 kor. držková polievka|
+8586025851374|Korenie držková polievka|
 8588000526574|Angelin organic corn snacks with apple & strawberry|Little Angel
 8588006485486|Citrulline Malate|GymBeam
 8590421017838|Bonny|Albert

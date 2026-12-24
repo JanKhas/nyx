@@ -486,7 +486,7 @@
 4008920096215|Kaffeeglück|Brecht
 4008948130007|Jever|
 4009017592023|Topfschwamm|
-4009041334231|367112 Káva instantná|Milde Sorte
+4009041334231|Káva instantná|Milde Sorte
 4009046152151|Apfelmark Bio|Bio Hit
 4009239176919|Pangasiusspiess Chili|Deutsche See|120|15.3|1.6|5.6||1.6|0.9|0.49|150|
 4009239626711|Wakame Algensalat|Deutsche See
@@ -1679,7 +1679,7 @@
 7613036849623|Chocolate ruby con frambuesas|Nestlé|554|9|49.3|35|1.6|48.5|21|0.25||100
 7613036904919|Felix Gelee|
 7613037290967|SB single origin Colombia|Starbucks|396.6|14.4|40.2|15.4|19.8|||0.19||
-7613037491159|368183 Latte Macchiato|Nescafé Dolce Gusto|441|20.3|34|21.9|12.2|33.9|12.8|0.53||220
+7613037491159|Latte Macchiato|Nescafé Dolce Gusto|441|20.3|34|21.9|12.2|33.9|12.8|0.53||220
 7613196014039|Granatapfel-Ananas|LC1|99|4|14|2.9||13|1.7|0.13|150|
 7613269262039|Schokoladenpulver|Patissier|447|6|66|16|8|56|10|0||200
 7613269355991|Pink grapefruit|Aproz - Migros|44|0|11|0|0|11|0|0||750
@@ -1826,7 +1826,7 @@
 8004983006167|Yogurt extra goloso caramello salato|Michelot Morán
 8005030201559|Zuccherini|Piovesana|452|7.5|75|13|2.5|22|6.1|0.72||1000
 8005120222167|Barretta bio con melograno noci pecan e noci del Brasile|Noberasco
-80051671|15000585 Nutella Chocolate|Nutella|533.3|6.7|60|30|0|53.3|10|0.08|15|200
+80051671|Nutella Chocolate|Nutella|533.3|6.7|60|30|0|53.3|10|0.08|15|200
 8005240075223|Paprika edelsüß|Clever
 8005360000471|Piselli extra fini|Le conserve della nonna|72|4.8|9|0.6|0|2|0.2|0.45||680
 8005377006039|Yogurt intero bianco||70|3.9|4.6|4|0|3.5|2.3|0.1||
@@ -1960,10 +1960,10 @@
 8480000278999|Bebida para deportistas|Hacendado|20|0|4.8|0|0|4.8|0|0.05||
 8480000390103|Zumo pura naranja - Hacendado|Mercadona|44|0.7|9.9|0.1|0.6|9.3|0|0|250|1000
 8585002451415|Bratensaft pastös|Maggi
-8586000921559|396025 Aróma puncova|
-8586009416919|361321 čaj pomaranč|
+8586000921559|Aróma puncova|
+8586009416919|Čaj pomaranč|
 8586021960407|Rozinky sultánky|Naturalia
-8588000032471|233014 čaj lesná zmes|
+8588000032471|Čaj lesná zmes|
 8590421018071|Majonéza 7,8% vaječných žloutků|Albert
 8590421051863|Vlasové nudle, bezvaječné|
 8592459008727|Rozinky sušené|Dle Gusta

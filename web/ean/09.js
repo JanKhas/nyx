@@ -948,7 +948,7 @@
 4104420083721|Hühnchenfleisch-Zubereitung|Alnatura|122.1|8.4|6.1|6.9|1|0.1|1.5|0.09||125
 4104420177673|Tahin-Sesammus|Alnatura|622|21|4.7|55|12|0.5|8.6|0.01||250
 4104420204041|Baby-Früchte-Tee Btl|Alnatura|3|0.1|0.5|0.05||0.3|0.01|0.1||45
-4104420231177|Edeka Alnatura Btl. Adventskalendertee 42,65g 24 St. 3.99€|Alnatura
+4104420231177|Edeka Alnatura Btl. Adventskalendertee 42,65g 24 St.|Alnatura
 4104420232969|Stilltee Btl|Alnatura
 4104420249097|Feiner Linsenaufstrich|Alnatura|243|6.1|7.9|20|3.3|2.1|2.4|1.4||135
 4104420257801|Reis Pfanne Asiatische Art|Alnatura|81|1.9|17|1.6|1.6|1.9|0.3|0.68||450
@@ -1031,7 +1031,7 @@
 4260099274249|Tomaten eingelegt|Russische
 4260109621513|Senior Pute mit Papaya|Terra Canis
 4260111820041|Hafer Dinkelbrot|Brotgarten
-4260126752009|Edeka demeter Bio Obst Münch Apfel Chips 50g 2.80€ 1kg 56.10€|Bio Obst Münch
+4260126752009|Edeka demeter Bio Obst Münch Apfel Chips|Bio Obst Münch
 4260131412745|Dattel paste|Boustan|319|2.8|75|0.43|7.3|72.5|0|0||900
 4260133140233|Bio Fix Gemüsegulasch||177|5.6|30.4|2.3|5.7|8.8|0.3|22.3||
 4260133141001|Biofix Pasta Asciutta glutenfrei|Beltane|265|5.2|51.9|2.2|8|25|0.4|22.3||
@@ -1068,7 +1068,7 @@
 4260350928393|Netflix Popcorn|Heimatgut|481|5.6|65|20|8|30|11|0.03||75
 4260353175817|Caesar Dressing|Got7|9|0.8|0.4|0||0|0|2.2||
 4260353630217|Frische Pfifferlinge|Heiga
-4260360271113|Brötchenkorb, 6 Stück- 3,48€=0,58€ je/13.7.22|Nur Puur -EBL
+4260360271113|Brötchenkorb, 6 Stück-|Nur Puur -EBL
 4260366930441|Ice Cream Banane Schokostücke|Luicella's|181|2.2|22.9|8.8||17.9|5.8|0.3||
 4260372482569|Bio Chlorella Vita|Cellavita
 4260380663561|Like Chicken Indian Curry|Like Meat
@@ -1169,7 +1169,7 @@
 4304218407689|Schnittlauch|
 4305615480329|Ghee|Rossmann
 4305615597065|Bio proteinriegel|enerBiO|353|20|49|7.6||32|3.4|0.39||
-4305615677705|Buchweizenmehl 500g 1kg 3.98€|rossmann ener Bio MEHL|361|11.7|70.7|2.7||0.4|0.5|||500
+4305615677705|Buchweizenmehl 500g|rossmann ener Bio MEHL|361|11.7|70.7|2.7||0.4|0.5|||500
 4305615982601|Duschbad|Rossmann
 4305720071177|Äpfel|Tegut Bio
 4305720071689|Schweine- und Rinder-Hackfleisch gemischt|LandPrimus|270|18|0|22||0|8.5|0.1||
@@ -1974,7 +1974,7 @@
 8480000050441|Arroz Redondo|Mercadona|344|8.2|75|1|1.5|0.5|0.2|0.01||1000
 8480000172297|Mostaza a la antigua|Hacendado|158|7.7|2.3|10.7||2.2|0.8|4.1||200
 8585000208905|Čokobanánek|I.d.c. Praha
-8586014351113|400671 chilli papričky cele|
+8586014351113|Chilli papričky celé|
 8586027396873|Icelandic cod liver in own oil|GymBeam
 8588005042697|Himalájska soľ granulovaná ružová|Bonitas
 8588009301257|Weihnachtsmänner|Choco Choice
@@ -2098,7 +2098,7 @@
 8901030783241|Green Tea honey lemon|Lipton|352|5|83|0|0|51|0|0||
 8901058006025|Masala Cuppa Noodles|Maggi|387.2|7.1|52.5|17.2|3|3.3|12.2|2.36|70.5|70.5
 8901058011401|Nescafe Ice Roast|Nestlé|396.6|14.4|40.2|15.4|19.8|||0.19||90
-8901499009289|Cornflakes Almond Honey (|Kellogg's|410|6.3|82|6.7|1.7|25|4|1.08|30|1000
+8901499009289|Cornflakes Almond Honey|Kellogg's|410|6.3|82|6.7|1.7|25|4|1.08|30|1000
 8901526641673|Elvive Dream Long Conditioner|L'Oréal
 8904064662537|Mohnsamen|Transfood
 8906081382153|Jaggery powder|Swetha

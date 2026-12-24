@@ -2001,7 +2001,7 @@
 8480000213105|Yogures 0% sabores|Hacendado|35|4.3|4.4|0.1||4.4|0|0.13|125|1000
 8480000512369|Queso rallado sin lactosa|Mercadona|353|24|0.1|29|0|0.1|19|1.77||150
 8586002450033|Hrášok hlbokomrazený|Vinica
-8586011415153|402046 rasca mletá|
+8586011415153|Rasca mletá|
 8588006998641|TP: Super 152T sheets, 8 rit. - Tualetinis popierius - Europapier|
 8590421049969|Jáhly|Albert
 85925489|Termix s vanilkovou příchutí|Milko
@@ -2010,8 +2010,8 @@
 8594070830961|Mix exotique|
 8594070956913|Mayonnaise|Carrefour
 8594157340017|Kysané zelí bílé|Tradiční zelí z Křimic
-8594181110129|Limona Vanilka a višeň|Limona
-8595072626033|480009 kypriaci prášok do preniká|Dr. Oetker
+8594181110129|Limona vanilka a višeň|Limona
+8595072626033|Kypriaci prášok do preniká|Dr. Oetker
 8595160139377|Batáty celé lúpané|
 8595231209329|Royal crown cola|
 8595231213425|Kofola Pastèque|

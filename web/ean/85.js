@@ -456,7 +456,7 @@
 4002674121605|Bunter Auflauf - Gewürzzubereitung|Ostmann
 4002674245509|Grill & Steak Würzmischung|Ostmann
 4002736393605|Grauer Burgunder|Oberbergener Baßgeige
-4002757015173|Rind Rindfleisch 400g 4.69€ 11.75€|Jola|208|18|0.5|15||0.5|7|||400
+4002757015173|Rind Rindfleisch|Jola|208|18|0.5|15||0.5|7|||400
 4002809001093|Kaltschale Pfirsich Maracuja|Ruf|58|0.5|14.3|0.5||10.9|0.1|0.05||90
 4002809002885|Saucenpulver Vanille|
 4002809003141|Backpulver|Ruf
@@ -714,7 +714,7 @@
 4046700018309|Magerquark LAC|Schwarzwaldmilch|70|12.7|3.7|0.2||3.7||||
 4047196042885|Napój Ryżowy|enerBiO
 4047247171717|Mirnudeln|
-4047247270533|Cremiger Hirtenkäse 200g 2.39€ 1kg 11.95€|Aldi Lyttos|221|11|6|17|0|6|12|2.5||200
+4047247270533|Cremiger Hirtenkäse|Aldi Lyttos|221|11|6|17|0|6|12|2.5||200
 4047247314565|Kartoffelsalat|Der Spreewälder
 4047247515269|Dessert Sauce Karamell|
 4047247996037|Schokocreme|
@@ -813,7 +813,7 @@
 4061445260165|Qbo Memos cafeina|Tchibo
 4061458027397|Graved Lachs|Almare|202|18|9.8|10||9.7|1.3|2.4|66|200
 4061458029957|Waffelhörnchen - Buttermilch-Zitrone|Froneri|249.6|2.8|38|9.6|1|29|7.1|0.11|74|720
-4061458031493|Aldi Meine Käsetheke Käse Bayerischer Alpenweichkase 350g 3.29€ 1kg 9.40€|Meine Käsetheke|429|12|0.5|44|0|0.5|30|0.5||350
+4061458031493|Aldi Meine Käsetheke Käse Bayerischer Alpenweichkase|Meine Käsetheke|429|12|0.5|44|0|0.5|30|0.5||350
 4061458040709|Waldhonig herb-würdig|Goldland|320|0.5|80|0.5|0|80|0.01|0.02||500
 4061458058629|Pufuleti Maissnack gesalzen|FFG Food for Germany|430|7.5|64|15||0.7|1.4|0.8||85
 4061458061445|Light-Chips - Classic|Sun Snacks|474|6.5|60|22||3.7|1.8|1.3|150|150
@@ -845,7 +845,7 @@
 4061462463365|Grillino Flatbread - Natur|BBQ|285|9.8|49|4.8||4.9|1.1|0.98||200
 4061462714245|Sojaghurt Heidelbeere|My Vay|74|3.6|10|2||8.2|0.3|0.22|125|500
 4061463076229|Lammgulasch in Rotwein-Soße|Gourmet Finest Cuisine|127|9.5|7.6|6.2||4.7|1.6|1.22||400
-4061463480965|Milsani Fettarmer Joghurt 1kg 1.39€|Aldi / Milsani|60|5.1|6.5|1.5|0|6.5|1|0.13||1000
+4061463480965|Milsani Fettarmer Joghurt|Aldi / Milsani|60|5.1|6.5|1.5|0|6.5|1|0.13||1000
 4061463501189|Hotdog-Würstchen|American|225|13|0.5|19|0|0.5|7.6|1.75|50|500
 4061463699077|Vegane Spätzle|mein Veggie Tag (ALDI)|142|4.6|27|1.2|2.2|0.5|0.1|1|500|
 4061464139909|Olive spread||529|0.2|1.7|57.9|0|0.6|13|1.15||
@@ -885,7 +885,7 @@
 4067700028549|Jagermeister|Jägermeister
 4067796176261|Colorwaschmittel|dm
 4068134144645|Durst Löscher|Rossmann
-4068262079109|SUN Snacks Mini-Brotchips - Meersalz 250g 1.79€ 1kg 7.19€|
+4068262079109|SUN Snacks Mini-Brotchips - Meersalz|
 4068264028037|Wildpreiselbeeren|All Seasons
 4068264032133|Hänchenbrust steak|Plukon|101|19.7|1.5|1.8||1.3|0.5|1.27||
 4068706161285|Baguette Hawaii|Pizz'Ah|214|8.2|30.8|5.9||5.5||0.87||
@@ -1520,7 +1520,7 @@
 5949065019525|Ciuperci taiate|Mega|18|2.1|0.2|0.4|2.8|0.1|0.1|0.45||200
 5995663972229|Selyem sonka|Master Good|111|17|1.5|4||0.5|1.3|0.01||
 5995664225669|Borsos-paradicsomos csirkemellfilé|Valdor|150|27|2|3.5|1|1|1.1|||
-5997349301125|368023 káva ground CBA|
+5997349301125|Káva ground CBA|
 5998024334469|Matsudo||174|6.8|24|5.7|0.8|||||
 5998115700869|Meggle vaj||743|0.7|0.6|82||0.6|53|||
 5998143118469|Tutti frugti izu||564|6.2|53|36||52|22||22|
@@ -1932,7 +1932,7 @@
 8437005669765|Pollo relleno asado al horno|Carloteña DE Asados S.l
 8445290014085|Chocolate negro|Nestlé|468|5.8|51.4|33.4|7.1|0.6|22|0||115
 8445290145413|Céréales complètes|Nestlé|431|16.5|60|13|4|20|2.5|0.3||
-8445290422149|368219 Nescafe Dolce Gusto Milano|
+8445290422149|Nescafe Dolce Gusto Milano|
 8445290568069|Kitkat white|KitKat|515|6.8|62.9|25.9|0.72|47.2|14.7|0.33|41.5|
 8445290822789|Supă cremă de roșii cu busuioc|Maggi|318.5|6.7|62.8|4.5|||||56|
 8445290846853|Crema de Tomates|Maggi|28.3|0.87|4.9|0.6||2.5||0.47|300|
@@ -1945,14 +1945,14 @@
 8445292900485|Esencial Yogurt Sabor Frutilla|Nestlé|70|4.7|9.5|1.6||9.5|1|0.11|115|115
 8480000105349|Leche desnatada|Hacendado|34|3.1|4.7|0.3||4.7|0.2|0.13||
 8480010216837|Muesli bio frutas y frutos secos|Eroski S.coop|362|11|59|6.9|9.9|14|0.9|0.01|33|500
-8586000920965|851055 citrodeko|
+8586000920965|Citrodeko|
 8586007541125|Choco House|
-8586009266309|Budis jemne perliva 0,5|
-8586009415813|361571 čaj ginko|
-8586010423173|131447 mini placky špaldové|
-8586022210693|Vanilla Sirup|GymBeam
+8586009266309|Budis jemne perlivá 0,5|
+8586009415813|Čaj ginko|
+8586010423173|Mini placky špaldové|
+8586022210693|Vanilla sirup|GymBeam
 8588001926533|Škvařené vepřové sádlo|Jav
-8588003231109|448125 perlenka|
+8588003231109|Perlenka|
 8590003000197|Dried Red Chili (Big)|TM Foods
 8590186360453|Spinat|Český
 8592373035397|Baklažán baby guľatý čerstvý vanička|

@@ -598,7 +598,7 @@
 4026813330574|Pinsa funghi|Bio Inside|165|3.6|24|5|2.5|1|2.3|0.9||280
 4027394003086|Ayran|Yayla Türk|34|1.8|2.3|2|0|2.3|1.3|0.74||250
 4027400868494|Tomaten Ketchup fruchtig|Hela|126|1.2|27.5|0.3||23.7|0.1|1.6||300
-4027900257422|Nussiges Kräutersalz 60g 4,99€ 1Kg: 83,17€ 4027900257422|Edeka Gewürze Fuchs
+4027900257422|Nussiges Kräutersalz|Edeka Gewürze Fuchs
 4028332320142|Meerrettich Frischecreme|Bioland|234|3.2|4.1|22.6||2.9|15.5|0.92||150
 4028942000014|Altbayerisch Hell|Jacob
 4029399550350|Schokopudding|Wela
@@ -1936,21 +1936,21 @@
 8480000647054|Granizado de limón|Hacendado|82|0.1|20|0.1|0|19|0|0.02||
 8497390001038|Orange & Ingwer||238|0|59|0||55|0|||
 8583178323598|Sour cola bottles|
-8584002509966|447047 semienka bez cukru. citron|
-8585001200526|827003 kyselina sorbova|
+8584002509966|Semienka bez cukru. citron|
+8585001200526|Kyselina sorbova|
 8586000984974|Cidru|
 8586015363214|Jablká Jonaprince 75+ I. čerstvé kartón|
-8586022779534|Elit salam torrero|
+8586022779534|Elit salám torrero|
 8588005450638|Jalapeno spread|Tami
 8588009747598|Voxberg Vegan Chocolate|Voxberg
 8590132015246|Ginger powder|
 8590421039502|Kokos strouhaný|Albert
 8591522359438|Scheibenreiniger|ja!
 8593868001422|Staropramen|Staropramen
-8594004174222|Chai Kakao|
+8594004174222|Chai kakao|
 8594005791374|Hrachová pomazánka|Kalma
 8594009797006|Pažitka|Bramko
-8594034582158|BIO Jogurtové mléko borůvka|Javorník-cz
+8594034582158|BIO jogurtové mléko borůvka|Javorník-cz
 8594175371406|Graines de chanvre grillées salées|
 8594176530062|Hugo Žvýkačky bez aspartamu|Hugo
 8594201120398|Senf mit Honig|

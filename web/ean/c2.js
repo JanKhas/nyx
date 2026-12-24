@@ -166,9 +166,9 @@
 1302432760002|Cheddar cheese and leek pie|IKEA|370|12|18|28||1.5|16|0.75||185
 1331124702402|Schinkenstreifen|Schwarzwaldhof
 17878210|Ready Rice Jasmine|Ben's Original
-1803387000002|Körnermischung Mit Steinpilzen (|IKEA|306|11|58|3.5||0|0.5|1||
+1803387000002|Körnermischung Mit Steinpilzen|IKEA|306|11|58|3.5||0|0.5|1||
 19025858|Bebida soja 0% azucares añadido|Vemondo
-1903096600002|Grönsaksbullar Vegetable Balls (|IKEA|173.6|8.3|19.4|9|0|3.5|1|1.58||
+1903096600002|Grönsaksbullar Vegetable Balls|IKEA|173.6|8.3|19.4|9|0|3.5|1|1.58||
 19982786|Nose|Nestlé
 20088514|Creme fraîche|Landfein|290|2.5|2.4|30||2.2||||200
 20090562|Iron & Vitamin C|Optisana
@@ -739,7 +739,7 @@
 4057824604354|Almond flour||644|21|2.5|59||2.2|11|0||
 4058172618178|SauBär Knister-Schaumbad|dm
 4058172996290|Feuchte Tücher|Ebelin
-4059389470146|Eingelegte Tomaten "Klassik|
+4059389470146|Eingelegte Tomaten Klassik|
 4059598224578|Tomaten Mozzarella Salz|Delikatessenwinkel
 4059598303426|Erdbeer Balsamico|DeWi
 4059708123586|Bio Raps|Ölmühle Oberschwaben|900|0|0|100|0|0|8|0||500
@@ -1907,10 +1907,10 @@
 8480000827586|Magdalenas|Hacendado|427|5.9|51|22||27|2.9|0.62||615
 8480017256898|GranJoy|Día|388|9.1|75|4.4|6.4|24|1|0.34||500
 8586000988354|Corgoň 10° Plz|Corgon
-8586009412034|361066 čaj medovka|
-8586009413826|361599 čaj pigi citron|
+8586009412034|Čaj medovka|
+8586009413826|Čaj pigi citron|
 8586011841730|Chardonnay|
-8586014352066|401376 kurča grilovacie|
+8586014352066|Kurča grilovacie|
 8586014352578|Cimet mljeveni|World of Spices
 8588000003266|Oštiepok údený|Liptov
 8588001216962|Chlieb čierny pšenično-ražný krájaný balený|Gros
@@ -1929,7 +1929,7 @@
 8594046803906|Maliny|Frigoexim
 8594060005058|Muscle amino power|Amix
 8594060006338|Glutamine bcaa|
-8595096345026|Hoffman Křen|
+8595096345026|Hoffman křen|
 8600101785794|Gobova kremna juha z jurčki|Mladost|372|13.4|54.8|10.3|4|14.8|2.9|13.5||70
 8600939313602|Stark Cokolada nz mlečna|Stark|540|9|54|32|0|53|19|0.29||90
 8606003341250|Lime|Pepsi|1|0|0|0|0|0|0|0.03|330|330

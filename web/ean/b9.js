@@ -904,7 +904,7 @@
 4068706189753|Maïs craquant|All Seasons|77|2.6|12|1.7|2.8|5.5|0.3|0.26||300
 4068706394041|Gefrierbeutel|
 4068706439353|Puree de fruits pomme fraise|All Seasons|53|0.5|10|0.5|1.9|9.2|0.1|0.01||360
-4068706546105|Goldähren Dinkel-Heini Helles Dinkelmehlbrot aus 100% Dinkel 1.89€ 400g|Aldi Brot Goldähren|262|9.7|46|3.5|3.9|1.6|0.3|2.95|57|400
+4068706546105|Goldähren Dinkel-Heini Helles Dinkelmehlbrot aus 100% Dinkel|Aldi Brot Goldähren|262|9.7|46|3.5|3.9|1.6|0.3|2.95|57|400
 4069365033913|Steinofen-Baguette XXL|Goldähren|242|7.3|50|1|2.5|2.4|0.2|1.1||300
 4069365078457|Garnelen|
 4069365206713|Ragù con verdure|Just Veg!|144|4.5|6.7|11||4.7|1.3|2||
@@ -1285,7 +1285,7 @@
 5000159523257|Dips Sweets Pouch|Skittles|451|1.2|70.3|17.9||69.9|15.2|0.23||
 5000232844217|Chickpeas drained|Napolina|126|7.2|23.4|2.2|7.4|0|0.3|0.03||400
 5000237129913|Cheddar & Onion Flavour Potato Crisps|McCoy's|528|7.6|52|30|4.4|2.4|2.4|0.97|25|25
-5000237205433|Tyrells - Bramburky s příchutí hovězího hrudi a černého pepře|Tyrrell's|503.3|7.7|53|27.7|6.7|1.7|2.3|1.18|30|
+5000237205433|Tyrells - Brambůrky s příchutí hovězího hrudi a černého pepře|Tyrrell's|503.3|7.7|53|27.7|6.7|1.7|2.3|1.18|30|
 5000327710137|Rice Krispies Squares|Kellogg's|425|2.9|76.1|12.1||32.1|7.1|||112
 5000354924729|Fine egg noodles|Sharwood's|142.1|5.4|27.6|0.83|1.6|0.48|0.21|0.26|145|
 5000462162617|Bolognese pasta sauce|Tesco|39.2|1.5|6|0.7|1.7|5.4|0.1|0.61||
@@ -1984,8 +1984,8 @@
 8480000592569|Jamón cocido lonchas|Mercadona|102|19|0.9|2.5||0.9|0.9|1.9||200
 8480000641465|Sandwich de nata|Hacendado|276|4.1|42|10||23|6.5|0.43|53|800
 8586009265593|Budis|
-8586009416889|233011 čaj jablko baza|
-8586009417657|366005 káva Mistrál espresso|
+8586009416889|Čaj jablko baza|
+8586009417657|Káva Mistrál espresso|
 8586011172025|Bacon|Mecom
 8586015323065|Galéria Cabernet Sauvignon rosé|Vitis
 8586015325625|DE Luxe nealkoholické|Hubert

@@ -520,7 +520,7 @@
 4014400935622|Knoppers Coconut Bar|Storck|518|6.7|54.1|30.2||41.6|19.3|0.42|40|
 4014500514246|Fruchtjoghurt|Erdbeere
 4014500515526|Monte Snack Milchcreme-Schoko-Nuss 4er-Packung|Zott
-4014807211206|Unbekannt alk. Bier Strandräuber Naturradler Zitrone (grün) 2,0% 500ml 1,29€|EDEKA Hayunga STRANDRÄUBER Natur Radler|34|0.2|5.3|0|0|4.9|0|0.01||500
+4014807211206|Unbekannt alk. Bier Strandräuber Naturradler Zitrone (grün) 2,0%|EDEKA Hayunga STRANDRÄUBER Natur Radler|34|0.2|5.3|0|0|4.9|0|0.01||500
 4014829929158|Leberwurst||399|12|1.3|38.4||0.9|16.4|2||
 4014862074822|Black Chai Schwarztee|Oasis
 4015016015302|Haaner Apfel-Johannisbeere||27|0.5|6.4|0.5||6.4|0.1|||
@@ -586,7 +586,7 @@
 4027731000518|Lanka Brot|Land Gemacht
 4027900117702|Piment|Fuchs
 4027900244934|Frittensalz|Fuchs
-4027900445126|Schwarzkümmel ganz 55g 3.89€ 1kg 70.73€|Fuchs
+4027900445126|Schwarzkümmel ganz|Fuchs
 4029399505862|Feine Soße zu Braten Paste|Wela
 4029594001350|Johanisbeer-Spritzer|Kälterei Krämer
 4029679012806|Power bar energize|PowerBar
@@ -660,7 +660,7 @@
 4051895030982|Fresubin|
 4052206010310|Texas Thunder|Bull & Bear
 4052600001990|Sternanis|Hartkorn
-4052600102086|Hartkorn Gewürze Oregano gerebelt 20g 2.69€ 1kg 134.50€|EDEKA HARTKORN Gewürze|51.2|3.3|4.7|0.93|5.5|1.9|0.25|0.28||20
+4052600102086|Hartkorn Gewürze Oregano gerebelt|EDEKA HARTKORN Gewürze|51.2|3.3|4.7|0.93|5.5|1.9|0.25|0.28||20
 4052600204230|Burger gewürze|Hartkorn
 4052667058630|Sale|Viani
 4052917336006|Yoghurt maigre|Milbona|45|4.9|6.2|0||6.2|0|0.1||1000
@@ -1897,18 +1897,18 @@
 8585002444486|Francúzska polievka sačok|Carpathia
 8585002450630|Fleischbouillon|Maggi
 8585004500166|Batonik musli ananas|
-8585049908422|377061 chipsy solené CBA|
-8586000921030|825019 sóda bikarbóna|
-8586000922310|401170 petržlenová vňať|
+8585049908422|Chipsy solené CBA|
+8586000921030|Sóda bikarbóna|
+8586000922310|Petržlenová vňať|
 8586007541446|Csoki nyúl|Figaro
-8586009413574|366207 káva extra špeciál|
+8586009413574|Káva extra špeciál|
 8586012828358|Pistachios|Ensa
 8586015367366|Jablká Fuji Kiku 75+ I. SK čerstvé|
 8586016606662|Whisky 43%|Nestville
 8588000133574|Petz Jemne|L'ubovnianka
-8588006244038|128041 tyčinky farmárske|
+8588006244038|Tyčinky farmárske|
 8590421054406|Vejce|Albert
-8593803311814|Cottage bez příchuti|Báječny česky
+8593803311814|Cottage bez příchutí|Báječny česky
 8594014237894|Surimi tyčinky|Mylord
 8594041862854|Folded paper towel 040310|
 8594043791046|Salzkartoffeln|Express Menü

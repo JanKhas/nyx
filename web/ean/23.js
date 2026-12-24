@@ -194,7 +194,7 @@
 23066915|Gouda Holland kaas 48+ jong|Molenland|373|24|0|31|0|0|21|1.8||190
 23393059|Hähnchen Schwenksteaks|Penny|195|18.2|0.7|13.2||||||
 23521827|Rustikales Roggen Mischbrot||217|6.5|43|1||1.7|0.1|1.2||
-24027939|Zakysaná smetana , 20%|Alföldi Tej|205|2.5|3.8|20||3.8|14|0.08|40|
+24027939|Zakysaná smetana, 20%|Alföldi Tej|205|2.5|3.8|20||3.8|14|0.08|40|
 24048675|Cashew erdnuss||615|22.3|16.8|49.8||5|8.8|1.53||
 24103459|Sciroppo d'agave|Amoessere bio|290|0|69|0|4|69|0|0||360
 24855075|Glasur Zitrone|Puda
@@ -1971,11 +1971,11 @@
 8500000077603|Cafe cubano|
 8574573014051|Peanut sauce|
 8581961100067|Ya chickin curry|
-8586000923683|401161 fašírky korenie|
+8586000923683|Fašírky korenie|
 8586001763875|Kozel 12% 0.5l plech|
-8586009418531|366087 káva barista|
-8588001128227|137505 hamky racio|
-8588003559203|Smotana na slahanie|Rajo
+8586009418531|Káva barista|
+8588001128227|Hamky racio|
+8588003559203|Smotana na šľahanie|Rajo
 8588007214115|Čokokosový opus 152g 71551|
 8590421079331|Deli csta|
 8593807222307|Jogurt smetanový lesní směs|Boni
@@ -1985,7 +1985,7 @@
 8594014453027|Hořické trubičky plněné lískooříškovým krémem|Kubištovy
 8594018053155|Přílohové brambory|Bramko
 8594043796515|Tomatensuppe|Express Menü
-8594071651107|Bezlepkový medový Dortík s vlašskými ořechy|Marlenka
+8594071651107|Bezlepkový medový dortík s vlašskými ořechy|Marlenka
 8594159365155|Lindor milk puszka|
 8594181462051|Sonnenblumenkerne|Slco
 8594199710755|Jogurt malinový|Boni

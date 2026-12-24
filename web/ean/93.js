@@ -210,7 +210,7 @@
 28330899|Mini Marshmallows|Puda|334|3.2|79|0.5||69|0.1|0.02||100
 29014163|Bauern Schwarzbrot|Goldähren|191|5.2|35|1.1|10|5.7|0.2|1.1||500
 29016211|Toast Schmelzscheiben|Lisani|230|15|5.9|16|0|5.9|11|3.3|25|250
-29036691|Südtiroler Speck 400g 4.99 1kg 12.48€|Aldi IL Gusto Dell'italia|50|5.4|4.9|1||4.9|0.5|0.1||400
+29036691|Südtiroler Speck 400g 4.99|Aldi IL Gusto Dell'italia|50|5.4|4.9|1||4.9|0.5|0.1||400
 29043859|Dose Kidney-Bohnen Rot|King's Crown|97|7|11|1||2|0|0.8||255
 29066131|Edle Matjesfilet|Nordholmer Fischfass|173|13|2|13||1.8|3.1|4.9||
 29122707|Cool Sweet Potato Tortilla Chips|Marks & Spencers|485|7.5|63.3|21.3|4.8|1.9|2|0.62||
@@ -897,7 +897,7 @@
 4104420037267|Fruchtaufstrich Sanddorn|Alnatura|196|0.8|43|1.9|1.1|43|0.1|0.02||250
 4104420209299|Bauernhof nedln|Alnatura|360|12|73|1.5||0.2|0.6|0.02||
 4104420213395|Bolognese|Alnatura|101|5.1|8.2|6|1.4|8|1.9|1.6|330|355
-4104420237971|Rossmann Alnatura Kichererbsenwaffeln 100g 0.99€ 1kg 9.90€|Alnatura|385.8|19|61|5|9.3|2.1|0.7|0.42||100
+4104420237971|Rossmann Alnatura Kichererbsenwaffeln|Alnatura|385.8|19|61|5|9.3|2.1|0.7|0.42||100
 4104420243347|Weidemilch Buttermilch|Alnatura|38|3.4|4.7|0.6|0.5|4.7|0.4|0.12|250|500
 4104420244627|Ganze Tomaten geschält|Alnatura|27|1.3|4.6|0.5|1.5|3.8|0.1|0.03||400
 4104850000275|Zitrone Zitronenlimonade|Bernadett|34|0.1|8.2|0.1||8.2||0.01|500|
@@ -1968,9 +1968,9 @@
 8585004500883|Juice baton|
 8585047304851|Getrocknete Feigen|
 85852563|Weider|Weider|414|72|5.9|8.8|4.6|0.3|2.5|4.13||
-8586000923027|402035 rasca drvena|
-8586009417619|361615 pigi maxi|
-8586022772115|Oravská slanina pLatky|
+8586000923027|Rasca drvena|
+8586009417619|Pigi maxi|
+8586022772115|Oravská slanina plátky|
 8588000508051|Vaječné cestoviny|Erce
 8590421047699|Pepř černý celý|
 85924499|BioTvaroháček vanilkový|Milko
@@ -2025,7 +2025,7 @@
 8712566380435|Douceur de legumes|Knorr|37|0.9|4.8|1.6|0.7|1.3|0.9|0.72||
 8712800001171|Chocomel|
 8713047431059|Bacon|Bacon Specialist|285|16|0.5|25||0.5|13|3||180
-8713108010643|Edeka Yakult Light 1x a 6x65ml 3.66€ 1Liter 9.46€|Rewe Yakult|41|1.3|13.5|0||4.4|0|0.04|65|65
+8713108010643|Edeka Yakult Light 1x a|Rewe Yakult|41|1.3|13.5|0||4.4|0|0.04|65|65
 8713362022291|Deer Steaks|Vogely|102|22.4|0|1.2|||0.7|||
 8713576003475|Erdnussmus|Terra Sana|634|29|9.1|52|6.9|3.8|9.2|0.01|30|
 8713576003987|Pita Spelt|Terra Sana
@@ -2065,7 +2065,7 @@
 8801005133203|Soy Sauce - Jin Gold F-3|Sempio|60|8|7|0||3|0|16||930
 8801045200019|Plum Vinegar|Ottogi
 8809041320083|Red Pepper Powder|Dae Joo
-8850157405843|17000792 Bento mixed seafood snack hot&spicy|Bento|333|26|52|1.9||28|0.6|4.23|20|20
+8850157405843|Bento mixed seafood snack hot&spicy|Bento|333|26|52|1.9||28|0.6|4.23|20|20
 8850173450131|Tom Yum Soup Paste|Namjai|407|3.5|8.8|38|7.4|0.5|5.9|13.3|15|35
 8850227034515|Coconut Milk||177|1.8|3|18||1.8|15|||
 8850343010707|Pasta and Pizza Sauce Italian|Heinz|92.7|2|11.9|4.1||8|0.55|1.51|110|

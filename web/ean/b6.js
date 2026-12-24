@@ -69,7 +69,7 @@
 0084000605878|Goldmais Mexiko Mix|Bonduelle
 0097005603510|Buratino|Monolith
 0097421050806|Peanut butter performance energy bar|PowerBar|354|15.4|67.7|6.2|3.1|40|0.77|0.77|65|
-0111080009910|BBQ Schwein Spare Ribs "St. Louis Cut" Gewürzt Aus der Kühlung 1kg 6.99€|ALDI BBQ Schwein
+0111080009910|BBQ Schwein Spare Ribs "St. Louis Cut" Gewürzt Aus der Kühlung|ALDI BBQ Schwein
 0114028005302|Tilsiter Mitelreif|Coop
 0122212140470|Chocolate con leche|Nestlé|542|6.2|58.9|30.8||57.8|17.7|0.13||
 0141351516342|Vollkornreis-Gemüsepfanne|Fit2go|115.9|7|12|4.1||0.91|0.91|1.23|440|
@@ -1170,7 +1170,7 @@
 4780094930358|Devzira rice|
 4800361291446|Milo Cereal Breakfast|Nestlé|371|8.3|74.9|3|7.4|24.9|1.2|0.39||330
 4807770100406|Eggnog Cookies|Monde Nissin|438|9.2|77.7|10|1.5|42.3|4.6|0.62|130|130
-4820251361974|Zwiebak  Vinnitskie|
+4820251361974|Zwiebak Vinnitskie|
 4890008120246|Fanta Orange|Coca-Cola|32|0|8|0||8|0|0.03||
 4902201184182|KitKat Cheesecake|Nestlé
 4904670819510|Olivenöl mit herbs & spices|Kabianis Family
@@ -1398,7 +1398,7 @@
 5900334003638|BIO mus 100%|Tymbark|55.5|0.6|11.8|0.3|1.6|11.3||0|100|100
 5900344009910|Kurki sałatka|Lisner|245|2.4|13|20||5.5|2||140|
 5900352015798|Oranżada czerwona|Hellena|19|0|4.4|0||4.3|0|0.04||
-5900396012982|233401 Babička Lesná malina|
+5900396012982|Babička Lesná malina|
 5900397734838|Fasolka po bretońsku z boczkiem i kiełbasą|Łowicz|87|4.5|9.4|2.5||2.9|0.9|1|290|580
 5900397757622|Ala Drożdżówka Z Jabłkiem I Kruszonką|Łowicz|111|1.2|24|0.8||23|0.1|0||
 5900446016694|Sok Jabłko Rabarbar||39|0|9.2|0|0|8.7|0|0||
@@ -1446,7 +1446,7 @@
 5903973221302|Magnat kerámiafesték foltálló beltéri falfesték fehér gyémánt|
 5904000028086|Express top ALE czad satyna|Dek
 5904123506102|Kiełbasa Dojrzewająca|ZMB Białystok|143|25|1.5|3.9||1.1|1.4|3.35||
-5904730438582|10030 pinta a ja pale ale|
+5904730438582|Pinta a ja pale ale|
 5905108802998|Muesli perfect 10||370|11|55.6|9|11.5|25.2|2.2|0.28|50|
 5905187114678|X-CUT, Ser-Cebula|Crunchips|524|5.8|51|32|4.5|1|2.6|1.9||
 5905248422582|Flaki Tradycyjne|Kogoot|67|5.3|4.3|3.1|||||530|
@@ -1914,11 +1914,11 @@
 8586024422070|Údená krémová|Lunter
 8588000066742|Ovsené vločky výberové|Mlyn Sturovo
 8588005312950|Jablká Jonaprince 70+ I. SK čerstvé|
-8588008048054|131450 Mini placky špaldové polomačane|Smiley
-8590077113014|Chlebova pšenicna mouka hladka|Penam
+8588008048054|Mini placky špaldové polomačane|Smiley
+8590077113014|Chlebová pšeničná mouka hladká|Penam
 8591113030838|Zázvorový sirup|Kitl
 8592206342838|Opočensky jogurt meruňka|Bohemilk
-8594024490166|Jogurt Bílý|La Formaggeria
+8594024490166|Jogurt bílý|La Formaggeria
 8594045924022|Mátový sirup|Hostětínský mošt
 8594205651638|Snuggs Menstruatieondergoed|
 8595126600118|Batáty|

@@ -441,7 +441,7 @@
 4006040290391|Familia Tomatensauce|Rapunzel|31|1.3|4.6|0.5|1.3|3.6|0.1|0.5||550
 4006040314967|Studentenfutter|Rapunzel|477|11|39|30|6.7|34|4.9|0.03||
 4006099438423|Manzanilla Oliven, Grün Ohne Stein|Picanto|172|1|0|18||0|3|4.58||170
-4006181003607|Kartoffel-Lieblingspuffer-24.06.22/2,99€|Schwarmstedter|120|2.9|21|2||0.3|0.2|0.95||600
+4006181003607|Kartoffel-Lieblingspuffer-24.06.22|Schwarmstedter|120|2.9|21|2||0.3|0.2|0.95||600
 4006196080983|Gebackene Bohnen|Mamma Lucia|70|4.3|10|0.5|4.2|2.8|0|0.88||400
 4006237642071|Ratatouille|Oryza|85|0.8|9.5|4.4||5.3|1.9|0.75||
 4006259009111|Rheinische Schinkenwurst|Sauels|300|11|1|28|0|1|11|2||400
@@ -1950,7 +1950,7 @@
 8594004172631|Fenchel Anis Kümmel Tee|Kaufland Bio
 8594004173911|Fencheltee|Kaufland
 8594009063767|Losos ve vlastní šťávě|Nekton
-8594038131031|Kysnuta Knedľa|Lef
+8594038131031|Kysnuta knedľa|Lef
 8594071248727|Suc de taronja|Carrefour BIO
 8595012002903|Gewürz Mischung für Kartoffelpuffe|Avokádo
 8595602564439|Brit digestive|

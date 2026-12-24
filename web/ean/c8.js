@@ -1886,15 +1886,15 @@
 8445292636360|Sublime Crispy|Nestlé|535|3.5|64|29.5|||16.5|0.35|20|
 8480000050632|Arroz Largo|Mercadona|347|6.5|78|0.8|1.5|0.5|0.3|0.1||1000
 8480000197320|Sal Yodada Fina|Hacendado
-8584002709960|447046 semienka pomaranč|Dr. Oetker
+8584002709960|Semienka pomaranč|Dr. Oetker
 8585002412744|Hochzeits Suppe|Maggi
 8586027395784|20g Protein Bar Cookies & Cream|GymBeam
-8588001821128|Taveny syr|
+8588001821128|Tavený syr|
 8588006634952|Bolonská/Boloňská omáčka|Fajné od ManaRoots
 8590700783560|Seigle et céréales|Épi d'or
 8594006825160|Jemně perlivá s příchutí Citrus Mix|Poděbradka
 8594009213896|Paprika edelsüß|Vegana
-8594009923016|Krusovice Royal Premium Pilsner|
+8594009923016|Krušovice Royal Premium Pilsner|
 8594009924808|Heineken 12° vr. SK|Heineken
 8594073176264|Carnatine|
 8594073177544|Carnitine 3000 Shot, pomeranč|Nutrend

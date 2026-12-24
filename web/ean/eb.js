@@ -1951,7 +1951,7 @@
 8590421051627|Bio jogurt jahoda|
 8594001192939|Maxínek|Bersi cereal
 8594001691371|Tataráček|Simply Fresh
-8594001691883|Bôčiková natierka|CBA
+8594001691883|Bôčiková nátierka|CBA
 8594035222251|Alpský povidlový knedlík s jemným krémem|Apetit
 8594073179371|100% when protein|Nutrend
 8594199500011|Kozí jogurt|sýrárna Jezeřany-Maršovice

@@ -632,7 +632,7 @@
 4027400148442|Gewürz Ketchup Knoblauch|Hela|142|1.1|32.6|0.3||29.5|0|2||300
 4027400733402|Pfeffer Schwarz gemahlen|
 4027468000218|Senf und Meerrettich||95|5.3|9.9|3.8||1.6|0.21|2.48||125
-40279770|Oregano 10g 3.99€ 1kg 399€|Fuchs
+40279770|Oregano|Fuchs
 4028042515418|Geflügelsalat|Schwarzbach Feinkost
 4028286701530|Brombeeren|Hainich
 4028856010970|Farfalle|GustoBello
@@ -709,7 +709,7 @@
 4047247593434|Schweinskopfsülze|Landbeck
 4047247620826|Corned Beef|Landbeck|232|24|0.5|15|0|0.5|6|1.5||340
 4047247639002|Riesengarnelen|
-4047247714266|Aldi Pilze Austern Pilze 150g 2.22€ 1kg 14.80€|ALDI Gemüse
+4047247714266|Aldi Pilze Austern Pilze|ALDI Gemüse
 4047247737050|Veganes Grillsteak - Französische Kräuter|BBQ|324|9.2|8.2|27||4|2.4|1.5||160
 4047247765978|Waffelbecher|Biscotto Aldi
 4047247922906|Oregano|
@@ -1002,7 +1002,7 @@
 4255719327450|Light Gourmet Sauce Sea Salt Pepper Mayo|More Nutrition|97.5|1.5|5.9|7.2|1.5|1.5||4.25|15|285
 4260003081178|Dinkel Brot||348|13.2|61.1|4||1.1|0.52|2.21||
 4260011993050|Café de Paris|Herrmann
-4260011993562|Gourmet-Kräutermix 125g 3,99€ 100g 1kg 31.90€ Gtin 4260011993562|Herrmann Gewürze Premium Qualität
+4260011993562|Gourmet-Kräutermix|Herrmann Gewürze Premium Qualität
 4260012979930|Bio Hafer Schoko porridge|Alnativ|389|12|58|10|9.4|9.2|3.4||30|
 4260014353370|Rapskernöl|
 4260014461914|Vollkornbrot Sauerteig|Streich-Mühle|325|10.3|60.9|1.9||1|0.3|||
@@ -1956,11 +1956,11 @@
 8480017079770|Yogur griego natural azucarado|Día|135|2.6|11|9||11|6.1|0.12||750
 8480017311962|Yogur High Protein Stracciatella|Dia Lactea|53|9.6|2.5|0.5||2.5|0.3|0.14|120|480
 8549110009562|Green Cie Tea|Lipton|15|0|3.7|0||3.5|0|0.02||
-8584008101850|Zmes na spagety|
+8584008101850|Zmes na špagety|
 8585002437594|Pikant gulášová polévka|Maggi
 8585002438874|Bouillon KUB BIO Boeuf|Maggi
-8586000920026|397114 paprika štipľavá|
-8586010423258|137252 vepysnack spojené|
+8586000920026|Paprika štipľavá|
+8586010423258|Vepysnack spojené|
 8586020104154|Bagietka grillowa|
 8586021150938|Věnečky žloutkové|Pečivárne Liptovský Hrádok
 8586022086618|Kümel, ganz|
@@ -1978,10 +1978,10 @@
 8594045606362|Tradiční sádlo se škvarky a smaženou cibulkou|Brick
 8594064070106|Dr rougier|
 8594159531482|Carbon jet gain|Amix
-8594159534810|L-Glutamine BCAA Lesní ovoce|Amix Production
+8594159534810|L-Glutamine BCAA lesní ovoce|Amix Production
 8595012061146|Assaisonnement pour salade|Avokádo
 8595019510234|Gemüsepfanne|
-8595072600026|835016 tortove zele|Dr. Oetker
+8595072600026|Tortove želé|Dr. Oetker
 8595072619738|Aroma vanilka|Dr. Oetker
 8595602539994|Mineral ham|Brit
 8595717710042|Protein pancake waffle mix vanilla & milk chocolate|Vilgain

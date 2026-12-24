@@ -440,7 +440,7 @@
 4002631016715|Mixery Iced Blue|Karlsberg
 4002674045451|Sellerie Salz|Ostmann
 4002674101515|Kardamom|Achterhof
-4002674122251|Edeka Gewürze Ostmann Fuchs-Gruppe Einmachgewürz 30g 1,89€ Inhalt: 0.03 kg|Fuchs-Gruppe
+4002674122251|Edeka Gewürze Ostmann Fuchs-Gruppe Einmachgewürz|Fuchs-Gruppe
 4002781099019|(Himbeeren)|Küfa|382|0|95.5|0||68.6|0|0||200
 4002846033675|Guarana|Mio Mio
 4002890002955|Feine Trüffel & Pralinen|coop Feine Lebensmittel|471.4|6.1|51|27||48|15|0.1||100
@@ -1535,7 +1535,7 @@
 5900864739595|Rührteigboden|Dan Cake
 5900907006219|Eingelegte Gurken sauer|Nasza Spiżarnia|10|0.6|0.7|0.5||||0||
 5900915013131|Czekolada Z Bakaliami|Terravita|524|8.3|56|29||54|16|0.17|21|
-5900928088331|377026 Tortilla chips sajtos||441|6|52|22|5.9|4|2|1.2||
+5900928088331|Tortilla chips sajtos||441|6|52|22|5.9|4|2|1.2||
 5900983002891|Ciasto czekoladowe w proszku|Bakalland
 5901028919051|Mieszanka w stylu azjatyckim|K-Classic|75|2.5|6.9|3.4|3|5|0.4|0.94||
 5901044036107|Sos Amerykański|Roleski|429|1.3|8.6|43||5.9|3.3|1.57||
@@ -1629,7 +1629,7 @@
 5997010304011|Majonez|Univer|640|1|5.4|68||4.1|8|3.5||
 5997264167691|Mirinda zero sugar|
 5997523316235|Beef Aromatic Spicy Soup|Cup Noodles
-5997603581195|852407 Econatural 2.300 wipers|
+5997603581195|Econatural 2.300 wipers|
 5998201200907|Teavaj|Tolle|754.1|0.5|0.6|83.3||0.6|51.6|0.03||100
 5998202963467|Szezámmagos Rántott Csirkemell|Nádudvari|197|13|17|8.5||0.5|1.3|1.38||
 5998817532171|Corona Extra|Corona
@@ -1670,7 +1670,7 @@
 6420103906315|Norwegian smoked fjord trout|Ocean Fish|171|22.4|0.2|9||0.2|1.7|0||100
 6425929000971|Creveti|Sushi Expert|60|14.7|0|0.1|0|0|0|0.88||
 6430042861835|Glögi|
-6921211102731|17000132 Mentors sour mix fruits flavours|Mentos
+6921211102731|Mentors sour mix fruits flavours|Mentos
 6936381703435|Rojo tiras|
 6939216510475|Black rice|
 6971138831115|Lizajk|
@@ -2000,7 +2000,7 @@
 8480000209931|Yogur líquido natural 0%|Hacendado|26|3.2|2.9|0|0|0|0|0.15||1000
 8585000902667|Tekov cheese grill smoked|Levmilk
 8586000822795|Jablková přesnídávka s vanilkou|Ovko
-8586000922891|401342 kor bravčové pečené|
+8586000922891|Korenie bravčové pečené|
 8586026280715|Medveď colagen|
 8588003411211|Mini zipser grill sausage thin|Tauris
 8588005312523|Rajčiny strapcové SK čerstvé|
@@ -2011,7 +2011,7 @@
 8593803342603|Madeland tavený sýr 40%|Madeta
 8593837273355|Trenčanské párky s fazolí|Hamé
 8593893730571|Kyselé rybičky|JOJO
-8594003352331|Jantarový Ležák 12|Bernard
+8594003352331|Jantarový ležák 12|Bernard
 8594004491275|Rýže natural|Lagris
 8594036150539|White Widow Canabis|Loʻr Special Drinks
 8594044248075|Mini burgery candy|
@@ -2019,7 +2019,7 @@
 8594052737035|Maliny kúsky / gris|Holoubek a pravnuci
 8594186080779|Tmavý chléb bez lepku s příměsí qinoa mouky|Rinnovare
 8594404009995|Kingswood Original|Kingswood
-8595072632843|371255 mak|Dr. Oetker
+8595072632843|Mak|Dr. Oetker
 8595139743499|Brusinky|Hamé
 8595139797515|Ovocná svačinka broskev|Hamé
 8595240909579|Fazolová vege pomazánka|
@@ -2102,7 +2102,7 @@
 8720182075147|Sour cream und onion crunch||425|14|58|14|9.4|7|1.3|1.3||
 8720182347275|Gulaschsaft|Knorr
 8720182681355|Delikát Ételízesítő|Delikat|114|3.7|20|1.8|2|13|0.2||2.3|
-8720256082187|Granola chocolate crunch|Holie&amp;#039;s|360|12|52|8|16.6|3.8|1.1|0|30|350
+8720256082187|Granola chocolate crunch|Holie's|360|12|52|8|16.6|3.8|1.1|0|30|350
 8720301100811|Thai Chili Peanuts|Golden Turtle|482|22|43|23|7|14|5.3|1|140|140
 8721201915659|Knorr championsaus|Knorr
 8721274646283|Signature Antep fıstığı|Magnum|351.4|5|31.4|22.9||30|14.3|0.27|70|

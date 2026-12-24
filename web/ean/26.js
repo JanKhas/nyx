@@ -226,7 +226,7 @@
 29043750|Grüne junge Bohnen|King's Crown
 29050406|Mandarinen Kalamansisaft|Pure Fruit|50|0.8|9.9|0.5|0.36|9.9|0.1|0.01|250|1000
 29067046|Meister Bratwurst|Landbeck|286|14|1|25||1|10|2|90|540
-29067558|Rohschinken 2.79€ 1kg 14.94€|Gut drei Eichen
+29067558|Rohschinken|Gut drei Eichen
 29089574|Beef Burger|Jack's Farm|211|20|1|14||0.3|7|1.3||
 29516582|Pesto And Parmesan Genovese Style Focaccia|M&S Food The Bakery|350|9.7|38.2|16.8|3.6|2.2|3.4|0|110|
 3011360084774|Bouillon Cubes Pot-au-Feu Dégraissé 12 Cubes|Knorr
@@ -861,7 +861,7 @@
 4101820356646|Prosciutto Cotto|Farmländer|112|20|1|3||0.9|1.2|1.9||200
 4102560050214|Vita ACE|Rhön Sprudel|42|0.5|10|0.5||10|0.1|0.01||750
 4102610504742|Medium|Rhodius
-4103080050470|Edeka Hayunga alk. Bier Flensburger Winterbock 6x330ml 1,69€ 5,12€/l|Edeka Flensburger
+4103080050470|Edeka Hayunga alk. Bier Flensburger Winterbock|Edeka Flensburger
 4104060031526|Haltbare Bio-Ziegenmilch|Andechser Natur|59|3.1|4.4|3.2|0|4.4|2.1|0.2||1000
 4104420142886|Puderzucker|Alnatura|388|0.5|97|0.5|0.5|97|0.1|0.01||
 4104420145702|Kokosöl|Alnatura|819|0.5|0.5|91|0.5|0.5|86|0.01||400
@@ -1096,7 +1096,7 @@
 4311501210918|Geflügelfond|Edeka Herzstücke
 4311501757222|Erdbeer Rhabarber Marmelade|Edeka Gut & Günstig|231|0.4|55.4|0.1|0|55.3|0|0||450
 4311532173862|Orangen|Navel Gold
-4311532530726|Mini Pak-Choi 2.99€|Edeka Gemüse
+4311532530726|Mini Pak-Choi|Edeka Gemüse
 4311596609574|Petersilie|
 4311605494054|Chianti 2021 Italien trocken zu Pizza, Nudelgerichten und mildem Käse|
 4311605494566|Glühwein Rot|Winzer
@@ -1927,20 +1927,20 @@
 8480017743398|Arroz Tres Delicias Tradicional|Día|133|4.8|23.3|2.1|0|0.8|0.7|0.54||700
 8500042070310|Beyond meat|Beyond Meat|265.5|17.7|9.7|17.7||0|7.1|1||
 8585004502566|Proteine sport bar white coating|
-8586000923430|265230 kôpor|
-8586009416230|233252 čaj sedem bylín|
-8586009416742|361332 čaj priedušky|
-8586011415078|397159 Paprika sladká|CBA
+8586000923430|Kôpor|
+8586009416230|Čaj sedem bylín|
+8586009416742|Čaj priedušky|
+8586011415078|Paprika sladká|CBA
 8586019502374|Gastro krájana údená slanina 500g V8|
-8588004316966|361546 čaj vianočný|
-8590421627686|Jogurt selsky jahoda|Albert
+8588004316966|Čaj vianočný|
+8590421627686|Jogurt selský jahoda|Albert
 8592084419622|Krupicová příchuť vanilka|Sunar
 8593875910694|Non-alkoholic beer with a flavour of mountain herná|Holba
 8593893749030|Kokos s mandlemi|Orion
 8594001042470|Čínská směs zeleniny|Nowaco
 8594001696550|Rajčatový protlak|Hamé
 8594006968614|Kakao na vaření|Mocca
-8594014869798|Nutrend Protein Vanilka|Nutrend
+8594014869798|Nutrend Protein vanilka|Nutrend
 8594043010086|Pohanková mouka|
 8594044448550|Vídeňský párek s fazolemi|Karlova Koruna
 8594057147174|Gulasch Gewürz|Pohoda

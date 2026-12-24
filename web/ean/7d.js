@@ -207,7 +207,7 @@
 2839997007741|Vepřová panenská svíčková obalená ve slanině|Řezníkova čerstvá porce
 2892019001981|Tofu uzené|Sunfood
 29026173|Kiwi Hayward|Hellenic Coop Vama|60.5|0.88|11|0.6|2.4|8.9|0.13|0.01||1000
-29027965|Aprikosen 500g 2.79€ 1kg. 5.58€|Aldi Obst|45.9|0.81|9|0.25|1.7|6.7||0.01||500
+29027965|Aprikosen|Aldi Obst|45.9|0.81|9|0.25|1.7|6.7||0.01||500
 29029501|Pfeffer Braten Aldi Nord 1 Scheibe|Rolffes
 29030781|Serek Homogenizowany naturalny|Stąd takie dobre|113|7.2|4.2|7.5||3.1|5|0.04||400
 29054589|Porridge Apfel-Zimt|Gletscherkrone|109|2.6|19|2.1||6.1|0.3|0.16|225|325
@@ -364,7 +364,7 @@
 4000161200253|Nach mich Ich bin der Frühling|Niederegger|496|9.2|42|31.3||39.7|8.4|||
 4000177168509|Red Fruits|Capri-Sun|40.8|0|10.2|0||10.2|0|0|200|200
 4000177819005|Cola Mix|Capri-Sun|32|0.5|7.8|0.5|0|7.7|0.1|0||200
-4000186040445|Bon Appétit" Cheese Croutons|Leimer|448|10.5|58.4|18.5||5.1|9.4|3.8|100|100
+4000186040445|Bon Appétit Cheese Croutons|Leimer|448|10.5|58.4|18.5||5.1|9.4|3.8|100|100
 4000242001533|Feingebäck|
 4000264000125|Prinzen Rolle|De Beukelaer|491|6.1|68|21|3|35|14|0.3|23.5|400
 4000266130301|Knack Esspapier|Hoch|360|9|78|0.9||1|0.3|0.02|52|
@@ -792,7 +792,7 @@
 4061458022781|Nudel-Hüttenpfanne - Spätzle in Champignonsauce|Alpenschmaus|140|4.3|24|2.9||1.9|1.4|1.3||151
 4061458026109|Nussecken|Meine Kuchenwelt|520|8.1|45|33||28|11|0.08|44|176
 4061458030205|Premium Stracciatella|Mucci|227|2.3|27|12||25|7.8|0.1||1000
-4061458046077|Hofburger Cremia Mit Frischkäse Natur Aus der Kühlung 1.19€ 175g Packung 1kg|Bonifaz Kohler|226|5.2|3.3|21||3.3|13.9|0.8||175
+4061458046077|Hofburger Cremia Mit Frischkäse Natur Aus der Kühlung|Bonifaz Kohler|226|5.2|3.3|21||3.3|13.9|0.8||175
 4061458046589|Grand Légère Schnittkäse - leicht & mild|Rol de Trèfle
 4061458047357|Erdbeer-Cranberry Fruchtaufstrich|Gourmet Finest Cuisine|178|0.5|41|0.5||41|0.1|0.03||250
 4061458048125|Pizza salami|Pizz'Ah|243|9.7|31|8.3||3.7|3.2|1.1|350|1050
@@ -1604,7 +1604,7 @@
 5999564046461|Halkollagén peptid|
 5999566101373|Protein porridge|Viblance|359|15|54|8.3|8.7|16|1.5|0.03|50|
 5999862472061|Pikáns Mac And Cheese|Fresco Forno|186|6.5|24|6.8|||3.9||320|
-5999880414333|368153 cafetero 3inl|
+5999880414333|Cafetero 3inl|
 5999886623357|Narancsos-Fahéjas|Majomkenyér|441|5.8|56.1|25.3|2.1|24.9|13.4|||
 6001068579709|Lactogen 1|Nestlé
 6009218297725|Potatoes|Pick 'n' Pay
@@ -2005,7 +2005,7 @@
 8480000675965|Serum z kwasem hialuronowym i ceramidami Deliplus Hidrata|Deliplus
 8480017026941|Gouda en lonchas|Día|336|23|0.3|27||0.3|17|1.8||200
 8584002008957|Puding v prášku s vanilkovou příchutí|Dr. Oetker
-8585002484093|Bouillon KUB BIO Légumes|Maggi
+8585002484093|Bouillon KUB BIO légumes|Maggi
 8586016600189|Whisky 6 y. o. 40%|Nestville
 8588004733565|Kačacia pečeň|
 8588008312445|Zeler očistený kocky 1 x 1 cm|
@@ -2075,7 +2075,7 @@
 8720182813565|Saladmix bieslook-ui|Knorr|307|3.8|49|4.4|6.2|30||||24
 8720574840957|Vegan mild caramel sea salt chocolate|Lovechock|551|1.4|59|34|1.6|42|20|0.83||70
 8721317700477|Italian Herbs Aromat All Purpose Seasoning|Knorr|215|11|28.6|7.3|5.6|19|2.8|||
-8721398695037|Kulturheidelbeeren 500g 2.99€ 1kg 5.98€|EDEKA OBST Mein Beerenglück
+8721398695037|Kulturheidelbeeren|EDEKA OBST Mein Beerenglück
 8721800080253|Leerdam original meule|Leerdammer
 8722700092285|Stoomgroenten MIX 300gr Carottes Brocoli Et Romanesco|Iglo|48|2.2|3.7|2|3.2|3.6|0.1|0.39||300
 8722700109693|Fonds Brun Lié Faible Teneur en Sel déshydraté Boîte 1kg jusqu'à|Knorr

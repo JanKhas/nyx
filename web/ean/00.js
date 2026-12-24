@@ -479,7 +479,7 @@
 4006040125440|Rosinen|Rapunzel|331|2.8|75|0.6|5.4|75|0.1|0.01||250
 4006229351424|Salami Picant|K-Classic|306|19|1|25|0.9||10|0.01||
 4006272400384|Eier|
-4006402071552|Almzeit cremig-wuerzig 3.30g 3.99€ 1kg 12.10€|Bergader|307|20|0.5|25|0|0.5|17|1.97||330
+4006402071552|Almzeit cremig-wuerzig|Bergader|307|20|0.5|25|0|0.5|17|1.97||330
 4006581016832|Alberto Caffe Crema Pads|
 4006639029760|Delikatess Leberwurst|Stockmeyer
 4006643011072|Creamy Protein Shake Coconut Flavour|Multipower|366.7|76.7|6.3|3.3||4|2|1.15|30|
@@ -703,7 +703,7 @@
 4046802206208|Milchreis Klassische Art|Mondamin|115.4|3.5|22|1.4|0.5|8.4|0.8|0.11|210|
 4047187001600|Selam||369|18.5|0.7|32.2||0.3|12.1|2.7||
 4047247366656|Snack Mäuse Ketchup Geschmack|Sun Snacks
-4047247496704|Aldi Frantastique Salami 250g mit Edelschimmel luftgetrocknet 250g 2.89€ 1kg|Frantastique|455|25|1|39||0.5|17|4.5||250
+4047247496704|Aldi Frantastique Salami 250g mit Edelschimmel luftgetrocknet|Frantastique|455|25|1|39||0.5|17|4.5||250
 4047247717120|Flying Power Energy Zero|Flying Power|3|0|0|0||||0|330|330
 4047247894784|Hähnchenbrustfilet|Güldenhof|108|21.2|1|2||0.8|0.7|||150
 4047247896320|Mini-Kabanossi XXL|Böklunder|379|24|1|31||1|12|3.8||300
@@ -1431,7 +1431,7 @@
 5900073021696|Snack Festival Cornados (Jalapeño Cheese)|Przysnacki|509|5.6|52|30|4.1|6.8|2.4|2.07||
 5900073400576|Chips faliste|Top|542|5.7|49|35||2.3|16|1.5|30|200
 5900102021376|Wafle waniliowe bez cukru|Wawel|474|9.8|51|28|1.2|12|15|||
-5900120064256|Ser Edamski (|Światowid
+5900120064256|Ser Edamski|Światowid
 5900143000064|Uszka z kapustą i grzybami|Kotwica|221|7.1|46.8|1.3||0.1|0.2|0.42||250
 5900180001024|Ketchup Pikantny|Krzepki Radek|95|0.9|23.5|0.3|2|14.5|0.1|1.28||
 5900197027840|Deser kokosowy o smaku kawowym|Go Vege|97|0.5|18|2.5|0.3|9|2.3||150|150
@@ -1650,7 +1650,7 @@
 7612100014080|Choc Ovo mini|Ovomaltine|432|10|65|13|4.6|50|7.3|0.8|7|7.5
 7612381000192|Vollkorn/Grahammehl|3418 Rüegsbach|338|13.5|61|2||0.5||||1000
 7613030008576|Marché: Gemüse-Mix: Ratatouille|Findus|62|1.6|7.3|2.4|2.3|3.9|0.6|0.08|120|600
-7613033511424|Nestlé Hořká čokoláda|Nestlé|536|4.2|55.4|31.3|8.1|53.1|18.3|0.01|25|300
+7613033511424|Nestlé hořká čokoláda|Nestlé|536|4.2|55.4|31.3|8.1|53.1|18.3|0.01|25|300
 7613034089984|Opti pro 2|Nestlé
 7613035258624|Tomaten-Hack Pfanne|Maggi
 7613035412736|After meal|Nestlé
@@ -1964,14 +1964,14 @@
 8585002418944|Maggi|Maggi
 8586000514560|Lahůdka čokoláda-višeň|Boni
 8586000515840|Jogurt s vanilkovou príchuťou 0.9% tuku|
-8586000920064|397160 paprika sladká Magyar|
-8586000923904|401345 provensálske korenie|
-8586009415936|366049 káva štandard|
-8586014356224|401274 krkovička korenie|
+8586000920064|Paprika sladká Magyar|
+8586000923904|Provensálske korenie|
+8586009415936|Káva štandard|
+8586014356224|Krkovička korenie|
 8586018184960|Chia|Naturalia
 8586022086144|Gril bravčové|Mäspoma
 8588000086528|Zucker Sticks|
-8588004918016|Kukuřičné trubičky plněné pistaciovou příchutí|Balila
+8588004918016|Kukuřičné trubičky plněné pistáciovou příchutí|Balila
 8590345423104|Ciabatta caprese|Billa Ready
 8592373064960|Petržlen koreňový čerstvý|
 8593807056896|Pierot čokoláda oříšek|Olma
@@ -1983,7 +1983,7 @@
 8594014239232|Aljašská treska|Dle Gusta
 8594070751488|Kebab crf|
 8594196133120|Cannabis chewing gums|
-8595072618496|396031 Aróma rumova|Dr. Oetker
+8595072618496|Aróma rumova|Dr. Oetker
 8596690005248|Mandle s bílou čokoládou|Bery Jones
 8600037998336|Cream soda|Pepsi
 8606018618880|Pralines & Cream|Nirvana|266|2.7|33|13|0.5|29|8.6|0.2||

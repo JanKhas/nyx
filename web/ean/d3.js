@@ -666,7 +666,7 @@
 4047247035859|Getrocknete Tomaten|King's Crown
 4047247058643|Edelmarzipan Baumstamm||498|7.2|55|27||54|7.8|0.04||150
 4047247156691|Aldi Delikato Delikatess Senf Mittelscharf|Delikato|143|6.6|4.5|8.3||4.5|0.6|5.6||200
-4047247714259|Aldi Pilze Kräuterseitelinge 150g 1.99€ 1kg 13.27€|ALDI Gemüse
+4047247714259|Aldi Pilze Kräuterseitelinge|ALDI Gemüse
 4047777148883|MF Ziarna dla Papug z Jodem|
 4047777156307|RN country scandinavia|
 4047777256403|SG Adult insekty kot 300h|
@@ -903,7 +903,7 @@
 4250031302611|Mag 250||16.6|0.1|2.5|0.1||2.5|0.1|0||
 4250031350995|Protein Bar Chocolate Coffee|All Stars|374|36|28.7|14.9|8.9|3.9|8.9|0.6|50|50
 4250072805331|Chili Flocken|HES
-4250085778899|Bio Kichererbsen (|Green organics|72|4.3|8.6|1.3||0|0.1|||240
+4250085778899|Bio Kichererbsen|Green organics|72|4.3|8.6|1.3||0|0.1|||240
 4250233414099|Zwiebel rot gewürfelt|
 4250239124947|Pilz bande||509|6.6|64|25||39|22|0.75|600|
 4250239125203|Coco Erdbeere-Geschmack|Maikai|34|0|8.4|0||7.9|0|0.05|280|280
@@ -1236,7 +1236,7 @@
 5052004042451|Irish Angus Beef Burgers with Seasoning|Tesco Finest|247|23.1|2.1|15.9|1.1|0.4|7.2|0.59|91|
 5052910216915|Chicken|Tesco|179.2|22.6|1.8|9.1|||2.6|0.43|125|
 5053827111379|Special K Chocolat Noir|Kellogg's|397|8.4|75|5.9|5.1|21|3|0.8|30|580
-5053827163347|Crunchy Müsli (|Kellogg's
+5053827163347|Crunchy Müsli|Kellogg's
 5053947492563|Chicken Stock|Tesco Finest|13|2|0.1|0.4|0.5|0.1|0.1|0.7||
 5054268869843|Crunchy Cookie Cereal|Tesco|386.7|8.7|77.3|3.7|5.3|22|0.67|0.33|30|325
 5054269006803|Garlic And Coriander Naans 2 Pack|Tesco|261|7.6|45.9|4.6|3|4.4|0.5|0.78|65|
@@ -1893,12 +1893,12 @@
 8480000227027|Com fruta|Hacendado|53|4.5|5.7|0.1|1.6|5.3|0|0.1||1000
 8480000260307|Lentejas|Mercadona|89|8.2|10.7|0.4||0.5|0.1|1||570
 8585002441683|Zwiebelsuppe|Maggi
-8586000920019|397141 paprika sladká|
-8586002390483|Pohánkové Vločky neochutené jemné|Mrianna
+8586000920019|Paprika sladká|
+8586002390483|Pohánkové vločky neochutené jemné|Mrianna
 8588000105427|Cinnamon whole|Mäspoma
 8588001651923|Relax|DrWitt
 8590132518099|Rozmarín sušený|Kotányi
-8593807255763|Jogurt Bio Jablko/Hruška|Olma
+8593807255763|Jogurt Bio jablko/Hruška|Olma
 8593807736019|Florian hořká čokoláda limitovaná edice|Olma
 8594033271763|Arašidová pochúťka|Coop
 8594057142483|Kümmel Ganz|Pohoda

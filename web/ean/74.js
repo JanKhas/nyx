@@ -738,7 +738,7 @@
 4047247471220|Aldi Nord Käse Hofburger Frischkäse Balance 30% weniger Fett Wärmebehandelt|Hofburger|190|7.8|3.3|16||3.3|10|0.8||300
 4047247515252|Dessert Sauce Vanille|
 4047247622004|Antipasticreme - Dattel-Curry|Kühlmann|274|3.5|13|23|1.3|11|13|3.25||150
-4047247994996|Meine Metzgerei Spanferkelleberwurst Aus der Kühlung 150g 1.79€Packung 1kg|Aldi Meine Metzgerei
+4047247994996|Meine Metzgerei Spanferkelleberwurst Aus der Kühlung|Aldi Meine Metzgerei
 4047247996532|Waffel Teig trocken|Trader Joe
 4047329256820|Delikatesse Landschinken|Farmländer
 4047777228660|RN KOT Sen Kurczak&wołowina|
@@ -1993,7 +1993,7 @@
 8480000512116|Queso crema azul|Hacendado|235|4.9|5.3|21||2.2|15|1.5||
 8480024735348|Albóndigas con guisantes|Alteza|146|6.5|7.8|9.8||1.3|3.4|0.8||
 8585002450036|Soupe à l'Oignon Maggi - Boîte de 800g pour 16 L soit 80 assiettes|Maggi
-8586009412980|233280 čaj na chudnutie|
+8586009412980|Čaj na chudnutie|
 8586024621428|Zinco chelate|GymBeam
 8588004041844|Močenský tekvicový pšenično-ražný chlieb|Pekáreň Močenok
 8588007130484|Ashwaganda|GymBeam

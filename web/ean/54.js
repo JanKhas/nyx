@@ -210,7 +210,7 @@
 29002580|Tee Runde Akt holländisches Gebäck|Biscotto|548|6|69|19.2||29|11|0||380
 29027156|Reis-Waffeln mit Joghurtglasur|Gletscherkrone|478|8.1|66|20||32|17|0.22||150
 29030484|Zwiebel-Leberwurst|
-29061716|Peperoni Mix 50g 0.99€ 1kg 18.00€|ALDI Gemüse
+29061716|Peperoni Mix|ALDI Gemüse
 29081684|Kürbiskerne|
 29131860|Himbeeren|
 3017624073300|Tic tac|Tic Tac
@@ -1095,7 +1095,7 @@
 4260666651220|Stoffwechselshake Schokolade|Metaflow
 4260667062612|Chipz! Sweet Chilo Pepper|4BRO|542|6|51|34||2.2|16|1.3||125
 4260677601108|Vegan Protein 7k+ Intense Vanilla|Sunday Natural|379|71|12|3.8|6|1.8|1|0.34|30|
-4260683853652|Küchenreiniger-Tabs (9er-Pack) 9 Tabs für je 500 ml Küchenreiniger 9,99 € 0,22|Everdrop
+4260683853652|Küchenreiniger-Tabs (9er-Pack) 9 Tabs für je 500 ml Küchenreiniger|Everdrop
 4260686520148|Banana Montana Smoothie Bowl||400|9.2|57.3|11.5||27.9|3.7|0.63||
 4260686521428|Cocohontas Smoothie Bowl||473|10.6|45|25|13|18.1|20.8|||
 4260701926740|Shape shake Vanilla|Foodspring|336.7|35|31.7|4.2|15|3.7|0.83||60|
@@ -1920,12 +1920,12 @@
 8480000677716|Bocados marinados|Hacendado|103|17|1.7|2.1|4.5|0.5|0.4|1.4||
 8480017154132|Pan de molde integral 15 cereales y semillas|Día|295|10.5|45.8|6.6|5.2|3.7|0.9|1.1|33.8|675
 8480017506900|Zumo de naranja 100% con pulpa|Día|44|0.6|9.9|0.1|0.2|9.3|0.1|0|1|1000
-8586009530196|467240 Topping čokoláda|
+8586009530196|Topping čokoláda|
 8586009856340|Pomeranč|Rio Fresh
 8588001111380|Kvetovy med|Natur Products
 8590132015444|Petržel nať koření|Kotányi
 8592084407124|Big Corny Apricot|Corny
-8593837254484|401407 pyramídy na svieckovu|
+8593837254484|Pyramídy na svieckovu|
 8593837256020|Chilli mleté|Vitana
 8593868002900|Estuche staropramen botella|
 8594001234004|Hořické trubičky oříškové|

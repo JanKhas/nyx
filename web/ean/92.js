@@ -233,7 +233,7 @@
 3033210003858|Extrême Rhum Raisin|Nestlé|276|3.2|38|12|1.5|2|8.6|0.14||
 3033490526610|(Saveur Vanille) 12 pots + 4 Gratuits|Activia|94.7|3.6|13.1|3.1||13.1|2|0.13|125|2000
 3033491871634|Fondant chocolat|Danette|120|3.3|17.1|4|1.3|15.7|2.7|0.13||400
-3033710016914|Bouillon de Légumes(|Maggi|2.8|0|0.7|0|0|0|0|0.74|250|250
+3033710016914|Bouillon de Légumes|Maggi|2.8|0|0.7|0|0|0|0|0.74|250|250
 3040846202258|Schoko|
 3045320002706|Gelée De Coings|Bonne Maman|240|0.2|59|0.1|1|59|0|0||370
 3046920008594|Mini-sapin Lindor Lait|Lindt|618.6|4.9|44|47||35|35|0.2||37.5
@@ -429,7 +429,7 @@
 4002015501714|Kidney Bohnen|Krini|110|7.4|14.8|0.5||0.5|0|0.8||
 4002221038226|Bio Earl Grey|Meßmer|1|0|0.2|0||0.1|0|0||
 4002221041554|Gebrannte Mandeln|Meßmer|1|0|0.2|0|0|0.1|0|0||
-4002359011474|Mars GmbH Mirácoli Spaghetti 3 Portionen 380g 3.29€ 1kg 8.66€|Mirácoli|106|4|21|0.5|1.3|2.1|0.1|0.54|316|380
+4002359011474|Mars GmbH Mirácoli Spaghetti 3 Portionen|Mirácoli|106|4|21|0.5|1.3|2.1|0.1|0.54|316|380
 4002359013010|Pasta Pronto|Mirácoli|139|4|19|4.8|1.6|4.5|0.4|0.73||200
 4002359040146|Street Food Korean BBQ Style|Ben's Original
 4002442816146|Williams Christ Birne|BelSun|86|0.5|19|0.5||19|0.1|||460
@@ -559,7 +559,7 @@
 4012200367506|Gurken relish senf|Kühne
 4012297100178|Fruchthauch Granatapfel Acerolakirsche||16|0.01|4|0.01||4||||
 4012346150802|Ras El Hanout|Lebensbaum
-4012371663506|Leberkäse (|Eberswalder|241|14|1.3|20|0|1.3|8.2|1.9||150
+4012371663506|Leberkäse|Eberswalder|241|14|1.3|20|0|1.3|8.2|1.9||150
 4012665402002|Leberwurst im Glas|Harzer|347|13|0.9|32||0.9|13|1.6||300
 4012756688018|Type 550 Weizen Mehl|Mühle Rüningen|352|10.6|72|1.1|3.5|1.1|0.2|||1000
 4012850004370|Kräuter Quark|Sachsenland|71|8.9|3.8|2.2||3.8|1.5|0.92||200
@@ -1008,7 +1008,7 @@
 4260057664914|Cannabis power|Inkospor|528|18.8|35.2|33.6|5.6|18.4|4.4||25|
 4260063365010|Christstollen|
 4260065870482|Kırmızı Mercimek|Alnatura
-4260065871762|Selin Yunan Biber Tursusu - Eingelegte griechische Paprika 240g 2,69 € 11,20 €|Erden Market Gemüse|18|1.1|2.2|0|2.5|0||||240
+4260065871762|Selin Yunan Biber Tursusu - Eingelegte griechische Paprika|Erden Market Gemüse|18|1.1|2.2|0|2.5|0||||240
 4260070610578|Zarte Haferflocken|K-Classic
 4260076220306|Kuhns ACE||60|0.4|14|0.1||13.9|0.01|||
 4260077960850|Forelle Kaviar|Zarendom
@@ -1774,7 +1774,7 @@
 8000380202898|Wafer classic cinnamon|Loacker|512|8.6|61|25||30|22|0.43||
 8000440374930|Creme De Limoncè 50CL (Liqueur)|Stock
 8000500241554|Tic tac|Tic Tac|382|0.2|88.3|0.9|||||72|72
-8000500264850|865390 Snack Nutella Bready T2|Nutella|521|7.2|60.7|27||47.1|9.5|0.56|22|44
+8000500264850|Snack Nutella Bready T2|Nutella|521|7.2|60.7|27||47.1|9.5|0.56|22|44
 8000500371602|Kinder|Tic Tac|572|8.6|49.5|37.3||41.2|17.3|0.27||
 8000500436882|Food service|Nutella|539|6.3|57.5|30.9||56.3|10.6|0.11||
 8000633041298|Stracchino|Unes|289|14|2|25||2|17|0.75||100
@@ -1985,7 +1985,7 @@
 8480017235602|Bebida de soja|Día|37|3.5|1.2|2||0.8|0.4|0.13|250|
 8480017312914|Yogur Griego|Dia Retail España S.a.u|144|3.3|11.9|9.2||11.9|6.2|0.12||
 85566354|Kider bueno white|Kinder|571|10|70|16.8|7|60|10.3|8||
-8584004150418|Sedita&Kavenky|
+8584004150418|Sedita&Kávenky|
 8586020430994|Flexible Collagen Peptides|
 8586021968786|Čierne ríbezle bielej čokoláde s malinovým práškom|Dr. Ensa
 8588000526994|Organic pasta for kids|McLloyd's
@@ -2009,9 +2009,9 @@
 8594159532946|Whey-Pro Fusion - čokoláda|Amix
 8594184270226|Žitný chléb celozrnný|Koláčkova pekárna
 8595012255378|Linecké třené polomáčené s pomerančovou náplní|Pekárna Srnín
-8595072639378|153013 Čokoláda na pecenie|
+8595072639378|Čokoláda na pecenie|
 8595603860882|Collagen|
-8595646206098|Multivitamín Červené ovoce|Relax
+8595646206098|Multivitamín červené ovoce|Relax
 8600114006930|Munchmallow White|Jaffa
 8601900501394|Sendvic keks|
 8606011898258|Cizrnová pomazánka s houbou Shiitake|Comperio
@@ -2031,7 +2031,7 @@
 8690777525138|Tomatenmark|Sera|81.2|6.2|18.8|0|6.2|12.5|0|0.25|16|
 8690804374418|Auberginen, gegrillt|Suntat
 8690819122066|Extra Virgin Olive Oil|Kristal|819|0|0|91|||||1000|
-8691216090514|17001138 Haribo Goldbears Fruit Flavour Jelly Candy|Haribo|112|2|26|0||14|0|||160
+8691216090514|Haribo Goldbears Fruit Flavour Jelly Candy|Haribo|112|2|26|0||14|0|||160
 8691216104082|Happy cola|Haribo|330|6.7|74|0.1|||||30|
 8691440776338|Bulgur|
 8691573024146|Artischockenböden|

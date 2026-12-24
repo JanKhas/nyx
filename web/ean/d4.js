@@ -894,7 +894,7 @@
 40693972|Radler alkoholfrei|Distelhäuser
 4070308164564|Delikatess Krustenbraten|Wilhelm Brandenburg|123|21|1|3.9||0.4|1.3|2.1||
 4070308194516|Butternut Kürbis|
-4070757026772|Tiroler Speck g. g. A. Bauchspeck 4.19€ 350-g-Packung 1kg = 11.97€|Aldi Schwein Alpenschmaus|409|23|0.5|35|0.5|0.5|14|4||350
+4070757026772|Tiroler Speck g. g. A. Bauchspeck|Aldi Schwein Alpenschmaus|409|23|0.5|35|0.5|0.5|14|4||350
 4070757130196|Jaffa Cake XXL|Biscotto|381|3|69|10|2|52|6|0.15||450
 4070757305044|Tk-Eigen Aldi Fisch Golden Seafood LaCHSFILET-Portioniert|ALDI FISCH Golden Seafood
 4070765112276|Reis Getreidebrei|dmBio|378|8|84|0.8|1.3|0.2|0.2|0.01||
@@ -1335,7 +1335,7 @@
 5059944693460|Parmentier Potatoes|Tesco
 5059944693972|Kabanos Black Pepper|Tesco Finest
 5059944694740|Hot Chocolate Capsules|Tesco|62.4|2.4|8.1|2|0.52|8.1|1.4|0|210|
-5060088703700|Peanut&cashew bar(|Starbucks|466|15.7|36.1|27.6||22.9|6.5|0.33||45
+5060088703700|Peanut&cashew bar|Starbucks|466|15.7|36.1|27.6||22.9|6.5|0.33||45
 5060113917652|Horlicks Original|Horlicks|362|9.1|77.3|2.3|2.1|39.3|1.1|1.08|25|
 5060138531796|Cooked Diced Chicken|Fuel your preparation|491|87|0|13|0|0|4.6|0.2||600
 5060197931476|Edible Dusting Colour Claret|Rainbow Dust
@@ -1509,7 +1509,7 @@
 5904031096788|Krokiety z mięsem|Virtu|241|9.7|21|13||2.5|3||1000|
 5904035779540|Papryka slodka||26|0.99|6|0.3|2|4.2||0||
 5904072000980|4-Egg Pasta with Turmeric|Ekmak|387|13|77|2.4|2.6|0.6|1|0.07||
-5904277113300|368024 káva tradition|
+5904277113300|Káva tradition|
 5904584581588|Kiełbaski białe|Kraina Wędlin|249|17|2.6|19|1.4|1|9|1.7|27|
 5904730061780|Pasta słoneczkinowa z amarantusem|Hotz|374|6.9|20|29||1.7|2.3|1.5||145
 5904730438612|Hazy morning - Hazy APA|Pinta
@@ -1550,7 +1550,7 @@
 5997359134676|Feketebors őrölt 20g Piper Nigrum|Lucullus
 5997523342036|Ramen Chinese Spiced Beef|Nissin|91|1.9|10.6|4.3||0.7|2|1.2||
 5997523394516|Soba|Nissin
-5998200478420|Zakysaná smetana , 20%|Sole-Mizo Zrt|204|2.8|3.2|20||3.2|14|0.1||850
+5998200478420|Zakysaná smetana, 20%|Sole-Mizo Zrt|204|2.8|3.2|20||3.2|14|0.1||850
 5999033891028|Gyros wrap|Spar Enjoy|237|7.4|32|8.8|7.4|4.6|1.1|3|190|
 5999076234196|Caffeine+taurine|BioTechUSA
 5999076236244|Super fat burner|BioTechUSA
@@ -1933,15 +1933,15 @@
 8480000341716|Pimienta negra molida|Hacendado
 8480000511188|4 quesos|Hacendado|352|25|0|28|0|0|19|1.9||180
 8480017314772|Atun Claro al Natural DIA Pack 3|Día|102|24|0|0.7|0|0|0.2|1.2|56|240
-8586000925908|409082 nové korenie celé|
+8586000925908|Nové korenie celé|
 8586007541460|Dutá figurina z mléčné čokolady|
-8586009039316|098264 Slovakia paprika|
-8586009267412|366077 káva Schwarz|
-8586009417428|361334 čaj vitalita|
-8588000013012|377094 zemiakove kuoienky|
+8586009039316|Slovakia paprika|
+8586009267412|Káva Schwarz|
+8586009417428|Čaj vitalita|
+8588000013012|Zemiakové kuoienky|
 8588006021844|Stego jablko|
 8588075280852|Drazsé|Candy
-8590421053652|Karolína Světlá|Pivovar Bizon
+8590421053652|Karolína světlá|Pivovar Bizon
 8590421604052|Bábovka mramorová|Albertovo Pekařství
 8590421627860|Arašídy neloupané pražené|AH Basic
 8593837270484|Kmín mletý|Vitana

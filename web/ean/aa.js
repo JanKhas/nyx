@@ -1139,7 +1139,7 @@
 4306205965226|Nordseeschollen-Filets|Hofgut|128|12|16|1.3||1.7|0.4|1.1||
 4311501100202|Pizzamehl Tipo 00|Edeka Herzstücke|341|13|68|1|4|0.4|0.1|0.01||1000
 4311501121450|Champignons 1. Wahl, In Scheiben|Edeka Herzstücke|20|2.3|0.5|0.5||0.1|0.1|0.39||
-4311501352618|Herzogin-Kroketten 750g 1.69€ 1kg 2.25€ Gtin 4311501352618|EDEKA hayunga Genussmomente|281|2.9|28|17||6|2.7|1.3||750
+4311501352618|Herzogin-Kroketten|EDEKA hayunga Genussmomente|281|2.9|28|17||6|2.7|1.3||750
 4311501648810|Leberwurst Pauli|
 4311501751466|Walnusseis|
 4311504013738|Rindswürstchen|Edeka Heimatliebe|181|14.3|0.5|13.4||0.4|6.3|2.6|75|300
@@ -1974,17 +1974,17 @@
 8584550001578|Chocolat des beaux arts|
 8585002470058|Tyúkhús-leveskocka|Maggi
 8586020410026|Brokat Dark pivo 13° Sklo|Kaltenecker
-8588000510122|128010 ručičky Gazdovske|
+8588000510122|Ručičky Gazdovske|
 8588006420906|Mrkva praná SK PE čerstvá|
 8588008312490|Kapusta hlávková biela rezaná|Metro Chef
 8590311103658|String Pop|Sweet'n fun
 8593803225258|Trvanlivé mlieko plnotučné|
 8594001691050|Pate|
 8594001693610|Špagetka|Hamé
-8594003968938|Matko Vanilkovy tvarohovy krem|Milko
+8594003968938|Matko vanilkový tvarohový krem|Milko
 8594159534506|Proteina Iso Prime CFM|
 8595012003498|Gewürz Hähnchen Raucharoma|
-8595072620970|396038 Aróma puncova|
+8595072620970|Aróma puncova|
 8595602543786|Brit Pies Meaty Jerky Herring|
 8595671300778|Pohár s borůvkovou příchutí|Mlékárna Kunín
 8595674668202|Walnüsse|Allnarura

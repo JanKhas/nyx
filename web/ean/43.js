@@ -370,7 +370,7 @@
 4000521009731|Winter Muffins Apfel-Zimt|Dr. Oetker|336|0.47|43|16||28||||420
 4000539110467|Mini Parlinés Feinherb|Lindt|534.9|5.9|49|34||43|21|0.12||
 4000539637827|Goldhase|Lindt|544|7.2|56|32||54|19|0.31||
-4000540043587|Müsli Kölln Müsli Knusper Schoko-Krokant 500g 2.49€ 1kg 4.98€|EDEKA Müsli Kölln|444|8.5|64|16|6.8|22|5.5|0.25|40|500
+4000540043587|Müsli Kölln Müsli Knusper Schoko-Krokant|EDEKA Müsli Kölln|444|8.5|64|16|6.8|22|5.5|0.25|40|500
 4000540100419|Olivenöl|Livio
 4000735169603|Taschentücher|Samelle
 4000735369027|Tücher|
@@ -590,7 +590,7 @@
 4026767001155|Eier|
 4026963011651|Risotto mit Steinpilzen und Safran|Dallmayr
 4027767300163|Eier L|Luisenhof
-4027900257347|Edeka Gewürze Fuchs Zitronensalz 60g 4,99€ 1kg 83,17€ 4027900257347|Edeka Gewürze Fuchs
+4027900257347|Edeka Gewürze Fuchs Zitronensalz|Edeka Gewürze Fuchs
 4027939091011|Bienenstich|Höf|235.6|6.7|32|8.7|1.3|14|3.3|0.34|91.7|
 40279619|Hähnchen Würzsalz|Fuchs
 4029679350083|Natural Energy Fruit Bar (40GR) - Appe|PowerBar|378|11|54|12||49|1.4|0.04||
@@ -743,7 +743,7 @@
 4061458046787|Quark-Liebling - Kirsche|Desira|78|6.7|12.1|0.2||11.6|0.1|0.1|125|500
 4061458047555|Mini-Rolle|Meine Käsetheke|335|9|2.5|31.8|2.5|2.5|22|1|100|100
 4061458049603|Reis Gemüse Mix|La Finesse|76|2.6|9.9|2||2.6|0.3|0.37|300|300
-4061458076227|Puten-Hackfleisch Frisch; gewürzt; zum Braten Aus der Frischetruhe 2.49€ 400g|Aldi Meine Metzgerei|159|17|0.7|9.8||0.5|3.3|1.1||1000
+4061458076227|Puten-Hackfleisch Frisch; gewürzt; zum Braten Aus der Frischetruhe|Aldi Meine Metzgerei|159|17|0.7|9.8||0.5|3.3|1.1||1000
 4061458097987|Quinoa tricolore, bio|Schneekoppe|366|14|59|6.4||2.1|1|0.01||400
 4061458098243|Datteln softfrüchte|Schneekoppe|285|2.2|64|0.3||58|0.1|0.01||250
 4061458145091|Hähnchen Ober rot|Meine Metzgerei By Aldi|140|15|4.2|7||2.1|0.7|1.12||450
@@ -1831,9 +1831,9 @@
 85287235|Espresso Freshly Ground|Tesco
 8585002436931|Soupe repas Potiron|Maggi
 8586017258051|Tofu na gril chilli|Lunter
-8588000053315|081124 ryža vo var. vreckách|
+8588000053315|Ryža vo var. vreckách|
 8588006485059|Omega 3|GymBeam
-8588007819075|137275 chrómu päť a mat|
+8588007819075|Chrómu päť a mat|
 8594001027651|Bitter lemon|Schweppes
 8594057639235|Tedi biscuiți|
 8594181902403|Tyčinka Abnormal jahoda|Le Gracie

@@ -332,7 +332,7 @@
 4000381007106|Vollkorn Mini Brezel|Erdmann Hauser|390|12.2|56.2|10.2|12.4|1.6|4.3|5.2||125
 4000404024066|Cocktail Würtschen|Paw Patrol|198|13|0.5|16|0|0.5|6.4|1.5||180
 4000404152066|Wiener|Böklunder
-4000406004226|Edeka Alnatura Mehl Bio Buchweizenmehl 50G 2.49€ 1kg 4.98€|Aurora
+4000406004226|Edeka Alnatura Mehl Bio Buchweizenmehl 50G|Aurora
 4000430103810|Himbeer Kokos Träumchen||455|3.2|50.1|25.7|5.1|21.1|16.3|0.1||110
 4000504283394|Colazione più integrali|Kinder|394|10.6|42.9|18.6|3.9|23.9|9.1|0.28|29|290
 4000512020226|Trolli|Trolli|330|4.7|76|0.1|0|46|0.1|0.2||360
@@ -876,7 +876,7 @@
 4102380035330|Hella natürliches Mineralwasser|
 4102430088194|X2 Energy ICE Boost|
 4102610509570|Mineralwasser Classic|Rhodius
-4102670000130|Thunfisch In Eigenem Saft Und Aufguss (|La Paloma|113|26|0.5|1.2||0.5|0.4|1.1||150
+4102670000130|Thunfisch In Eigenem Saft Und Aufguss|La Paloma|113|26|0.5|1.2||0.5|0.4|1.1||150
 4103040902146|SebaMed Lotion|
 4103210206722|Oberdorfer Helles|
 4104060444418|Jogurt|Andechser Natur|91|4|11.3|3.3||11.3|2.3|0.15||
@@ -1619,7 +1619,7 @@
 7610400084994|Lindor assorted|Lindt|630|4.9|41|49||40|36|0.13||350
 7610400087810|Mini carré lait|Lindt|613|4.7|44|46||44|35|0.15||100
 7610596117506|Randen|Schöni|54|1.8|10|0.5|3|10|0|0.1||550
-7610700614914|17001382 Ricola Cranberry Bonbons suisses aux plantes|Ricola|238|0|96|0||0|0|0|1|50
+7610700614914|Ricola Cranberry Bonbons suisses aux plantes|Ricola|238|0|96|0||0|0|0|1|50
 7610803004674|Schwingerbrot|Landi|371|15|53|8.9||1.5|1|1.8||500
 7610803005442|Fertigmischung Holzfällerbrot|Landi|360|15|56|6.6||1.2|0.8|2.5||2500
 7610829588226|Toast & Sandwich|Coop Qualité & Prix|252|2.6|45|3.7|0.7|2.7|0.4|1|25|500
@@ -1938,9 +1938,9 @@
 8480000847362|Bizcocho de chocolate sin gluten y sin lactosa|Mercadona|488|4.5|41.2|33.5|1.9|32.6|7.6|0.73||
 8480010204674|Bebida avena|Eroski|52|1.1|10|0.8|0|6.6|0.1|0.01||1000
 8500000658178|Ron Multata de Cuba Rum|
-8584002009602|384307 puding vanilka 3v1|
-8586004534274|233204 čaj zázvor|
-8586006393602|Nitovky|Coop Jednota
+8584002009602|Puding vanilka 3v1|
+8586004534274|Čaj zázvor|
+8586006393602|Niťovky|Coop Jednota
 8586020102914|Nuggetsy - nuggetsy z kurczaka, papryka, dressing paprykowy|Tomcio Paluch
 8588000002306|Club rosé|Hubert
 8588007151106|Rajčiny cherry McDreamy SK čerstvé|
@@ -1959,7 +1959,7 @@
 8594045653250|Semillon Chardonnay|Next Kangaroo
 8594057636098|Fruit drink jablko|Relax
 8594071453442|Carrefour Sélection|Carrefour
-8594180381698|Velke Bile Fazole|Bassta
+8594180381698|Velke bílé fazole|Bassta
 8595008801282|Gouda 48%|Lacrum
 8595139753986|Tuňák kousky ve vlastní šťávě|Hamé
 8595231219458|Yupík malina|

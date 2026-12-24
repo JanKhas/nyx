@@ -228,7 +228,7 @@
 29033584|Westminster Tea Schwarztee-Mischung|Markus Kaffee
 29035120|Kuvertüre (Vollmilch)|Albona|548|7.3|51|34||48|21|||200
 29041008|Sauerkirschen, entsteint, leicht gezuckert|Golden Fruit|65|0.7|14|0.5|0.75|13|0.1|0.01|150|350
-29061488|Aldi Gemüse Salat Terra GmbH Rucula Klasse 1 Deutschland 125g 0.75€ 1kg 6.00€|ADLI Gemüse Terra|14.3|1.1|1|0.5|1.8|0.6|0.01|0.06||125
+29061488|Aldi Gemüse Salat Terra GmbH Rucula Klasse 1 Deutschland|ADLI Gemüse Terra|14.3|1.1|1|0.5|1.8|0.6|0.01|0.06||125
 29062768|Eisbergsalat|Einfach Regional
 29064816|Snaguette|Blumenhof Feinkost|317|7.1|41|13||2.2|9.1|1.3|22|175
 29306480|Peanut & oat granola|Marks & Spencers|443|24|46.2|16.7|5.7|2.2|2.5|0.52|45|400
@@ -700,7 +700,7 @@
 4047247370608|Wildschwein-Salami mit Schweinefleisch|Gourmet Finest Cuisine|395|23|0.5|34||0|14|4.1||250
 4047247536752|Tropical|Flying Power|20|0|4.4|0||4.4|0|||500
 4047247709552|Tortilla Paprika & Tomate|Tesoros del Sun|84|3.7|10|2.8|0|2.2|1.3|0.95|300|300
-4047247792752|Schwein Ungarische Salami Aus Schweinefleisch; geräuchert; luftgetrocknet 4.79€|Landbeck|520|24|0.5|47|0|0.5|19|4.2||400
+4047247792752|Schwein Ungarische Salami Aus Schweinefleisch; geräuchert; luftgetrocknet|Landbeck|520|24|0.5|47|0|0.5|19|4.2||400
 4047435665264|Geflügelsalami||219|22|1|14||0.5|6.5|3.8||
 4047777152880|RN Wild ADU Black Earth|Realnature
 4047777202288|Premiere sensitive grain free adult kurczak|
@@ -802,7 +802,7 @@
 4061458026864|Bayerischer Wurstsalat|Schmälzle
 4061458028400|Einmalhandschuhe L|Opti
 4061458028912|Pistazienkerne|Back Family|634|23|9.2|55||4.1||||35
-4061458030960|Aldi EIS Mucci Swip Orange je 6 Stück 1.99€ 6x110-ml-Packung Liter = 3.02€|Mucci|70|0.5|17|0.5||17|0.1|0.01||110
+4061458030960|Aldi EIS Mucci Swip Orange je 6 Stück|Mucci|70|0.5|17|0.5||17|0.1|0.01||110
 4061458048880|Staubwedel|
 4061458054256|Unser Kerniges - Roggenvolkornbrot|Goldähren|212.5|6.2|32.4|4.5|9|3.6|0.6|0.99||500
 4061458054768|Fruchtjoghurt Birne||98|3.6|13.8|2.8||13|1.8|0.1|150|
@@ -1459,7 +1459,7 @@
 5901032034672|Herbs||231|11|34|3.2||7.2|0.4||2|
 5901044019056|Mayonnaise auf Honig|Roleski|686|1.2|4|74||3.7|6|0.9||288
 5901044022896|Ketchup Premium Łagodny|Roleski|46|2.2|7.2|0.5||5.3|0.1|1.5|20|425
-5901086067824|233208 Teekanne broskyňa|Teekanne
+5901086067824|Teekanne broskyňa|Teekanne
 5901171250544|Luxens farba plamoodporna do kuchni i łazienki miami 3|
 5901330082160|100% peanut butter sauce|Olimp Sport Nutrition|628|24|6.8|54|8.2|4.9|6|||
 5901333000048|Poln. Eingelegte Pilze klein||45|1.6|8.5|0.5||4.5||||120
@@ -1644,7 +1644,7 @@
 7610845458800|Mandeln gemahlen|Prix Garantie|624|22|5.4|54|14|3.5|4.1|0|100|100
 7610900027248|Rahmkäse Luzerner Rustico|
 7610900083824|Milk Drink Sans lactose|Emmi|39|3.3|3|1.5||3|0.9|0.08||1000
-7610900126064|12000388 Yogurt Blueberry|Emmi|95|4|16|1.5||15|0.9|0.1||
+7610900126064|Yogurt Blueberry|Emmi|95|4|16|1.5||15|0.9|0.1||
 7610900128624|Yogourt Light mocca|Emmi|45|4.5|5|0.2||3.9|0.1|0.1||
 7610900256112|Smoothie bowl|Emmi|120|3.6|16.4|3.5||7.7|1.1|0.1||175
 7611100171632|Café de Paris Sauce|Knorr|191|3.6|8.9|16|0.5|4.8|6.8|0.75|7|21
@@ -1949,7 +1949,7 @@
 8588009605744|Basmati Rice|Mánya
 8590311102064|Sweet n fun|Dino
 8590421071472|Jasmine Rice|World's Market
-8592472001392|Choco Exclusive Mandle v hořké čokoládě|Poex
+8592472001392|Choco Exclusive mandle v hořké čokoládě|Poex
 8592601109616|Ríša minimix|The Candy Plus Sweet Factory
 8593807763824|Maty smetanový lahodný-krémový dezert|
 8593845569136|Olej na smažení řepkový|Oleana

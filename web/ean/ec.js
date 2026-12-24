@@ -383,7 +383,7 @@
 4000939355628|Lindt|Lindt
 4000950301932|Roggenschrot, grob|Mühle Schlingmann
 4000996016876|Gourmet Chatney Mango|L.W.C. Michelsen
-4001486050028|Kaltenburger Almdudler - AlmSpritz 750ml 2.99€ 1l 3.99€|Almdudler
+4001486050028|Kaltenburger Almdudler - AlmSpritz|Almdudler
 4001499974380|Sensitiv Waschpulver|Frosch
 4001530000108|Eier|Poseritzer EierHOF
 4001686010860|Loves Adele|Haribo
@@ -808,13 +808,13 @@
 4061458041836|Penne Bolognese|La Finesse|115|5.1|16|3.1|1.1|2.5|1.3|0.7|375|750
 4061458042604|Lakritz Eisbären|Sweet Land|345|5.8|79.3|0.5||59.8|0.1|||400
 4061458058476|Gebäckstangen - Käse|Sun Snacks|491|12|55|24||2|16|2||150
-4061458064620|GUT BIO Rote Linsen 500g 1.65€ Packung 1kg 3.30€|Aldi GUT bio|329|28|42|1.7|9.7|1.8|0.4|0.01||500
+4061458064620|GUT BIO Rote Linsen|Aldi GUT bio|329|28|42|1.7|9.7|1.8|0.4|0.01||500
 4061458091244|Partygeschirr - Gabeln|
 4061458091756|Rösti-Toast mit Bergkäse und Röstzwiebeln|11er Nahrungsmittel|219|4.7|22.4|11.7|2.6|0.3|4.2|0.65||400
 4061458109420|Erdnussberge mit Vollmilchschokolade|F.A. Crux|596|18|33|43||30|13|0.16|10|250
 4061458111980|Crema Di Latte Macchiato Coffe Cream Likör|
 4061458137324|Orangeat gewürfelt|Back Family|314|0.5|76|0.5||70|0.1|0.4||100
-4061458170604|Aldi Wonnemeyer Fisch Joghurt-Fleischsalat mit Gurken 200g 1.19€|Kühlmann|286|5.5|6.2|27||5|5.3|1.6||200
+4061458170604|Aldi Wonnemeyer Fisch Joghurt-Fleischsalat mit Gurken|Kühlmann|286|5.5|6.2|27||5|5.3|1.6||200
 4061458215916|Grießbrei|Back Family|97|3.8|17|1.6||9.6|1|0.1||92
 4061458235372|Juiced Tea! Pure|Westminster|13|0.5|3|0.5||3|0.1|0.01|500|500
 4061458243308|Physalis|Natur Lieblinge
@@ -1515,7 +1515,7 @@
 5904072001260|Makarony Babuni|Ekmak
 5904170054892|Innenfilets Hähnchen Pikant|Drosed|181|17|9.6|8.1||0.6|1.4|1.87||
 5904215153900|Pierogi Łemkowskie|Auchan Collection|183|5.5|36|3.1|1.5|4.8|0.7|0.69||
-5904277113324|367113 káva delice|
+5904277113324|Káva delice|
 5904441342444|Hummus z sosem pesto bazyliowym|Hummus.pl|261|5.9|7.9|22.1|3.4|0.8|8.5|1.48||
 5904509289964|Aquatex|Kb
 5904509296108|Perfekta baza B|Kb
@@ -1977,7 +1977,7 @@
 8586001763820|Šariš 10 plech|
 8586022217708|Ashwagandha|GymBeam
 8588004169708|Tatratea /Tatranský čaj Mini 22-72%|Karloff
-8588006244076|128042 tyčinky sezamové CBA|
+8588006244076|Tyčinky sezamové CBA|
 8588006474732|Vláknina a ovocie|
 8588007863276|Beer Osemdňová Dohoda 12° pivo Sklo|Nestville
 8590345401836|Směs želé s ovocnými příchutěmi|Billa

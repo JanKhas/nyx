@@ -186,7 +186,7 @@
 20294298|Brechbohnen|Bio Sonne|29|1.9|3.2|0.5|2.2|2.3|0.1|||750
 20321178|Milchcremestäbchen|Excelsior
 20323738|Oregano gefriergetrocknet|Norma
-20396954|Huracan Pak 7 Stuks (|Gelatelli|106.3|0.63|21.7|1.7|0.16|20.6|1.4|0.06|63|441
+20396954|Huracan Pak 7 Stuks|Gelatelli|106.3|0.63|21.7|1.7|0.16|20.6|1.4|0.06|63|441
 20400538|Cordon bleu|Chef|240|11|17|14|0.8|2|3.4|0||1000
 20421274|Geröstete Mandeln||644|24|6|56.3||4.6|4.7|1||150
 20617370|Schollenfilet mit Käsesauce und Schinken|Ocean Sea
@@ -445,7 +445,7 @@
 4002671153562|Alpenfrischkäse Kräuter|Almette
 4002674071450|Chili Schoten getrocknet|Ostmann
 4002674122138|Waffelgewürz|Ostmann
-4002674123418|Edeka Ostmann Lebkuchengewürz 15g 1.89€ 1kg 126€|Fuchs-Gruppe|319|18.4|38.5|8.8|6.1|3|1.1|0.07||15
+4002674123418|Edeka Ostmann Lebkuchengewürz|Fuchs-Gruppe|319|18.4|38.5|8.8|6.1|3|1.1|0.07||15
 4002676221594|Nudeln, Korkenzieher|Birkel|359|12|73|1.4|3.2|3.1|0.3|0.01||600
 4002699205274|Racelette||373|29|0.1|28.5||0.1|18.7|1||
 4002809028250|Unser Feiner Kuchen|Ruf
@@ -1009,7 +1009,7 @@
 4260151921050|Kupfer Spezial|Winkler Bräu
 4260152782490|Porridge|Dr. Johanna Budwig|366|12.6|59|9.2|19.4|4.6|1.2|0.05|50|
 4260165690010|Steinpilze|
-4260165690522|Premium Qualität Fleur de Sel -Toscana- Gewürzzubereitung 100g 3.99€ 1kg 39.90€|Herrmann Gewürze Premium Qualität
+4260165690522|Premium Qualität Fleur de Sel -Toscana- Gewürzzubereitung|Herrmann Gewürze Premium Qualität
 4260165691802|Fenchel ganz|Hermann Gewürze
 4260175671450|Zucker - Erythrit|Borchers|0|0|100|0||0|0|0||
 4260181999258|Seel|
@@ -1357,7 +1357,7 @@
 5200106830234|Klamotten Oliven dunkel|My Olive
 5200125762202|Burger Gewürz|
 5201156150938|Lipton ice tea zero sugar lemon|Lipton Ice tea|1|0|0|0|0|0|0|0.03|250|1500
-5202175019930|098646 macho deep salsa|
+5202175019930|Macho deep salsa|
 5202234632346|Super spoon vannilia pudding|Kri Kri|79|10|6.4|1.5|0|4.5|0.8|0|200|
 5202390013850|Cremy with tomato & basil|Violife|237|0.9|6|23||1.1|21|1||200
 5202438598554|Extra Virgin Olive Oil - Rhodion|Aigaion
@@ -1983,16 +1983,16 @@
 8586000750234|Acedecko jahoda|
 8586003162522|Svätovavrinecké rosé Chateau Noir|Château Topoľčianky
 8586004730522|Psyllium|ASP
-8586009039514|098318 Slovakia pizza|
-8586014355098|467415 marináda kurča|
+8586009039514|Slovakia pizza|
+8586014355098|Marináda kurča|
 8586022213786|Vitality Complex|GymBeam
-8588000061082|233155 čaj chudnutie|
-8588001249946|Kečup Jemný|Doma
-8588001649050|Parene Buchty s náplňou kakaovou|Veronka
-8588001861018|423047 huby sušené|
+8588000061082|Čaj chudnutie|
+8588001249946|Kečup jemný|Doma
+8588001649050|Parené buchty s náplňou kakaovou|Veronka
+8588001861018|Huby sušené|
 8590421051290|Špalkové kukuřičné lupínky,jogurt a višeň|Albert
 8592061078682|Frühlingssuppe|K-Classic
-8593807567514|Pierot Kokos Pomeranč|Olma
+8593807567514|Pierot kokos pomeranč|Olma
 8594002310042|Fit müsli tyčka|
 8594006391450|Red Fire|
 8594043790490|Rajská omáčka s hovězím masem|Expres Menu
@@ -2002,7 +2002,7 @@
 8594176571034|Snack veg|
 8595011098266|Sardelová pasta|Rybex
 8595019541146|Würzmischung für Schnitzel|
-8595072626330|384028 Náplň Malinovo smotanová|
+8595072626330|Náplň Malinovo smotanová|
 8595121800858|Kysané podmáslí|Milkin
 8595606206106|Solené|Bohemia Chips
 86165914|Next Level Burger Chicken Style|Next Level Meat|230|11.3|10.5|15.3||1.7|4.4|2.5||227

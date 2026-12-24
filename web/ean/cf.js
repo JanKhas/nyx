@@ -101,7 +101,7 @@
 04468431|Cheese savouries|Tesco
 0455050030031|Soya protein|Alpro|69|5|5.3|2.8|1.3|5|0.6|||
 04718543|Mon premier biscuit|Hipp|433|10.1|76.5|9.2||21.5|7.3|0.25||
-0581593002959|Pommes kleien Portion (|Coop|150|1.9|22|5.6||||0.22|150|
+0581593002959|Pommes kleien Portion|Coop|150|1.9|22|5.6||||0.22|150|
 0611269002447|The Iced Edition Sugarfree Energy Drink Iced Vanilla Berry|Red Bull|10|0|3|0|0|0|0|0.5||354.9
 0631430553295|Panettone Com Gotas De Chocolate|Starbucks|458.8|8.1|58.8|21.2||23.8|12.5|0.4|80|
 0631656500431|Mission clean protein bar|Muscletech|317|33.3|40|10|33.3|1.7|3.3|0.75|60|
@@ -391,7 +391,7 @@
 4000417329103|Mini Nuss Mix Tüte 9er-Packung|Ritter Sport|568|7.3|47|38||46|16|0.11||
 4000417662415|Cranberry nuss|
 4000426019279|Gemischte Mandeln|Weseke Dragees|554|9.7|48|35||46|18|0.08|125|125
-4000446016463|Pitabrot mit Sonnenblumenkernen (|Mestemacher
+4000446016463|Pitabrot mit Sonnenblumenkernen|Mestemacher
 4000512466383|Play Mouse|Trolli
 4000521040079|Freche Häschen|Dr. Oetker
 4000539107023|Lindor|Lindor|626|5.2|42|48||40|35|0.22||
@@ -749,7 +749,7 @@
 4056489047759|Filet d'ardenne|Lidl|143|28|0.9|3||0.9|1.1|4.4||
 4056489048527|Lait entier|Milbona|65|3.4|4.8|3.6||4.8|2.5|0.12||
 4056489098447|Filetti di acciughe|Lidl|218|26|0|13||0|1.9|14.3||
-4056489098959|Panna da cucina Latteria (|Lidl|224|2.6|3.8|22|0|3.6|16|||
+4056489098959|Panna da cucina Latteria|Lidl|224|2.6|3.8|22|0|3.6|16|||
 4056489125327|Yogurt colato greco mirtillo 0%|Milbona|72|8.5|9.3|0||8|0|||
 4056489147855|6 Seeded Folded Flatbreads|Urban Hill Bakery|322.9|9.4|49.7|8.9|4.6|2|0.86|0.66|35|
 4056489150671|Vanilla yogurt|Lidl|82.4|3.5|14.7|0.59|0|11.2|0.59|0.12||
@@ -1569,7 +1569,7 @@
 5996281086671|Express top zielone pojęcie satyna|Dek
 5997347541455|Sunflower seeds|Mogyi|304|8.6|9.9|22|10|1.5|3|4.5||
 5997347541967|Cacahuètes salés|Mogyi|644|28|15|52||4.5|8.9|1||
-5997534100175|Mléko , 2,8%|Abaúj|62.1|2.9|4.6|2.8||4.6|1.9|0.04||1000
+5997534100175|Mléko, 2,8%|Abaúj|62.1|2.9|4.6|2.8||4.6|1.9|0.04||1000
 5997659524047|Tango Mix|Eisberg|27|1|4.1|0.2||2.3||0.09||
 5998002076879|Ungarische Salami|
 5998002099151|Gyorsvacsora sertés-marha csevapcsicsa|Kométa|258|16.5|0.6|20.9||0.2|5.8|1.38|220|
@@ -1951,10 +1951,10 @@
 8480000631503|Varitas de merluza|Hacendado|189.5|9.3|21.3|7.2||2.6|0.8|0.77||500
 8480000681935|Gellytina sabores Limón Multifrutas Naranja|Hacendado|60|0|14.8|0||14.8|0|0.21||600
 8480000682703|Copa de Avellana|Hacendado|112|2.6|17|4.8||14|3.2|0.12||350
-8585002441423|Bouillon KUB Légumes du Soleil|Maggi
+8585002441423|Bouillon KUB légumes du Soleil|Maggi
 8586013540815|Vitamed|
 8586021967055|Hrušky v mléčné čokoládě se skořicí|Enjoy
-8590132015567|Pažitka Krájená|Kotányi
+8590132015567|Pažitka krájená|Kotányi
 85916623|Becherovka Original 38%|Becherovka
 8593837255887|Zázvor mletý|Vitana
 8593893788367|Quality Street Collisions|
@@ -1964,7 +1964,7 @@
 8594053941455|Borovicka|
 8594060910031|Hrubá mouka|Ramill
 8594063294671|Utopenci|Viva
-8595008925391|Tramin cervené víno bílé polosuché Classigue|Vinium
+8595008925391|Tramin červené víno bílé polosuché Classigue|Vinium
 8595602537679|Carnilove dziczyzna|
 8595685206479|Preclíky slaný karamel|Mixit
 8605032911311|Schoko bananan|
@@ -1993,7 +1993,7 @@
 8710866067407|Gauda jung|
 8711000487631|Cocoa Fantasy|JDE|382|8.5|75|3.9|4.5|73|2.5|1.09||1000
 8711000493007|Tassimo Café au lait|Jacobs
-8711000562895|366039 káva Jacobs velvet|
+8711000562895|Káva Jacobs velvet|
 8711200349135|Formaggio with herbs and cheese (cooked)|Knorr|102|3.2|16|2.7|0.9|1|1.9|0.75|275|
 8711200400591|Moutarde|Maille|421|1.1|8.1|42||5.3|3.4|1.8||200
 8711327403215|Mini Magnum Frac Almond|Magnum|344|5|25|24||19|14|0.1||
@@ -2016,7 +2016,7 @@
 8713326130895|Havermeel|De Nieuwe Band
 8713576100303|Crunchy Peanut Peanut Butter|Terra Sana|634|29|9.1|52|6.9|3.8|9.2|0||500
 8713788124111|Hipro shots banaan|Danone|59|8.3|5.5|0.5||5.2|0.3|0.18|97|400
-8713800121807|Fruchtgummi Schnuller Minis Premium Stehbeutel 200g 0.99€ 1kg 4.95€|EDEKA Red Band|345|1.9|84|0.2||43|0.2|0.18||
+8713800121807|Fruchtgummi Schnuller Minis Premium Stehbeutel|EDEKA Red Band|345|1.9|84|0.2||43|0.2|0.18||
 8713800137167|Lakritz Konfekt|Red Band|349.5|0.22|79|3|2.8|62|2.7|||50
 8713800137679|Fruchtgummi & Lakritz Duos|Red Band|335|5.1|79|0.2||46|0.1|0.05||350
 8713800139727|Jelly Bean 18 Fruit Flavour|The Jelly Bean Factory|375|0|92|0|0|76|0|0.05|200|200

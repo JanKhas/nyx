@@ -1918,8 +1918,8 @@
 8480000150684|Mermelada de albaricoque|Mercadona|194|0.5|48|0||44|0|0||440
 85006492|Pumpkin Spice Latte Protein Bar|Barebells|381.8|36.4|34.5|14.5|5.5|1.8|6.4|0.68|55|
 8580714109340|Panela|
-8586010671772|Vinum Galéria Bozen Frankovka Modrá rosé|Matyšák
-8586011411612|Majoran Coop|
+8586010671772|Vinum Galéria Bozen Frankovka modrá rosé|Matyšák
+8586011411612|Majorán Coop|
 8588007275420|Crea7in|GymBeam
 8590421043356|Pomazánka z cizrny|Nature's Promise
 8590700763036|Arôme goût vanille|Leclerc tablier blanc
@@ -1938,7 +1938,7 @@
 8595602520220|Brit hair skin|
 8595602539932|Brit snack mobility|
 8595717728412|Energy gel mango|Vilgain
-8605658131612|Vepřová Krkovice bez Kosti Plátky|Tesco
+8605658131612|Vepřová krkovice bez Kosti plátky|Tesco
 8606018616220|Choc Topped Cone|Milka|346|3.3|39|20|1.2|30|14|0.23|69|
 8606106842012|Disaronno originale since 1525 the world's favouri|Čoka
 86099868|Grissini Rustici|Italiamo|409|12.4|70|8||1.3|1.3||75|

@@ -651,7 +651,7 @@
 40466354|Fetaki Quark|Milram|135|8.6|3.9|9.2||3.6|6.4|0.99||
 4047008004018|Mug Cake De Vainilla Amb Xocolata Cake Dr. oetke|Dr. Oetker|249|6.5|46|4.3||33|2.3|0.43||
 4047196050866|Mieszanka orzechów i bakalii|Genuss Plus|459|13|39|30|6.7|34|3.2|0.03||
-4047247116466|Schwein Mini Jamon Serrano Reserva 1kg 21.99€|Aldi Gourmet Finest Cuisine
+4047247116466|Schwein Mini Jamon Serrano Reserva|Aldi Gourmet Finest Cuisine
 4047247116978|Edler Tiroler|Gourmet Finest Cuisine|392|26|0|32||0|22|1.7||125
 4047247145138|Smoothie bowl||109|2.7|19|2||9.3|1.7|||
 4047247217330|Kalbs-Geschnetzeltes||145|19|0.8|7.3||0.5|1.5|1.4||
@@ -1895,7 +1895,7 @@
 8480000341938|Pipas girasol naturales peladas|Hacendado|602|25.8|3.8|50.9|12.5|3.8|5.7|0||200
 8518714827698|Lachs auf Blattspinat|Knorr
 8586014359218|Thymos scorțișoară|
-8586022771378|Chopok salama|Mecom
+8586022771378|Chopok saláma|Mecom
 8588000993970|Restaurant káva zrnková|Popradská
 8588003786418|Peach Tea Liqueur|Tatratea
 8590132010418|Punč|Kotányi
@@ -1908,16 +1908,16 @@
 8594012320178|Trvanlivé tyčinky kmín|Havlík
 8594018431410|Absinth|
 8594044449458|Utopenci|Karlova Koruna
-8594072104114|Kukuřičná Kaše|Natura
+8594072104114|Kukuřičná kaše|Natura
 8594073170866|Protein bar|Nutrend
 8594197102002|Pain libanai|
 8594210961074|Losos Kisuč fileta (1,3 -)|
 8594403703474|Pardal echt|
-8594404115122|Pilsner Urquell Světlé 12|Pilsner Urquell
+8594404115122|Pilsner Urquell světlé 12|Pilsner Urquell
 8595229917106|Snack morbido di frutta secca|
 8595566412210|Dr max oční kapky|
 8595602526642|Sensitive|Brit
-8595606203570|098674 Pombär syr|
+8595606203570|Pombär syr|
 8595630526386|The chocolate figurines|
 8595674630322|Arašídový krém s bílou čokoládou|Allnature
 8595685223858|Zamilovaná granola z pece|Mixit
@@ -2137,7 +2137,7 @@
 9421907436210|Ratu Rum|
 9555884501170|White Pepper|Dangi Ori
 9556001316530|Kitkat Milo|KitKat|581.6|6.6|50.8|38.9||35|23.7|0.16|38|38
-9556417644722|13000072 Rectangle Hashbrown Patties|McCain|203.1|1.4|18.2|14.5|1.4|0.77|1.1|1.09|65|
+9556417644722|Rectangle Hashbrown Patties|McCain|203.1|1.4|18.2|14.5|1.4|0.77|1.1|1.09|65|
 9581839681970|Coca-Cola Plus|Coca-Cola|0|0|1.6|0|1.6|0|0|0.03|330|
 96176818|Glamour & sparkle|Dr. Oetker|388|0.2|94|1.2||84|0.7|||
 9788449334962|Pasta POT con setas|Knorr|103|3|16|2.8||1|1.6|0.83||

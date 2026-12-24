@@ -1281,7 +1281,7 @@
 5010867600089|Blandys Rotwein|Blandys
 5011273031641|Honey Clear Squeezy Bottle|Rowse|329|0.5|81.5|0.5|0|80.8|0.2|0.3||1360
 50157273|Yellow Mustard Spicy|Heinz|119|5.3|9.4|5.1||5.3|0.3|3||
-5017689565145|TRS Asia's Finest Food Muskatnüsse 100g 4.99€ 1kg 49.90€|TRS Asia's finest food
+5017689565145|TRS Asia's Finest Food Muskatnüsse|TRS Asia's finest food
 5022032120025|Silent Night Christmas Tea|Whittard
 5024121319129|Melty veggie sticks|Organix|410|12|70|8.6|3.6|3.6|1|0.01|15|15
 5025840001753|Dairy Gold Top Original Jersey Whole Milk|Graham's|87|4.4|4.9|5.5||4.9|3.9|||
@@ -1948,12 +1948,12 @@
 8470001757913|Enerzona - Dessert noir|Enervit|435|31.5|36.4|16.4|7.8|31.6|9.8|0.38||
 8480000197337|Sal gruesa para cocinar|Hacendado|0|0|0|0|0|0|0|94.3||1000
 8480000222169|Emmental Gratinar|Hacendado|370|27|0.5|29|0.1|0.5|21|0.83|20|200
-8584002709977|447057 semienka malina|
+8584002709977|Semienka malina|
 8584004041433|Goralki crispy wafers with nougat cream filling, chocolate coated|
 8584014021593|Vreckovky|
 8585002485977|Maggi vegetables|
 8586001543385|Parenica údená|Bánovecká
-8586009031129|128118 tyčinky syrové|
+8586009031129|Tyčinky syrové|
 8586019163353|Fruits apple, banana and raspberry pieces|Day Up
 8586020100057|Kanapka Trojkat|
 8587930000857|Narà johanniter|Pravis

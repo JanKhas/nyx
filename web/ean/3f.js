@@ -73,7 +73,7 @@
 0079298000191|Natural Spring Water|Evian|0|0|0|0|0|0|0|0.01||
 0082104000063|Erbsen|
 0083120014911|Riesling|
-0083783535679|08712 sierra nevada fantastic haze|Sierra Nevada
+0083783535679|Sierra nevada fantastic haze|Sierra Nevada
 0084000004671|Junge Erbsen - zart und fein|Bonduelle
 0088009901887|Coca cola|Coca-Cola|30|0|7.2|0|0|7.2|0|0||
 0090080211007|Formil haltbare Leichtmilch 0,5% Fett|Schärdinger|37|3.4|4.8|0.5|0|4.8|0.3|0.13|250|1000
@@ -706,7 +706,7 @@
 4044808660031|Steinofen Baguette|Aldente|245|7.4|50|1||2.8|0.3|1.2||
 4045317056575|Latte Macchiato|Bärenmarke|80|2.8|8.3|3.9||7.9|2.6|0|200|200
 4045593401151|Fleischsalat|Mecklenburger Fisch-Feinkost
-4045800522303|Alaska Seelachs Brotaufstrich Aus der Kühlung 1.99€ 250g Becher 1kg 7.96€|Popp|475|7.5|1|48.9|0|0.9|3.8|2.9||250
+4045800522303|Alaska Seelachs Brotaufstrich Aus der Kühlung|Popp|475|7.5|1|48.9|0|0.9|3.8|2.9||250
 4045851030079|Lunch Pot Ramen-Nudeln|Natsu|94.8|2.5|16.6|1.8|1.1|7.7|0.31|1.26|350|350
 4045992066623|Greenlegend|
 4046106020159|Schoko-Salmiak-Lolly|Bruno Bierbaum|418|3.3|78|10.3||68.4|6.4|0.65||175
@@ -718,7 +718,7 @@
 4047247201087|Shard frity seltzer|
 4047247254847|Rote Beete Scheiben|Kingston|57|1|12|0.5||11|0.1|0.3||
 4047247327039|Schinken-Krakauer||280|15|1|24||1|9.6|2.3||250
-4047247479103|Mediterrane Käsecreme Feuriger Grieche 100g 1.69€ 1kg 16.90€|ALDI Mediterrane Käsecreme|228|8.1|3.5|20||2.3|13|1.7||100
+4047247479103|Mediterrane Käsecreme Feuriger Grieche|ALDI Mediterrane Käsecreme|228|8.1|3.5|20||2.3|13|1.7||100
 4047247528511|Salsa Casera Style|Clama
 4047247548991|Schneezauber Spekulatius|Westminster
 4047247730495|Olivenöl griechisches Olivenöl|
@@ -868,7 +868,7 @@
 4061462626111|Joghurt nature||68|4.7|3.7|3.5||3.7|2.1|0.22||
 4061462651199|Marmorkuchen|
 4061462652479|Bcaa-Drink - Blood Orange|Aldi Sports|5|0.79|0|0|||||330|330
-4061462802751|Express Reis 250g 1.49€ 1kg 5.96€|Aldi GUT bio|161|3.2|32|2.2||0.5|0.3|0.5||250
+4061462802751|Express Reis|Aldi GUT bio|161|3.2|32|2.2||0.5|0.3|0.5||250
 4061462831423|Cordon Blö|Primana|209|16|9|12||0.9|2.8|3.25||
 4061463214911|Bio-Dinkel-Steinofenpizza - Grillgemüse|GiaPizza|178.5|7.3|26.3|4.5|2|1.8|2.2|0.92|330|330
 4061463465535|Bio-Hotdog-Würstchen|Böklunder|223|12|1|19||1|7.6|2||380
@@ -910,7 +910,7 @@
 4068706531903|Rote Grütze|
 4068706625855|Doradenfilets|Gourmet|120|19|0|4.9||||||
 4068706677311|Energy Drink Guave|Golden Power|66|0|16|0||16|0|0.06||500
-4068706877247|Aldi Fisch Almare Feine Lachsfilets in Cranberry-Chili-Sauce 2.99€ 200-g-Dose|Golden Seafood
+4068706877247|Aldi Fisch Almare Feine Lachsfilets in Cranberry-Chili-Sauce|Golden Seafood
 4068706926655|Linzer Spitzbuben|Alpen Schmans|412|5.8|63|15|2|23||0.6||
 4069365713471|Sparkling Tea - Grüntee alkoholfrei|Reh Kendermann|25|0|6.9|0||4.5|0|0|275|275
 4069365839423|Rapsöl|Bellasan|828|0|0|92|0|0|6.4|0||500
@@ -1025,7 +1025,7 @@
 4260135614527|Cheddar & Cheese Sauce Jalapeno|The Imokilly Cheese
 4260145930303|Blütenhonig|Imkerei Doll
 4260158880831|Green - Suisse Chocolate|Florida Eis|211|5.7|24|10|1.9|24|6.7|0.21||
-4260165695039|Herrmann Gewürze Premium Qualität Jambalaya (USA, Louisiana) 100g 3.99€ 1kg|Hermann Gewürze
+4260165695039|Herrmann Gewürze Premium Qualität Jambalaya (USA, Louisiana)|Hermann Gewürze
 4260170210111|Chicken curry|
 4260178739775|Bio Schorle Maracuja&Orange|Proviant|23|0|5.4|0||5.4|0|0||
 4260188781375|Beerenmüsli|MyMüsli|381|10.7|54.3|11.5|8.8|10.3|1.6|0.03||1750
@@ -1184,7 +1184,7 @@
 4316268590655|Premium Knusper-Früchtemüsli - Multi-Frucht|Korn Mühle|434|8.9|65.9|13.4|7.3|25.8|6.1|0.1||500
 4316268634175|Tagliatelle|Mondo Italiano|374|13.5|75|1.5|3|3|0.3|0||500
 4316268657471|Schoko-Käsekuchen|Backstube|266|7|32.7|11.6||16.8|3.7|0.43||270
-4316268658751|Antipasti Rote und Grüne Paprikaglocken 150g 1.99€ 1kg 13.27€|Genusswelt|187|3.7|3.2|17||1.1|10|2.7||150
+4316268658751|Antipasti Rote und Grüne Paprikaglocken|Genusswelt|187|3.7|3.2|17||1.1|10|2.7||150
 4316268662079|Milchreis|Grandiso|113|3.5|21.6|1.4||8.4|0.8|||
 4316268665919|Knusperfilets - Käse-Kräuter|Sea Gold
 4316268688703|Feta|Zeus|269|17|0.5|22||0.5|13|2.2||200
@@ -1562,7 +1562,7 @@
 5908257109567|Filet z dorsza w sosie szpinakowy||83|11|4|2.4|0.8|2.9|1.6|1.75|360|
 5908267100479|White Rice Uncooked|Janex|345|7|77|0.7|2.4|0.2|0.2|0.01||400
 5941132015935|Colorant rosu|Dr. Oetker
-5941194000191|098111 Croco Crackers Salted|Croco|508|8.3|60|25.4||5.5|18|1.3||100
+5941194000191|Croco Crackers Salted|Croco|508|8.3|60|25.4||5.5|18|1.3||100
 5941238005311|Telemea de vaca|Hochland|280|13|0.7|25||0.7|17|3||500
 5941311023423|Bitz & Bifes Șuncă și Cașcaval|Viva|531|5|64|28|1.6|3|2.8|3||100
 5941355015231|Fulga cioco|Fulga|68|3.4|9.7|1.7||9.7|1.5|0.11||200
@@ -1698,7 +1698,7 @@
 7613036412735|Meritene sabor fresa|Nestlé|350|31|56|1||51|0.8|1||
 7613037647167|Postres praliné|Nestlé|553|6.5|53|34.4||51|13.8|0.09||
 7613037947199|Tomato soup|Maggi
-7613039350591|Calendrier de l'avent KitKat sensés (|Nestlé|530|8.5|55.5|29.8||46.9|16.2|0.28||
+7613039350591|Calendrier de l'avent KitKat sensés|Nestlé|530|8.5|55.5|29.8||46.9|16.2|0.28||
 7613039502143|Escargots chocolat noir et lait|Nestlé|566|6.6|49.2|39.6|5.9|46.3|14.3|0.05||362
 7613039830079|Fond pour Rôtis - Boîte de|Maggi
 7613287292735|Jab-brzos mus|Bobo frut 150g
@@ -1955,17 +1955,17 @@
 8480010205503|Morion integral galleta maría|Gullón|440|7|74|12|4|22|6|1||
 85161535|Mutti|Mutti|60|1.7|5.4|5.6||3.2|0.59|0.6||
 8586001542975|CBA syrové nite údené|Milsy
-8586004534847|361091 čaj púpava|
-8586004535615|361097 čaj vedený|
-8586015360831|Jablkova stava s visnou|
+8586004534847|Čaj púpava|
+8586004535615|Čaj vedený|
+8586015360831|Jablková šťáva s visnou|
 8588008787519|Hair Vitamins Healthy Hair Gummies|Bloom robbins
-8590421041727|Baby Dýně a mrkev|Nature's Promise
+8590421041727|Baby dýně a mrkev|Nature's Promise
 85909311|Margot Tyčinka s kokosem|Orion
 8592084404031|Rozpustný nápoj fenyklový|Sunar
-8593893786431|Orion Oříšek|Orion
+8593893786431|Orion oříšek|Orion
 8594000770367|Holandské kakao|Kávoviny Pardubice
 8594004497215|Rýže loupaná|Česká Cena
-8594005161023|Lázeňské oplatky Český Krumlov oříškové|CLIP Luhačovice
+8594005161023|Lázeňské oplatky český Krumlov oříškové|CLIP Luhačovice
 8594010300479|Biere|
 8594044140607|Tantum verde forte|
 8594045600063|Škvařené vepřové sádlo|Uzeniny Příbram
@@ -2053,7 +2053,7 @@
 8801073411647|Buldak Carbonara|Samyang|392|9.1|61|12|1.8|4.3|5.9|3.1|130|130
 8809348250175|Tempura Powder|Seven Co
 8850096970303|Mixed Nuts|Nut Waljer
-8850487021119|Chili paste shrimp flavor 228g 3,99€ 17.50€ per|Mae Pranom
+8850487021119|Chili paste shrimp flavor|Mae Pranom
 8851639006527|Tonkatsu Sauce|Yamamori
 8852108475455|Morning Glory / Wasserspinat||20|2.6|3.7|0.2|1.4|||||
 8853662008639|Papaya|

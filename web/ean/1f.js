@@ -39,7 +39,7 @@
 0044000069919|Cakesters|Oreo|465.1|3.5|61.6|24.4|1.2|34.9|9.3|1.3|86|86
 0044000071967|Toffee crunch|Oreo|482.8|3.4|72.4|20.7|0|44.8|6.9|0.78||
 0044000072223|Thin oreos|Oreo|500|3.8|73.1|23.1|0|46.2|7.7|0.67||
-0044000088095|Chicken & Waffles" Cookies|Oreo|482.8|3.4|69|24.1|0|37.9|8.6|1.21|29|
+0044000088095|Chicken & Waffles Cookies|Oreo|482.8|3.4|69|24.1|0|37.9|8.6|1.21|29|
 0047604106783|Bio - Rinderfond|Jürgen Langbein
 0048802321183|Scheibenwurst|
 0049000032031|Fanta Orange|Fanta
@@ -882,7 +882,7 @@
 4104060026911|Bio-Jogurt mild 0,1% Fett|Andechser Natur|36|4.9|3.8|0.1||3.8|0.1|0.18||150
 4104060031519|Bio-Joghurt Heidelbeere-Cassis|Andechser Natur|78.2|4.4|8.4|3||7.9|2|0.13||250
 4104420016927|Hirse|Alnatura
-4104420115743|Rossmann Alnatura Bio Haferflocken Großblatt Bioland 500 g 1.29€ (1 kg = 2,58 €)|Alnatura|367|13|59|6.5|10|1.1|1.3|0.02||500
+4104420115743|Rossmann Alnatura Bio Haferflocken Großblatt Bioland|Alnatura|367|13|59|6.5|10|1.1|1.3|0.02||500
 4104420142367|Kasseler Braten|Alnatura|118|19.4|1.1|3.9|0|1.1|1.6|1.8||80
 4104420217119|Sauerkirschen (TK)|Alnatura|49|0.9|8.5|0.5|0.5|8.3|0.1|0.03||300
 4104420239135|6 Bio-Eier|Alnatura
@@ -1878,7 +1878,7 @@
 8586000514591|Lahůdka jahoda|Boni
 8586001079839|Ľanová tyčinka|Ravita
 8586014357023|Dried onion|Thymos
-8586022772511|Gastro bravcova sunka krajana 557. 1000g|
+8586022772511|Gastro bravcova šunka krájaná 557. 1000g|
 8590421055007|Kyselí červíci|Kitbis
 8590421075487|Pecan nuts|
 8591119001887|Bursting berries & banana|
@@ -1886,7 +1886,7 @@
 8594041590047|Turecký med|Perla
 8594062420767|Těstoviny - fleky|Avelopa
 8594181462303|Seminy Sonnenblumenkerne geroestet|Slco
-8595072600095|479048 skořicový cukr|Dr. Oetker
+8595072600095|Skořicový cukr|Dr. Oetker
 8595072603935|Droždie sušené|Dr. Oetker
 8595139766047|Luncheon meat|Hamé
 8595151948575|Lípa s medem|Megafyt

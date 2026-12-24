@@ -902,7 +902,7 @@
 40685144|Selleriesalat|Stollenwerk|31|0.7|4.7|0.5|2.8|3.5|0.1|1.08|190|190
 4068706211928|Knister Pop|Trauer Joe's
 4068706486616|Thon|Yellowfin|118|28|0|0.8||0|0.3|||
-4068706628184|Sonnenblumenkerne, 650 g vegan 1.65€ Packung 1kg 2.54€|Aldi Bio|593|18|12|49|6.3|0.5|5.7|0.01||650
+4068706628184|Sonnenblumenkerne, 650 g vegan|Aldi Bio|593|18|12|49|6.3|0.5|5.7|0.01||650
 4068706856792|Vol-Au-Vent Königinpasteten|Back Family|557|8.2|43|38|1.9|0.9|20|1.2|25|150
 4069309008984|Corn Crunch Vollmilch|Hussel|498.6|7.4|59|25||23|11|1.52||
 4069365018200|Gemüsemais|Bio Hofer|71|2.5|11|1.2|3.1|5.7|0.3|0.01|140|
@@ -983,7 +983,7 @@
 4260000666200|Orangensaft|Junginger
 4260011991384|Thymian|
 4260011993432|Pastasosse|Herrmann
-4260011993944|Fünf-Gewürz-Mischung 70g 3,69 100g 5,27€. 1kg 52.70€|Herrmann Gewürze Premium Qualität
+4260011993944|Fünf-Gewürz-Mischung 70g 3,69|Herrmann Gewürze Premium Qualität
 4260031835224|Regionale Freiland-Eier|Engl Eier|140|12.7|0.27|9.8|0|0.27|2.6|0.31||
 4260037920344|Gansl Cola-Mix||36|0|8.5|0|0|8.5|0|0||
 4260042082136|Green Smoothie Bowl||70|3|4.6|3.7||3.8|0.8|0.4||
@@ -1305,7 +1305,7 @@
 5036589255512|Hearty Cream of Vegetable|Yeo Valley|53|1.7|6.8|1.7|2.2|1.8|0.9|0.44||
 5050083917400|Xtra Spicy Chilli Sauce|Pringles
 5051007109208|Chips Paprika|Tesco
-5051007111768|Kuřecí parky|Tesco
+5051007111768|Kuřecí párky|Tesco
 5051622662232|Peeled potatoes in water|Tesco|69|1.5|15.1|0.1||0.7|0.1|0.1||567
 5053827186520|Wholegrain wheats pure|Kellogg's|371|14|68|2.5|10|2.4|0.3|0.03|40|450
 5053827206488|Crunchy Nut Granola Bar - Chocolate & Nuts|Kellogg's|521|12|41|33||25|10|0.35||128
@@ -1552,7 +1552,7 @@
 5906827016536|Rolled oats|Melvit|374|13|61|6.7|9|1.6|1.3|0.01||
 5906827017816|Pieczywo chrupkie 5 zbóż Crispy|Melvit
 5907069000024|Cukier Puder|Diamant
-5907314051672|131441 kukuričné placky|
+5907314051672|Kukuričné placky|
 5907437368664|Corn flakes|K-Classic|388|8.5|83|1.9|2.4|6.3|0.6|1.5||500
 5907459846232|Mąka ryżowa|Bezgluten
 5907467728728|Sok Z Białych Grejpfrutów|Vita Plus|46|0.6|10|0.3|0.3|10|0.1|||
@@ -2007,13 +2007,13 @@
 8586011332184|Kláštorná kalcia|
 8586011332696|Fort3|Semtex
 8586011333464|Royal crown cola|
-8586014354008|401389 vývar|
-8588000105816|409084 nové korenie celé|
+8586014354008|Vývar|
+8588000105816|Nové korenie celé|
 8588000133208|Ľubovnianka magnéziová|L'ubovnianka
 8588006892888|Blueberrg|
 8590132073048|Paprika Kajenská mletá|Kotányi
 8590311104600|Character cookies|
-8590345414744|Borůvkový Jogurt|Srdce Domova
+8590345414744|Borůvkový jogurt|Srdce Domova
 8593875518296|Černý citrón|Litovel
 8594004174680|Grüner Tee Sencha|K-Bio
 8594009797976|Petržlen koreňový praný balený čerstvý|

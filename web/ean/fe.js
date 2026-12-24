@@ -636,7 +636,7 @@
 4047247081726|Sweet Popcorn|Sun Snacks|414|3.8|84|6.2||57|0.7|0.01||500
 4047247130110|Holsteiner Schinkenmettwurst|Gut drei Eichen
 4047247224062|Vino|Rosado
-4047247302654|Aldi Meine Käsetheke Käse Nordholland Premiumkäse Gouda mittelalt 3.49€ 1kg|Meine Käsetheke
+4047247302654|Aldi Meine Käsetheke Käse Nordholland Premiumkäse Gouda mittelalt|Meine Käsetheke
 4047247303934|Cheddar|Meine Käsetheke|392|26|0.1|32||0.1|20|1.9||
 4047247319294|Knusper Kekse Kakaocreme|Biscotto|517|6.7|57|29|2.1|41|17|0.4||175
 4047247526654|Sekt Brut|Cremant Baden
@@ -748,7 +748,7 @@
 4061289000446|Bodyfit 3k-Protein Shake Schoko|Maxi Nutrition|366.7|83|2.3|2||0.67|0.67|0.67|30|
 4061458015486|Teewurst Grob|Gut drei Eichen|371|15|1|34||1|13|3||125
 4061458016254|Schinken Teewurst|Böklunder
-4061458018302|Aldi BIO ALL Seasons Himbeeren Ganze Himbeeren in natürlicher Größe 4.99€|All Seasons|54|1.6|7.1|0.3|4.9|5.5|0.1|0.03||500
+4061458018302|Aldi BIO ALL Seasons Himbeeren Ganze Himbeeren in natürlicher Größe|All Seasons|54|1.6|7.1|0.3|4.9|5.5|0.1|0.03||500
 4061458020862|Würstchen|Ammerländer|243|13|0.5|21||0.5|8.4|2||
 4061458038782|Kalbsleber|
 4061458046206|Goldhöhle|Alpenmark|419|26|0|35|0|0|20|1.8||160
@@ -1885,12 +1885,12 @@
 8480000867582|Salmón al natural|Hacendado|134|21.6|0|4.9||0|0.8|0.83||
 8480010283006|Aros de Avena crujientes|Eroski|121|3.9|20|2|2.9|2.2|0.4|0.06|30|400
 8501110089982|Rhum|Havana Club
-8586003120126|Plnený Ertlovský Perník marhuľový s tmavou polevou|Erbia
-8586003443966|Csabai klobasa|
-8586009418494|361600 čaj pigi limetkou|
-8586010870526|368110 cappuccino classic CBA|
+8586003120126|Plnený Ertlovský perník marhuľový s tmavou polevou|Erbia
+8586003443966|Csabai klobása|
+8586009418494|Čaj pigi limetkou|
+8586010870526|Cappuccino classic CBA|
 8586022217470|Creatine Tabs|GymBeam
-8588009623038|377084 snack safari mix|
+8588009623038|Snack safari mix|
 8593807753214|Řecký jogurt jablko-hruškový|Boni
 8593875713790|Octagon limitovaná edice|Zubr
 8594014861822|100% Whey Protein - malina|Nutrend

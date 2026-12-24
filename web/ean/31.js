@@ -806,7 +806,7 @@
 4061458041393|Salmiakko||392|0.5|97.6|0||63.4|0|||
 4061458042161|Käsespätzle|La Finesse|163|7.9|24|3.6||0.5|2|0.74|400|600
 4061458043441|Gouda light|Golden cheese edeka
-4061458043953|Tafelfertiger Fond Bratenfond 1.29€ 400-ml-Glas 1l 3.23€|Gourmet Finest Cuisine|10|0.8|1.3|0.5|0|1.1|0.1|0.97||400
+4061458043953|Tafelfertiger Fond Bratenfond|Gourmet Finest Cuisine|10|0.8|1.3|0.5|0|1.1|0.1|0.97||400
 4061458044721|Früchte Mix Smoothie|Sweet Valley|54|0.5|11|0.5||9.2|0.1|0.03||450
 4061458050609|Hollondaise|Delikato|311|1.2|4.2|32||1.9|3.7|1.2||300
 4061458069809|Vegane Bio-Streichcreme - Avocado|Mein Veggie Tag|363|5|5.6|35||3.3|5|1.1||180
@@ -837,7 +837,7 @@
 4061462502705|Topfenstrudel|Pan Surgelati|310|7|28|19||11|7.5|0.59|50|
 4061462552625|Berner Würstel|Greisinger|269|15|0.5|23||0.5|10|1.67|125|
 4061462645297|Herzen, Sterne, Brezeln - Weiße Schokolade|F.A. Crux
-4061462802737|Reis Express Vollkornreis & Braune Linsen 250g 1.49€ 1kg 5.96€|Aldi GUT bio|152|3.4|27|2.8||0.5|0.4|0.79||250
+4061462802737|Reis Express Vollkornreis & Braune Linsen|Aldi GUT bio|152|3.4|27|2.8||0.5|0.4|0.79||250
 4061462853937|Broccoli|
 4061463964465|Zucchini Chutney|Rettenswert|85|1.4|19|0||18||1.28|50|150
 4061464100145|Bayerischer Eisbergsalat|Unser Bayern
@@ -1950,7 +1950,7 @@
 8595139796273|Májka|Hamé
 8595231217201|Vinea bílá|Kofola
 8595560612913|Maková náplň|
-8595606212145|098670 Pom-Bär originál|
+8595606212145|Pom-Bär originál|
 8600947030577|Rostilj|Aleva
 86469425|Sweet relish|Heinz|66.7|0|20|0|0|20|0|1||
 8681248481329|3D Crispy||530|4.5|60.5|30.6||1|0|1.8||
@@ -2011,7 +2011,7 @@
 8718868063281|Waffelkugeln mit Erdnuss|Bardollini
 8718885748017|Pablo's quinoa||482|13.5|48.2|24.7||25|3.8|0.04||
 8718907855921|Pindakaas 100% met stukjes|Albert Heijn Terra|606|24|11|50|8.1|5.5|9.5|0|15|350
-8719327097649|Granola protein crunch noisettes amande|Holie&amp;#039;s|451|20|30|24|15|2.8|2.9|0.01|25|350
+8719327097649|Granola protein crunch noisettes amande|Holie's|451|20|30|24|15|2.8|2.9|0.01|25|350
 8719874041393|Sonnenblumenkerne|Palm Brand|584|20.8|20|51.5|8.6|2.6|4.5|0.03||500
 8720195160625|Himbeeren|Driscoll's
 8720326112561|Crunchy muesli muts zonder suiker|Picnic|431|11|59|18|||||20|400

@@ -213,7 +213,7 @@
 29039760|Schokolade, Kaffee Sahne|Château|558|8.2|51.1|35.4|0.38|50.5|21.7|0.3||200
 29066384|Heringshappen in Sahnesauce|Nordholmer|245|6.8|7.1|21||0.4|2.7|1.8||250
 29067152|Schwarzwälder Schinken|Gut drei Eichen|243|26|1|15||1|6.4|5.5|26|200
-29067664|Rispentomaten Klasse 1 Deutschland 1.39€ 650g Schale 1kg 2.14€|ALDI Gemüse|19.3|0.86|2.5|0.26|1.2|2.5||0.01||650
+29067664|Rispentomaten Klasse 1 Deutschland|ALDI Gemüse|19.3|0.86|2.5|0.26|1.2|2.5||0.01||650
 29068432|4 pains Pitas|Mannapain|258|7.9|52|1.4||2.4|0.4|1.3||
 3011360034960|Velouté de potiron à la crème fraîche|Knorr|38.6|0.9|3.5|2|1.5|2.5|1|0.81||500
 3023260033424|Schafskäse|Salakis|272|16|0.8|23||0.8|16|2.8|180|180
@@ -681,7 +681,7 @@
 4047247122320|Chicken Nuggets mit Curry Dip|
 4047247250832|Linseneintopf mit Würstchen||96|5.4|7.6|4.3||0.8|1.5|0.75||
 4047247268240|Gebratenes Gemüse in Tomatensauce|Tesoros del Sur|55|1.2|8.2|1.6||6.5|0.2|0||420
-4047247274128|Orangensaft 100% Saft aus Konzentrat 1-Liter-Flasche Liter 2.19 € Zzgl. Pfand|Rio d'Oro|17.6|0.32|3.6|0.2||3.6|0.04|0.01|250|1000
+4047247274128|Orangensaft 100% Saft aus Konzentrat 1-Liter-Flasche Liter|Rio d'Oro|17.6|0.32|3.6|0.2||3.6|0.04|0.01|250|1000
 4047247423120|Salami|Aldi Meine Metzgerei|257|21|0.5|19||0.5||3.64||
 4047247653008|Flirtea Pfirsich||26|0.5|6.2|0.5||6.1|0.1|||
 4047247696272|Iberico-Käse|Tesoro del Sur|389|22|1|33||0.5|29|2.36|150|
@@ -757,7 +757,7 @@
 4056489571728|Schweine-Rinder Cevapcici|Grillmeister
 4056489589648|Honey roasted peanuts|Alesto|535.7|21.4|28.6|42.9||17.9|5.4|0.62||850.5
 4056489615248|Escalopes de porc||115|23|0.5|2.6||0.5|0.9|||
-4056489620112|Vegane Chunks  Klassik Style|Lidl|158|21|4.8|5.3||1.2|0.7|1.52||
+4056489620112|Vegane Chunks Klassik Style|Lidl|158|21|4.8|5.3||1.2|0.7|1.52||
 4056489636496|Centros merluza del cabo con piel|Lidl|105|15.1|0|5||0|1|0.25||
 4056489639824|Öl - Olivenöl Extra G.U. Kalamata|Deluxe
 4056489640592|Bio Tomate ketchup|Kania|103|1.8|20.3|0.5|4|17.6|0.1|2.57||500
@@ -928,7 +928,7 @@
 4104560008080|Fassbrause Hollunder|Barre|38|0|8.9|0||6.7||0.2||
 4104690811536|Delikatess Katenbauch|Kleinemas
 4104690835600|Snacki Peitschen|Kleinemas|509|32|3|41||1|19|3.44|10|100
-4104720009360|Händlmaier Senf, Würstl 0.2 l 7,45 €|Händlmaier Senf|90|6|3.4|4.9||2.7|0.4|2.85||1000
+4104720009360|Händlmaier Senf, Würstl|Händlmaier Senf|90|6|3.4|4.9||2.7|0.4|2.85||1000
 4104720021904|Caesar Dressing|Luise Händlmaier|9|0.5|0.8|0||0|0|1.97|15|240
 4106060052112|10-Multivitaminsaft|Beutelsbacher|45|0.4|10|0.1||9.5|0.02|0||1000
 42037392|Fru Mate Citro|Privatbrauerei Kiesling|28|0|6.5|0|0|6.5|0|0||
@@ -1033,7 +1033,7 @@
 4260272988048|Bio-Kesselchips|Bioland
 4260276620432|Pfeffer schwarz|Türke
 4260281210000|Dettingen Apfelsaft|Hofladen Straßer
-4260283712656|Muh KaTa Sauce (|Tom Yang
+4260283712656|Muh KaTa Sauce|Tom Yang
 4260287186576|Nocco Miami Strawberry|
 4260289421200|Streichwurst Natur|The Vegan Cow|275|5.2|13|22.2|1.4|1.8|1.7|0|20|
 4260302072976|Gulaschsuppe Mit Rindfleisch|Schenke Delikatessen|59|6.5|2.2|2.4||1|1.2|0.61||
@@ -1621,7 +1621,7 @@
 6858421007504|Huhn Pikant Aufstrich|Argenta|312|10|2.8|29||0.8||||95
 68982416|Oreo|Milka
 6911657980048|Blended sésames oil|Heinz|899|0|0|99.9|0|0|9.3|0||
-6922163621264|Shan Wai Shan Tea Matcha Tea 80g 4,99€ 62,38€ pro|
+6922163621264|Shan Wai Shan Tea Matcha Tea|
 6922935101840|Gerstengraupen|
 6925425474448|Jellies|Chupa Chups|341|4.8|78.7|0.2|0|58.5|0.2|0.13|90|90
 7004719103376|Apricot Jam|Tesco|249|0.5|61|0.1||61|0|0.03||
@@ -2004,7 +2004,7 @@
 8586001079440|Paličky grahamové|Ravita
 8586002576528|Rožok tmavý balený|Penam
 8586014742928|4 Živlý|Karpatská Perla
-8586018187664|Pražené arašídy solene|Křupeto
+8586018187664|Pražené arašídy solené|Křupeto
 8588000289936|Yellowfin Tuna in Brine|Sun & Sea
 8590079413648|Celer s ananasem|Efko
 8590421053072|Baby Diaper Nature's promise, Junior|

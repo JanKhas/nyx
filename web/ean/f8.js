@@ -218,7 +218,7 @@
 28439288|Hackfleisch gemischt|
 29033720|Kakaopulver|Van Botta|368|19.9|8.9|20.7||0.6|12.5|0.07||250
 29061112|Eisfix Kakao|Mucci
-29081080|Bärlauch 1kg 2.00€ Gtin 29081080|Aldi Bio Kräuter
+29081080|Bärlauch|Aldi Bio Kräuter
 29428984|Poke Bowl Sriracha Prawn|Marks & Spencers|172|5.1|19.4|7.9|1.2|4.8|0.9|0.9|328|328
 29463800|Tomato + Hidden Veg|Marks & Spencers|66|1.2|4.9|3.9||4.2|0.4||125|
 3011360021496|Aromat|Knorr
@@ -785,7 +785,7 @@
 4061458076920|Grill-Sauce - Honey|BBQ|139|0.7|32|0.5||24|0.1|1.6||300
 4061458081528|Sensation - Haselnuss-Praline|Mucci|340|3.9|33|21||32|12|0.25||288
 4061458125048|Delikatess Rotkohl Küchenfertig|King's Crown|59|1.2|11|0.5||10|0.1|1.38||650
-4061458147576|Aldi Back Family Sahnesteif Für die Zubereitung von Schlagsahne 0.39€|Back Family|370|0.5|92|0.5||62|0.1|0.1||8
+4061458147576|Aldi Back Family Sahnesteif Für die Zubereitung von Schlagsahne|Back Family|370|0.5|92|0.5||62|0.1|0.1||8
 4061458151160|Dunkler Schokoladen-Ruhrkuchen||433.1|6|53|21||40|12|0.26|196|196
 4061458227704|The Wonder - Aufschnitt Brokkoli|Mein Veggie Tag|169|1.5|4.2|15||1.3|1.1|2.4||50
 4061458298360|Garnelen Aioli-Kräuter|Gourmet Finest Cuisine|257|9.2|5.8|22||4.7|2.4|1.3||125
@@ -859,7 +859,7 @@
 40685816|Junger Spinat|Stollenwerk|28|3.3|1|0.6||0.4|0.1|1.1||650
 4068706078712|Waffelhörnchen mini|Mucci
 4068706630392|Black Olives|Alle Seasons|134|0.5|0|14|3|0|2.2|2||
-4068706678776|Schall 4.99€ 6st|
+4068706678776|Schall|
 4069365087480|Landjäger|
 4069365143544|Caesar Dressing|Fresh cut
 4069365923832|Kernemix|Bio Aldi|621|25|8|53|7|2|7.5|0||275
@@ -1891,7 +1891,7 @@
 8057737402616|Energia mix|Ciavolino|550|13|31|40|9|27|5|0||
 80744184|Gum tropical|Mentos
 80747512|Filetti di tonno|Callipo|173|27|0|7.2||0|1.1|4.6||
-8076809050104|Lasagne (|Barilla|358.8|12.5|71.2|2|3|3.5|0.5|0.01|42|500
+8076809050104|Lasagne|Barilla|358.8|12.5|71.2|2|3|3.5|0.5|0.01|42|500
 8076809517560|Macine|Barilla|482|6|68.2|20|2.8|19|3.9|0.82||1000
 8076809544696|Napoletana|Barilla|67|1.4|6.2|3.9|1.8|5.2|0.4|0.96||
 8076809575416|Penne rigate|Barilla|359|11.5|72.2|2|3|3.5|0.5|0.01||500
@@ -1939,7 +1939,7 @@
 8586021107192|Kuracia pečeň|EU Poultry
 8588005524216|Alaska Milk cream|
 8590079399928|Bílé zelí nekysané sterilované|Efko
-8590132015864|Provensálské Bylinky|Kotányi
+8590132015864|Provensálské bylinky|Kotányi
 8590132073208|Peperoncini sušené|Kotányi
 8593837255160|Krém na dukátové buchtičky|Vitana
 8593837256952|Italské bylinky|Vitana
@@ -1948,7 +1948,7 @@
 8594013597432|Lyons irish cream cappuccino|
 8594071984120|Baked beans|
 8594181602808|Agrezz|
-8594222110200|Cukrová vata Jablko|Tary Sweets
+8594222110200|Cukrová vata jablko|Tary Sweets
 8595019500792|Zimt|
 8595566401016|Laktobacily,6 6 kmenů/6 kmeňov|
 8595602540792|Sterilised Duck&Turkey|Brit Care

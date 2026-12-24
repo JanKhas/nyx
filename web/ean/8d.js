@@ -1390,7 +1390,7 @@
 5400357605005|Fraises|Hoogstraten|33|5.2|4.2|0.1||4.2|0.1|0.16||500
 5400606936461|Taschentücher|Amazone
 5400606965133|Bio-Quinoa Weiß|Amazon Our Essentials|353|14.1|57.2|6|7|5|0.7|0.01||500
-5410126676365|17000737 Biscoff cream|Lotus|522|4.3|66|27|1.2|35|12|0.81|10|110
+5410126676365|Biscoff cream|Lotus|522|4.3|66|27|1.2|35|12|0.81|10|110
 5410126832013|Gaufres de Liège|Lotus|441|5|55.9|21.7|1|29.4|10.5|1.01||225
 5410153215629|Sauerkirschen entsteint|Beste
 5410153237133|Basic Salsa Medium||30.1|1|5.5|0.2|1|3|0.1|1.3||300
@@ -1988,7 +1988,7 @@
 8593837269389|Hovězí maso|
 8594000735373|Kukurica na praženie sieť|
 8594004770189|Zde žije jogurt borůvkový|Agrola
-8594008802701|371282 mak mletý|
+8594008802701|Mak mletý|
 8594011985293|Kešu pražené solené|IBK Trade
 8594018432653|Cannabis Chocolate|
 8594043794061|Linsensuppe|Expres Menu

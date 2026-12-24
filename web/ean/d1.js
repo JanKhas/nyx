@@ -511,7 +511,7 @@
 4010355486929|Hygienespüler|DM DenkMit
 4010442412497|Macadamia|Farmer's Snack|730|8.7|4|73.3||2|11|0.03|30|
 4011420029393|Meeresfrüchte Italia|Werner Lauenroth
-4011424116945|AG Broccoli 500g 0.95€ 1kg 1.90€|Behr
+4011424116945|AG Broccoli|Behr
 4011436102097|Lachsschinken Pariser Art|Wilhelm Brandenburg
 4011437043153|Appleford's Melasse|Vitam|289|2.1|69.4|0|1.4|51.8|0|0.25||680
 4011849570001|Mezzelune Steinpilze|Pasta Nuova|265|10.7|36.1|8.2||2.1|2.9|0.79|250|
@@ -1120,7 +1120,7 @@
 4311501030097|Type 405|G&G|342|1|72.3|1||0.7|0.1|0||500
 4311501053393|Junge Erbsen|
 4311501129425|Küstenkase cremig-aromatisch|Herzstücke Edeka|347|21|0.5|29||0.5|21|1.57||150
-4311501711057|Irish Angus Burger 300g 4.99€ 1kg 16.63€|Edeka Herzstücke|211|18|1|15||0|7|1||300
+4311501711057|Irish Angus Burger|Edeka Herzstücke|211|18|1|15||0|7|1||300
 4311532174289|Orangen|Herzenstücke
 4311532427729|Gurke|Naturkind
 4311536155345|Sneaker-Socken, schwarz|Spirit of Colours
@@ -1678,7 +1678,7 @@
 7613035870161|P'tit dej|Nestlé|89|2.9|13|2.6|0.5|7.7|1.3|0.07||
 7613036078801|Shreddies|Nestlé|364|11|70|1.8|12|13|0.3|0.72|40|
 7613036082129|Street Pouch Bag|Nestlé|476|3.5|67.3|20.8||58.5|11.7|0.22||484
-7613036299473|368287 Nescafé Gold káva instantná|Nescafé
+7613036299473|Nescafé Gold káva instantná|Nescafé
 7613036832465|Extreme big chunks Coco chocolat|Nestlé|296|3.3|40|13||30|9.6|0.2|64|400
 7613036884945|Magic Asia Instant Noodle Cup Chili|Maggi
 7613036961745|Starbucks|Starbucks
@@ -1988,10 +1988,10 @@
 8500000655825|Ron Santero|Blanco 3 Años
 8585047311057|Datteln|
 8586000020177|Čokoládové kužlo s jahodami|Tami
-8586009417169|361024 čaj zelený marhuľa|
+8586009417169|Čaj zelený marhuľa|
 8586015875281|Kešu natural|Dle Gusta
 8586022215377|Men's Essentials|GymBeam
-8588003105233|Zavin|
+8588003105233|Závin|
 8588004518353|Greenlemon Pomelo Vitality L-Carnitine Vitamin Water, Greenlemon Pomelo|
 8591850045393|Tostones Tom|
 8591882757073|Czech republic|
@@ -2002,7 +2002,7 @@
 8594190025681|Cacao raw|
 8594403707601|Lager|Budějovický Budvar
 8594740482513|Bylinný čaj Nachlazení, chřipka|Leros
-8595072627665|413059 sirup super|
+8595072627665|Sirup super|
 8595121823697|Cottage Cheese Light|Blaník
 8595218042321|Ovocný čaj domácí pohoda|Manufaktura
 8595231213777|Mango|Korunní

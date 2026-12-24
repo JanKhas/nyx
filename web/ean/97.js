@@ -465,7 +465,7 @@
 4006402102423|Brotzeitkäse|Bergader|328|23|0.5|26|0|0.5|16|1.8|15|125
 4006402103703|Gipfelkäse|Bergarder|328|23|0.5|26|0|0.5|16|1.8||170
 4006540000919|Radler|Zwiefalter
-4006542052503|Vinglögg Mulled White Wine alk.. 11,5% vol. 750 ml 1 l Einwegpfand 0,25€|Ikea Getränk
+4006542052503|Vinglögg Mulled White Wine alk.. 11,5% vol. 750 ml 1 l Einwegpfand|Ikea Getränk
 4006639092887|Käse Salami|Stockmeyer
 4006639121303|Salami mit Parmesan mit feinem Edelschimmel|Stockmeyer|329|25|1|25||1|11|4.3||80
 4006639172503|Baguette-Salami|Premieur|331|25.9|0.5|25||0.5|11|4.1||125
@@ -1166,7 +1166,7 @@
 4311596695447|Hygiene-Einlagen Normal|Sophie
 4311605700247|Qualitätswein Rheinhessen|Bacchus
 4313249707415|Edeka hayunga Gutfleisch Kohlwurst|EDEKA hayunga Gutfleisch
-4313712093847|Erbsensuppe 900g 3.79€ 1kg 4.42€|EDEKA meine Mahlzeit|71|5.5|7.5|2.1||1.9|0.7|||900
+4313712093847|Erbsensuppe|EDEKA meine Mahlzeit|71|5.5|7.5|2.1||1.9|0.7|||900
 4313920011671|Bio Weizenmehl Type 550|Unsere Heimat Bio|340.9|10|71|1.1|3.5|0.4|0.2|0.01||1000
 4316268453271|Pizzaburger Diavolo Steinofen|Mondo Italiano|215.8|10|26.4|7.8||2.2|3.6|1.4|350|700
 4316268506519|Clarky's Chips Paprika|Clarkys
@@ -1541,7 +1541,7 @@
 5997233710231|Vegyes Virágméz / Blütenhonig|Penny
 5997523316631|Classic Asian Style|Cup Noodles
 5998200102295|Mizo Boci|Bonafarm
-5998200561047|Mléko , 2,8%|Riska|55.6|3|4.6|2.8||4.6|2|0.13||1000
+5998200561047|Mléko, 2,8%|Riska|55.6|3|4.6|2.8||4.6|2|0.13||1000
 5998202941847|Zakysaná smetana|Nádudvari
 5998202962583|Csirkecomb Filé|Nádudvari|199|10|16|9.6||0.8|1.6|1.87||
 5998304066455|Libamajas|Snack
@@ -1601,7 +1601,7 @@
 7311043011735|Sylt Kakor|Klassiska|520|5.5|57|29||22|13|0.5||300
 7311311024023|Mélange Moules|Santa Maria Delhaize
 7315122021783|Atlantic salmon fillets, skinless and boneless|IKEA|224|20|0|16|0|0|2.4|0.12|125|500
-7317400017303|Interdental-Bürste Easypick XS/S, 36 St. 35 € 36 St. 5,35 € (0,15 € je 1 St)|Tepe
+7317400017303|Interdental-Bürste Easypick XS/S, 36 St. 35 € 36 St.|Tepe
 7350041950103|Kirschlikör|Heering
 7350104402327|Fiber syrup|Nicks
 7414100018071|Natron|Kotányi
@@ -1927,7 +1927,7 @@
 8445291488663|Falafels poisxviche epinards|Garden Gourmet|203|9.1|15|9.9|8.7|1.3|0.9|0.87|95|190
 8445291542167|Capsules Nescafe Dolce Gusto Iced Frappe X16|Nescafé
 8445291689367|Beetroot falafel|Garden Gourmet|190|6.6|14|9.9|9|5|0.9|1.1|95|190
-8445291867543|Balaton Hořká čokoláda|Balaton|492.6|5.6|59.6|25.9|||||27|
+8445291867543|Balaton hořká čokoláda|Balaton|492.6|5.6|59.6|25.9|||||27|
 8445291994263|Goodnes Postre Protein 10g Sabor vainilla|Nestlé|98|8|9.8|2.1|0|9.8|1.2|0.37|115|115
 84467607|Kindermix|Haribo|335|1.9|80|0.5||45|0.1|0.35|25|550
 8480000086679|Pechuga de Pollo 92%|Mercadona|89|18.1|1|1.7||1|0.5|1.9|20|200
@@ -1939,10 +1939,10 @@
 8586000750487|Kefírové mlieko|
 8586001163415|Cesnaková pasta|
 8586008103063|Diabetu sausainiai|Diabeta
-8586009417879|366208 káva zlatý výber|
+8586009417879|Káva zlatý výber|
 8586011416471|Mexico spice|Mäspoma
-8586014359447|401268 ryža korenie|
-8586014359959|401120 cesnaková lupienky|
+8586014359447|Ryža korenie|
+8586014359959|Cesnaková lupienky|
 8586015324055|Grand Rose Colio|Hubert
 8586022215063|Black himalayan salt|
 8586028124567|Avocado Cooking Spray|GymBeam
@@ -1952,10 +1952,10 @@
 8590720394647|Asperges vertes miniature|Auchan
 8593807117207|Jogurt bílý selský|Olma
 8593837247639|Zeleninový bujón|Vitana
-8594005530775|Korunní Perlivá|Korunní
+8594005530775|Korunní perlivá|Korunní
 8594009791127|Petržlen kučeravý čerstvý|
 8594032850327|Čerstvá vejce|Schubert Partner
-8594044449175|Křen strouhany|Gustito
+8594044449175|Křen strouhaný|Gustito
 8594172642455|Cabernet Sauvignon Rotwein|Vinarstvi Velke Bilovice
 8595002110359|Mangue banane|Activia
 8595016549527|Organic Rice Syrup|Country life

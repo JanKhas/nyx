@@ -218,8 +218,8 @@
 28310594|Dijon Senf||159|7.2|3.2|12||2.7|0.8|6.5||
 28333890|Choco Crunchies||527|5.2|60.5|29.1||43.3|16.6|0.48||
 29023042|Harissa Salz-Gewürzmischung|Meschbrock-Wiese (Aldi)
-29024834|Mandarinen Klasse 1 Republik Südafrika 1.89€ 750g Netz 1kg 2.52€|Aldi Obst
-29050178|Aldi Meine Käsetheke Käse Nordholland Premiumkäse Gouda mittelalt 3.49€ 1kg|Meine Käsetheke|387|25|0.1|32|0|0.1|23|1.8||285
+29024834|Mandarinen Klasse 1 Republik Südafrika|Aldi Obst
+29050178|Aldi Meine Käsetheke Käse Nordholland Premiumkäse Gouda mittelalt|Meine Käsetheke|387|25|0.1|32|0|0.1|23|1.8||285
 29051458|Präsent-Ei|Oster Phantasie|533|5.5|58|31||57|17|0.17|20|350
 29072194|Hähnchen-Medaillons Hawaii|Jack's Farm|134|16|3|6.4||0|3.4|1.3||500
 3017620735042|Kinder surprise|Kinder|552|8.1|52.3|34.2||52.1|22.6|0.32||
@@ -1588,7 +1588,7 @@
 6914973203778|Snickers|Snickers
 6914973603394|Snickers|Snickers|480.7|8.6|57.8|23.9|||8.8|0.57|51|51
 6920802305858|Weizennudeln Wenzhou|
-6924743918658|17001010 lay's potato chips (artificial roasted chicken wing flavor)|Lay's|537.1|7.1|53.6|32.1|0|3.6|5.4|1.61|28|
+6924743918658|Lay's potato chips (artificial roasted chicken wing flavor)|Lay's|537.1|7.1|53.6|32.1|0|3.6|5.4|1.61|28|
 6934457615170|Eingelegte Pilze|
 6937218900034|Dried Mushrooms-Shiitake|Golden Lion
 6972135610178|Grüner Tee|
@@ -1920,7 +1920,7 @@
 8480000336194|Vegetable chips|Hacendado|500|5.5|40|32||31|2.7|0.6||
 8480000866882|Pimientos del piquillo|Hacendado|40|1|7.7|0.4||7.1|0.1|1.1||340
 8480017730626|Queso Fresco 0% m.g|Día|60|10.4|3.9|0.3|0|3.9|0.2|0.8||250
-8586004533826|233297 čaj zelený jačmeň|
+8586004533826|Čaj zelený jačmeň|
 8590376023106|Černá Hora|
 8592601118274|Candi|
 8593893762114|Tyčinka mléčná kokosová|Orion

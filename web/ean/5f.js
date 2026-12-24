@@ -445,7 +445,7 @@
 4002874757215|Bio Thymian|Goutess
 4002993065055|Chicken Nuggets|Bernard Matthews|167|15|13|6||1|1|1.28|150|
 4003171605087|Hähnchenroulade|
-4003185016671|Tessiner Senfsauce Feige 200ml 2,49€ 24,95€/l|ALDI Nord Soßen Wolfram Berge|369|0.4|88.9|0.4||82.2|0.4|0.11||200
+4003185016671|Tessiner Senfsauce Feige|ALDI Nord Soßen Wolfram Berge|369|0.4|88.9|0.4||82.2|0.4|0.11||200
 4003227051103|Fassbrause frühsport|Früh Kölsch|23|0.2|6.1|0|0|4.7|0|0.1||330
 4003240903007|Pink Grapefruit|Albi|39|0.6|8|0.5||8|0.1|0||1000
 4003301080159|Bree White Riesling|
@@ -493,7 +493,7 @@
 4007354609503|Paprika edelsüß|Edora
 4007415007071|Lychees|Mikado|70.9|0.5|17|0.1||14|0.1|0.03||255
 4007656011103|Schwarzwald Sprudel classic|
-4007680105311|Rinder Fond für Saucen und Suppen 500ml 1.99€ 1l 3.98€|EDEKA Jürgen Langbein Feine Küche|8|0.9|1|0|0|1|0|1||500
+4007680105311|Rinder Fond für Saucen und Suppen|EDEKA Jürgen Langbein Feine Küche|8|0.9|1|0|0|1|0|1||500
 4008074102879|Winter-Orange Mit Gewürzen|Wolfra|47|0.5|10.3|0.2||10|0.02|||
 4008088270687|Nusskernmischung|Kluth|630|21|11|54||4.8|5.6|||150
 4008088315487|Dörrobst|
@@ -673,7 +673,7 @@
 4045357006943|Feige & Thymian|Bresso|232|6|8.5|19||7.5|13|0.45|20|150
 4045612001119|Pflegecreme|Bellybutton
 4045800699999|Veganer Salat mit Kräutern Fleischsalat-Art|Kaufland K take it veggie|277|1.2|8.3|26|1.9|5.5|1.9|1.28||
-4047247034975|Glas Bügelglas mittel Aldi ASchätze des Orients –Couscous – 500 g 0.99€ 1kg|Glas mittel ALDI ASchätze des Orients|353|13|70|1.5||1.5|0.3|||500
+4047247034975|Glas Bügelglas mittel Aldi ASchätze des Orients –Couscous –|Glas mittel ALDI ASchätze des Orients|353|13|70|1.5||1.5|0.3|||500
 4047247035231|Zwiebelfleisch|Gut drei Eichen
 4047247063647|Mini-Apfelkissen|Backfrost Caldino|327|4.8|41.1|16|1.2|15.8|7|1|60|300
 4047247086431|Salami, Lange gereift, Klassik||381|29|1|29||0.5|12|4.25||
@@ -807,7 +807,7 @@
 4061462835551|Grillchampignons|
 4061462911583|Kalb in Sauce|Cachet
 4061463222367|Ganze Tomate|
-4061463223135|Oktoberfest Feuergebrannte Mandeln 200g 1.79€ 1kg 8.95|Aldi Traditionelle Genüsse|482|9.3|66|19||66|1.8|0.03||200
+4061463223135|Oktoberfest Feuergebrannte Mandeln|Aldi Traditionelle Genüsse|482|9.3|66|19||66|1.8|0.03||200
 4061463322975|3 Riesen-Germknödel - Kirschfrucht-Füllung|Wiesn Schmankerl
 4061463380319|One Rosé|Leo Hillinger
 4061463496799|Mie Nudeln|
@@ -1211,7 +1211,7 @@
 45453663|Coke|Coca-Cola
 4600680010335|Gateau|Nestlé|526|6.1|62|27.9||51.5|15.2|0.23||
 4602606010719|Cotton Bubble Gum Cherry|Chupa Chups
-4620015854687|Schwarzer Tee  Ivan Chai|Mon
+4620015854687|Schwarzer Tee Ivan Chai|Mon
 46595935|Nutella|Ferrero|540.5|5.4|59.5|29.7||56.8|10.8|0.1||
 4670025503327|Stoev Brotaufstrich Melone|IBF
 4745010483295|Candy Crunchy Rainbows|Candy Crunch|416.8|0|93.3|4.3||69.3||0||
@@ -1594,7 +1594,7 @@
 6946655200607|Südlicher Schüppling Pilz|Golden Lion
 6954132810591|Glasnudeln|
 6971452852575|Spicy Cold Beef Jerky||516.3|21|7.9|45.1||5.1|5.2|2.75||
-6974613130079|12000895 Oat-ly Oat Drink Loe Fat|Oatly
+6974613130079|Oat-ly Oat Drink Loe Fat|Oatly
 7035620023903|Mørk sjokolade 72%|Jacobs|584|8.5|33|44|11|29|27|0.1||100
 7076848571487|Buongrano|Barilla|452|7.7|64.3|16.3|8.7|20.5|1.6|0.54||
 7078882523743|Pedro alla genovese con basilico fresco|Barilla
@@ -1946,9 +1946,9 @@
 8580440802911|Góralek karmelowy|
 8584126852191|Vianočka balená|Penam
 8585000212575|Jahoda|
-8586000920927|401684 pizza korenie|
-8586009412959|233281 čaj žalúdok|
-8588000054367|233085 čaj prostata|
+8586000920927|Pizza korenie|
+8586009412959|Čaj žalúdok|
+8588000054367|Čaj prostata|
 8588009506911|Cibuľa červená očistená plátky|Metro Chef
 8588009911647|BTF lime|
 8590421074527|Weiße Cannellini Bohnen|Gustona
@@ -1957,7 +1957,7 @@
 8593807056223|Pierot Mango|Olma
 8594001240159|Tvaroh odtučněný|Ranko
 8594007093599|Smetana ke šlehání|Meggle
-8594010692703|Kureci parky se syrem|
+8594010692703|Kuřecí párky se sýrem|
 8594010890079|Hořčice kremžská|Senf
 8594070701407|Fleur de sel noir|Selection Carrefour
 8594183201375|Salát ovčí sýr s červenou řepou|Ugo

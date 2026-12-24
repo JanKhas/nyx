@@ -865,7 +865,7 @@
 4061462860805|Mini-Herzen-Sterne-Brezeln - Weiße Schokolade|F.A. Crux
 4061462956805|Morning Tee|Westminster
 4061463014917|Olivenöl||823|0|0|91||0|15|0||
-4061463215109|Fleischsalat mit Gurken 200g 1.29€ 1kg 6.45€|Gourmet Finest Cuisine|361|4.9|6|34.5||4.5|5.8|1.35||200
+4061463215109|Fleischsalat mit Gurken|Gourmet Finest Cuisine|361|4.9|6|34.5||4.5|5.8|1.35||200
 4061463388421|Heringsfilet in Sahnsauce|Almare Seafood|318|6.5|7.8|28.9||7.8|4.1|1.75||
 4061463463685|Geschälte Tomaten|
 4061463989253|Senf scharf|Le Gusto Aldi
@@ -1903,7 +1903,7 @@
 8033140533253|Penne Lisce|Afeltra
 8033256054789|Filetti di sgombro|Decò|156|23|0|6.3||0|1.9|1||125
 8033373571589|Olivenöl|I Preferiti|824|0|0|91.6||0|15.2|0||1000
-8033493350149|08859 Collerosso cicolana|
+8033493350149|Collerosso cicolana|
 8033493396741|Paste di pstacchio|Daidone
 8033520550405|Plumcake yogurt 10 pezzi|
 8034108530437|Steinpilze getrocknet|Forestfood
@@ -1976,12 +1976,12 @@
 8480000844293|Mini bocados|Mercadona|269|9|48|4|2.9|6.6|0.6|1.2|21|
 8480010204933|Aluminium|
 8586000984837|Cerveza|Zlatý Bažant
-8586004535301|361094 čaj dýchacie cesty|
-8586010870533|368111 cappuccino čokoláda CBA|
+8586004535301|Čaj dýchacie cesty|
+8586010870533|Cappuccino čokoláda CBA|
 8590421057285|Kuřecí junior salám|Albertovo Uzenářství
 8590421058053|Salám Lyon|Uzenářství
 8590421621509|Mléko 3.5%|Albert Basic
-8593837256709|401221 Guláš maďarský|
+8593837256709|Guláš maďarský|
 8593893762053|Tvaroh a borůvka|Orion
 8594000770053|Melta originál porcovaná|
 8594002114053|Omáčka na gril cibulová|Záruba Food
@@ -1997,7 +1997,7 @@
 8595028489989|Tapis pour fruits et kegumes|
 8595603575557|Aloe vera|
 8595606208261|POM-BAR Original|Pom-Bär
-8595606208773|Čočkové Chipsy Paprika|Bohemia
+8595606208773|Čočkové Chipsy paprika|Bohemia
 8595723200773|Yes jablko|Dobrá voda
 8600197445893|Lan-Mleveni|Nature's Promise|449|21.7|12.1|29.2|25|1.6|3.5|0.02||
 8605028600069|Kukuruz|Bonduelle|107|2.8|19|1.5||3.4|0.2|0.44||

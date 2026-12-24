@@ -149,7 +149,7 @@
 13798154|Omèga 3|Vita d'Or|450|0|0.1|50||0|11|0.31||500
 15799050|Neufchatel Cheese|Philadelphia
 16937994|Peanut Butter Crunchy (Pecan)|Prozis|616|25|15|49|7.3|8.9|5.9|0||
-19003146|Mandarinen Lose Ware; Klasse 1; Republik Südafrika 1.79€ 1kg-Preis 1kg = 1.79€|Aldi Obst
+19003146|Mandarinen Lose Ware; Klasse 1; Republik Südafrika|Aldi Obst
 20014858|Korn|Altstädter
 20037130|Canneloni roh|
 20064778|Premium Heringsfilets in Tomaten-Barbecue-Creme|Fjord Krone|240|12.7|4.8|18.8|0.3|2.7|2.8|1.3||200
@@ -203,7 +203,7 @@
 29014538|Stracke|Börner Eisenacher|356|25|1|28||0.5|12|4||240
 29035786|Käse Stängli||491|12|55|24||2|16|2.3||150
 29040650|Datteltomaten|ZON Fruit & Vegetables|19.3|0.86|2.5|0.26|1.2|2.5||0.01||500
-29041930|Plattpfirsiche Paraguayos Klasse 1 Spanien 0.95€ 500g Schal 1kg 1.89€|Aldi Obst
+29041930|Plattpfirsiche Paraguayos Klasse 1 Spanien|Aldi Obst
 29065738|Frischkäse-Fass - Natur|Bonifaz Kohler|270|6|3|26|0|3|17|0.6|30|200
 29066506|Rote Grütze|Meierkamp|95|0.7|21.2|0.2||16.3|0.1|2||1000
 29737482|Pusta Gewürzmischung für Grill & Pfanne|Kania
@@ -656,7 +656,7 @@
 4045851013386|Onigiri Korean Kimchi-Style|Shisu|130|2.8|28|0.8||7.3|0.1|1.8||
 4047247012874|Fleischklößchen in Paprikasauce|La Finesse|167|7.3|5.6|13|1|1.8|5.7|1.41||540
 4047247042826|Edel Vollmilch||544|7.5|55|32||54|20|0.18||130
-4047247162890|Bayerischer Leberkäs fein 1kg 6.49€|Gut drei Eichen|269|12|1|24||0.7|9.6|2.1||1000
+4047247162890|Bayerischer Leberkäs fein|Gut drei Eichen|269|12|1|24||0.7|9.6|2.1||1000
 4047247343626|Gouda viel Protein|Hofburger|295|31|0.1|19||0.1|13|1.6||200
 4047247993098|Café de America Latina|Gourmet Finest Cuisine
 4047329253386|Rinder-Rohschinken|Original Radeberger|118|23|0.9|2.5||0.6|1.5|3.9||80
@@ -1174,7 +1174,7 @@
 4335896535050|Mineralwasser still|
 4337182057482|Lait de croissance 2|Nestlé
 4337182065418|Weißer Pfeffer|Metro
-4337182087434|aro Orange|aro
+4337182087434|Aro Orange|aro
 4337182164746|Oregano Bio|Metro
 4337185276170|Harzer Roller|Kaufland|125|30|0.5|0.5||0.5|0.2|4||
 4337185276682|Pfirsiche halbe Frucht|Classic|70|0.5|15|0.5||11||||820
@@ -1676,7 +1676,7 @@
 7613033048074|Kartoffelcreme|Maggi|40.5|1|5.6|1.5|0.3|2.2|0.8|0.84||120
 7613033528842|Fruit Pastilles|Nestlé|352|4.1|82.6|0.1||55.9|0|0.3||
 7613033760778|Pure life still spring water|Nestlé|0|0|0|0|0|0|0|0.01||1000
-7613033835018|368280 Classic crema|Nescafé
+7613033835018|Classic crema|Nescafé
 7613034293770|Yogolino|Nestlé|86|3.2|11|3.1||8.5|2|0.1||
 7613034394378|Maggi il segreto del gusto|Nestlé|134|5|16.8|4.8||9.7|0.6|25||1000
 7613034619914|A l'ancienne moutarde|Thomy|151|7.8|8.7|7.8||6.7|0.5|4.3||
@@ -1965,18 +1965,18 @@
 8480000861450|Patatas fritas sabor serrano|Hacendado|533|6.6|50|33|4|0.6|2.8|1.6||150
 8585002445834|Supa galuste|
 8585047302666|Walnüsse|
-8586000921610|401434 maďarský guľáš|
+8586000921610|Maďarský guláš|
 8586007291402|Mitická|Mitická
-8586009413642|361354 čaj biely|
-8586014355722|384313 puding čokoládový CBA|
+8586009413642|Čaj biely|
+8586014355722|Puding čokoládový CBA|
 8588000033546|Diabeta|
-8588000993802|361616 čaj indický|
-8588001446154|Klobasa|
+8588000993802|Čaj indický|
+8588001446154|Klobása|
 8588007104010|Agravital Milk|Agravital
 8590421023754|Kokosová mouka|Nature's Promise
 8591036550154|Jedenáctka|Heineken
 8593868006410|Staropramen|
-8594001692682|Královská Šunka|Hamé
+8594001692682|Královská šunka|Hamé
 8594002782986|Smetana ke šlehání 31%|Mlékárna Kunín
 8594012792074|Broskyne polené|Giana
 8594016343050|Vepřová krkovice b.k. plátky|Dobré Maso

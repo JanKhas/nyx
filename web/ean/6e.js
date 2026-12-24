@@ -705,7 +705,7 @@
 4049728000110|Lapte de consum|Vreau din România|44|3.1|4.5|1.5|0|4.5|1|0.1|1000|1000
 4051281983342|Raumduft lime light|Ipuro
 4051415001966|Rubicon|
-4052600007022|Tupperware Hardkorn Senfpulver 25g 2.49€ 1kg 99.60€|Hartkorn
+4052600007022|Tupperware Hardkorn Senfpulver|Hartkorn
 4052667901806|Pomodori Marzanella|Viani
 4052700009582|Express White Choc & Crème Brûlée Crunch|Suchard|407|3.2|85|5.6|1.8|77|3.2|1.08|15|
 4053400272238|Fassbrause Limette|Kölsche Brautradition|23|0.1|5.3|0.1||4.4|0.1|0||330
@@ -824,7 +824,7 @@
 4061461431662|Wok Mix|King's Crown|16|1.6|1|0.5||0.5||1.1||
 4061461530990|Thunfischfilets|Tesoris del sol|123|26.8|0|1.8|||||175|
 4061461829742|Chicken tikka kebabs with katsu flavoured mayo-style dip - Aldi||193.3|16.3|7.8|10.5|1.2|4.3|3.5||60|
-4061461885038|Bruzzlkracher Klassik, 400 g 3.69€ Packung 1kg = 9.23€ Gekühltes Produkt|ALDI SCHWEIN GÜLDENHOF Bruzzlkracher|208|15|1|16||1|5|2.5||400
+4061461885038|Bruzzlkracher Klassik|ALDI SCHWEIN GÜLDENHOF Bruzzlkracher|208|15|1|16||1|5|2.5||400
 4061462013294|Eis-Dessert Foresta Nera|Mucci|254.4|2.8|33.3|12.2|1.4|27.8||0.16|90|
 4061462014574|Chocolate Sticks Erdbeer|Gourmet Finest Cuisine|536|6.5|60|30||59|19|0.21||
 4061462042478|Topping|
@@ -890,7 +890,7 @@
 4068706209390|Stracciatella Doppelino|Biscotto
 4068706443886|Irische Paprikagulasch vom Rind|Gourmet (Aldi)|118|11.8|3.4|6.2|0.5|2.3|2.5|1.17||
 4068706569326|Chickpea Fusilli|Aldi Bio|365|22|51|6.1|8.7|2.3|1.6|0.01||250
-4068706844270|Aldi Gourmet Finest Cuisine Senfsauce Mit Aprikose 0.99€ 105-ml-Glas Liter 9.43€|
+4068706844270|Aldi Gourmet Finest Cuisine Senfsauce Mit Aprikose|
 4068706997358|Wikinger Röllchen XXL|Finest Bakery - Aldi|492|3.9|60|26|1.1|49|14|0.31||400
 4069300003438|Heller Bock|Distelhausen
 4069365256558|Bio Gemüsebratlinge|Nur Nur Natur|124|4.8|18.3|2.7|3.6|2.6|0.5|0.98|80|
@@ -1957,12 +1957,12 @@
 8480000820334|Croissant con crema de cacao|Hacendado|476|7.7|44|30|2.8|24|11|0.6|41.7|375
 8585002524782|Lacto free Probiotic bezlaktózový jogurt biely sladný|Rajo
 8585030353262|Ovocný sirup s malinovou šťávou 33%|Natur Farm
-8585030353774|137278 popcorn maslo CBA|
-8586009415790|361046 čaj zelený baza citrón|
-8588000086894|144129 cukor práškový|
+8585030353774|Popcorn maslo CBA|
+8586009415790|Čaj zelený baza citrón|
+8588000086894|Cukor práškový|
 8588000289134|Tuna chunk|
 8588002568046|Šalát À la krab|Radoma
-8588003231086|447080 semienka pomaranč|
+8588003231086|Semienka pomaranč|
 8588004918382|Puffy corn fingers cherry cream|
 8590421085806|Coppa sušená|
 8591601000046|Cibule žlutá|
@@ -1971,7 +1971,7 @@
 8594000940654|Bohenia|
 8594010318702|Kus-kus celozrný|Natural Jihlava
 8594014095470|Eisbeinfleisch|Kostelec
-8594020979054|Kanci gulas|Shell Café
+8594020979054|Kanci guláš|Shell Café
 8594043795310|Schmeckys Karottenkuchen|Express Menü
 8594057631598|Džus 100% jablko|Relax
 8594159537262|Musclecore Detonatrol|Amix

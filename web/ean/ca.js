@@ -55,7 +55,7 @@
 0076808004298|Rigatoni, enriched macaroni product|Academia Barilla|357|12.5|75|1.8|3.6|3.6|0|0|56|
 0076808006858|Ready Pasta Gemelli|Barilla|174|5.8|34.7|1.6|1.7|1.6|0|0.44|121|
 0076808008906|Pesto Creamy Genovese Sauce|Barilla|500|5|20|43.3|6.7|6.7|5|3.17|60|175.8
-0078895710922|16000159 LKK Pure Sesame Oil|Lee Kum Kee|828|0.5|0.5|92||0.5|13|0||207
+0078895710922|LKK Pure Sesame Oil|Lee Kum Kee|828|0.5|0.5|92||0.5|13|0||207
 0078959001546|Pesto|
 00904650|Koro Asin|KoRo
 0097421615050|Protein plus bar, peanut butter cookie|PowerBar|398|32.3|39.8|14|5.4|26.9|5.4|1.05|93|
@@ -359,7 +359,7 @@
 3800151101130|Semințe Albe Pepech|
 3800221934026|Baguette With Chorizo|Fresh Food|200|9|28|6.1|1.9|9|6.1|1.12||
 3800230253002|PopCorn Microwave||453|9|52|21||1|9|2||
-3800233070026|17000406 Brown Rice Cakes Himalaya Salt|Rice Up|389.3|8.8|78|3.8|3|7|0.5|1.3|6|120
+3800233070026|Brown Rice Cakes Himalaya Salt|Rice Up|389.3|8.8|78|3.8|3|7|0.5|1.3|6|120
 3814870105034|Miell|
 3830011080138|Geröstete Kürbiserne|Oljarna Kocbek Slovenia
 3830053872586|Rainbow unicorn cones|Leone|267|3.4|36|12||26|11|0.17|75|300
@@ -803,7 +803,7 @@
 4061445186250|Caffè Crema|Tchibo
 4061445293514|Kaffee - Eduscho 'Lieblingskaffee'|Eduscho
 4061458012874|Wiener Würstchen||285|14|1|25||1|10|2.2||200
-4061458013130|Italienischer Prosciutto Crudo 100g 2.29€ Packung 1kg 19.90€|Aldi Cucina|220|28|1|12|0|1|4.5|5||100
+4061458013130|Italienischer Prosciutto Crudo|Aldi Cucina|220|28|1|12|0|1|4.5|5||100
 4061458038218|Lisa Lamm|Brandt Schokoladen|546|6|59|32||59|19|||150
 4061458040266|Grießknödel|Landfreude
 4061458040778|Würfelzucker|Südzucker|400|0|100|0|0|100|0|0||1000
@@ -871,7 +871,7 @@
 4068134123466|Duschschaum|Isana
 4068262108618|Biscuits au germe de blé sésame|Biscotto|486|10|62|21|4.5|18|2.1|0.5||
 4068500600010|Schattenmorellen|Seidel|81|0.6|18|0.3||18|0.1|0.1||
-4068706338762|TK-Gemüse Kartoffel-Mandelbällchen 500g 1.99€ 1kg 3.98€ Gemüse; Beilage|Gourmet Finest Cuisine
+4068706338762|TK-Gemüse Kartoffel-Mandelbällchen|Gourmet Finest Cuisine
 4068706394058|Gefrierbeutel|Force
 4068706415562|Pois chiches|All Seasons|120|6.5|16|2|7|0.5|0.4|0.29||400
 4068706444746|Zwiebelbraten|Gourmet
@@ -1437,7 +1437,7 @@
 5900344035018|Pastella pasta z tuńczyka|Lisner|289|9.1|4.5|25.8||4.1|2.6|1.6|80|
 5900353706954|Zozole six seven|
 5900354038474|Spaghetti Pełnoziarnisty|Pastani
-5900396013002|233403 čaj ovocná rozkos|
+5900396013002|Čaj ovocná rozkos|
 5900396029898|Melisa|
 5900497029834|Pepsi cherry|Pepsi
 5900500030666|Hortex jabłko rabarbar|
@@ -1661,7 +1661,7 @@
 7613413719242|Chile chipotle|Coop
 7615200000458|Lemon ice tea|Lipton|18|0.5|4.3|0.5||4.2|0.1|0.03|250|1500
 7622200767434|Mini Sensation Intense 70%|Côte d'Or
-7622201127626|BeBe Dobré ráno Čokoláda & lískové oříšky|Opavia
+7622201127626|BeBe Dobré ráno čokoláda & lískové oříšky|Opavia
 7622201806538|Oreo Golden|Oreo|500|5|68.8|23.1|1.2|37.5|8.4|0.51|32|354
 7622202209994|Choco cookie|Milka|496|6.9|63|24||||||
 7622202271434|Chocolate Noir|Côte d'Or|526.7|5|56.7|29.7|7.7|53.3|18.3|0.03|30|180
@@ -1920,8 +1920,8 @@
 8480000820938|Pan de leche tiernos y deliciosos|Hacendado|345|9.4|51|11|2.2|16|5.3|1|40|480
 85050570|Football Mix|Haribo|349|4.2|82|0.5||50|0.1|0.13||
 8585067204810|Protein lentil chips extra spicy|
-8586000923850|396025 Aróma rumova|
-8586015877834|Pukance slane|
+8586000923850|Aróma rumova|
+8586015877834|Pukance slané|
 8586019226058|Rum & Spiced 40%|Timōn
 8588003663306|Olives with almond|CBA
 8588006139082|Synephrine Extrem thermo effect|

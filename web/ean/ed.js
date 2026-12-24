@@ -1563,7 +1563,7 @@
 5908259341293|Śliwka w czekoladzie|Jutrzenka Dobre Miasto|398|4.1|74|8.9||65|5.5|0.15|46|200
 5941000030701|Doritos|Doritos|480|6.8|61|22|5.5|3.7|2.2|0.89|30|
 5941133003757|Mléko prodlacta 1,5%|ProdLacta|44|3|4.5|1.5||4.5|0.9|||1000
-5941238010605|29629 branza topita cu smantana|Hochland|220|12|4.8|17||4.8|11|2.36||140
+5941238010605|Branza topita cu smantana|Hochland|220|12|4.8|17||4.8|11|2.36||140
 5941341000173|Carne de vită în suc propriu|Scandia|188.8|16.6|0|13.6|0|0|5.1|1.5||300
 5941884601837|Sloop doer up|
 5941904200941|Mici cu carne de Porc Mangalita si Vita|Szekely Falat|285|13.5|2.3|24.7||0.63|10.2|1.59||

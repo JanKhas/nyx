@@ -474,7 +474,7 @@
 4003331006990|Salat-Würze|Jul. Hauer
 4003415010318|Pfifferlinge ausgesucht klein|Pilz Krone|29|1.9|0.9|0.5||0.2||||370
 4003561028366|Wurstsalat|
-4003751009038|Camembert-Creme Garten. Krräuter Aus der Kühlung 1.49€ 125g. Becher 1kg 11.92€|Aldi Alpenhain|316|12|1.4|29||1|20|1.5||125
+4003751009038|Camembert-Creme Garten. Krräuter Aus der Kühlung|Aldi Alpenhain|316|12|1.4|29||1|20|1.5||125
 4003840001806|Saure Drachenzungen Brause Erdbeere|Hitschies|38|0|8.9|0||8.9||0.01|250|250
 4003880005390|Pommes Frittes (Packung begonnen)|Bördegold
 4003885006606|Speisesalz|Esco
@@ -1568,13 +1568,13 @@
 5942219111182|Acqua|Borsec
 5942321000206|Pomeranč|Fanta|42|0|10.5|0|0|10.5|0|0||2000
 5942328900622|Apple Lime|Mellow|44|0|10|0||9.7|0|0||
-5949065001742|62507 chiftele de porc|
+5949065001742|Chiftele de porc|
 5949065019662|Mustard Muștar Din Tecuci Clasic|Mega|89|4.4|6.7|4.2|3.6|6.7|0.2|2.65||
 5993330001166|Cappy Ice Fruit - Bogyósgyümölcs Mix|Coca-Cola|28|0|6.7|0||6.7|0|0.03|250|
 5996227023630|Ínyenc Sonkatál|Weisbauer|141|20|0.5|6.5||0.5|2.6|2.56|8.3|
 5996638000398|Coated Chicken Breast|Master Good|205|14|15|9.6|1.1|1.3|0.9|2.07|225|
 5997250381582|Narancsos Tallér|Szamos|452|4.7|52.9|24.1||30.3|14.2|0||
-5997603501070|870107 eco mr 55/80|
+5997603501070|Eco mr 55/80|
 5998008700686|Quittenmus|Tarpa
 5998200302350|Tejszines|Camping|172|8.2|10|11||4.9|7.2|0.87||
 5998200749582|Turo Rudi|Pöttyös|352|9|40|17||37|14|0.14||
@@ -1912,7 +1912,7 @@
 8076809585422|Piadina|Mulino Bianco|325.8|8|49|10|3.7|2.8|3.8|0|110|
 80956686|Mentos Chewing gum|Mentos
 80957454|Mentos pure Fresh|Mentos
-80958734|17000117 Tictac Strawberry & Strawberry -mint Flavour|Tic Tac|396|0|94|1|0|91|1|||
+80958734|Tictac Strawberry & Strawberry -mint Flavour|Tic Tac|396|0|94|1|0|91|1|||
 80960270|Bueno Coconut|Kinder|592|9|44.3|41.6||35.2|22.9|0.34|19.5|39
 8337950081806|Champions|
 8402001031694|Arroz Marinera|Hacendado|113|4.3|17.1|3.1|0.51|0.74|0.4|0.22|350|

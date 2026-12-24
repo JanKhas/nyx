@@ -206,7 +206,7 @@
 25945560|Thunfisch-Salat Sparpack - Mexicana|Berida|96|10|8|1.9|3.2|1.4|0.1|1.4||320
 26062808|Birnen-Bällchen mit Vanille|Best Moments|68|0.5|16|0.5|1.4|15|0|0.01||300
 26081496|Pois Chiche||122|6.7|15|2.7|5.5|0.5|0.3|0.54||
-26083032|Bran & Sultanas (|Berida|224|21|0|16|0|0||0.57|50|
+26083032|Bran & Sultanas|Berida|224|21|0|16|0|0||0.57|50|
 26127576|Datteln|Simply Sunny|299|2|66|1|9|66|0.1|0.2||250
 26227160|Delikatess Mayonnaise|Würz&Co|705|0.8|2.3|77|0|2.2|6|0||500
 26384856|Sahnekefir mild - Pfirsich-Maracuja|Milprima|134|2.3|13|7.4||12|5|0.12||250
@@ -672,7 +672,7 @@
 4046578700504|Bauernmettwurst|
 4046700026328|Frische Heumilch BIO|Bioland|48|3.5|5|1.5|0|5|1|0.12||1000
 4047247075800|Rote Pesto|
-4047247101912|Aldi LeGusto Oregano 12g 0.79€ 1kg 65.83€|Fuchs
+4047247101912|Aldi LeGusto Oregano|Fuchs
 4047247175128|Datteln|
 4047247198936|Nussschale Fussball-Party||561|19|33|38||15|5.9|1.2||
 4047247224024|Veredelter Alpenschnittkäse, naturgereift||354|25|0.5|28||0.5|17|1.7||
@@ -1925,10 +1925,10 @@
 8519076470744|6 tortillas wraps|Old El Paso|293|9.1|47.8|6|5.5|2.3|1.1|1.05||
 8583130065368|Tahini Sesame Seed Paste|Mighty Sesame Co
 8584008540376|Tatárska zmes|Tatrakon
-8586014358488|477012 kypriaci prášok|
+8586014358488|Kypriaci prášok|
 8586015910104|Smotanová nátierka|Coop Jednota
 8586023033048|Punč|
-8588000013784|377083 snack guľky CBA|
+8588000013784|Snack guľky CBA|
 8588005306584|Šalát ľadový 350+ I. SK čerstvý|Metro Chef
 8588005334488|Kirsch-Sanddorn-Fruchtaufstrich|
 8590014812888|Hustý sirup s příchutí expreso tea|Hello

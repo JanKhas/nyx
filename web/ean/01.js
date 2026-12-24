@@ -697,7 +697,7 @@
 4037400344065|Vitaminis Milch+Vitamine|Katjes|347|2.5|83|0.2||59|0.1|||
 4037400345857|Red List Edition|Katjes|354|0.1|86|0.2||59|0.1|0.03|5|
 4037400346113|EasyLife Sour|Katjes
-4039356065537|500159 Spätzlemehl|
+4039356065537|Spätzlemehl|
 4039503041025|Speisequarkzubereitung Halbfettstufe|Albhof|101.1|8.2|3.8|5.9||3.8|5|0.1||500
 40397313|Große Bohnen braun|Seidel|45|0.01|9|1||||||420
 40397825|Pflaumen eingelegt|Schneekoppe
@@ -896,13 +896,13 @@
 4063367197185|Leinsamen|K%20Bio
 4063367226113|Cocktail-Würstchen|Kaufland
 4063367400193|Stilles Wasser|
-4063676922881|2 Frischhalte Folien aus Silikon 12.99€|TCM Tchibo
+4063676922881|2 Frischhalte Folien aus Silikon|TCM Tchibo
 4065019025921|Woldens meceptuit spianata romana authentiek itaja|
 4065059013377|Puree Ziemniaczane Instant Po Przygotowaniu|La Finesse|65|1.9|12|0.8|1.1|1.2|0.6|0.54|195|
 4065059013889|Pierś Pieczona Z Kurczaka|Wędliniarnia Premium|113|22|1.7|1.9||0.7|0.3|1.97||100
 4065626115329|Kokosöl|Bioladen
 4066447763201|Mints mit Waldbeer-Geschmack|Mivolis
-4066600209409|Edeka hyunga Paulaner Cola 0,5l 1l 20x0,5l 9.99€|Paulaner|38|0|9.5|0|0|9.5|0|0||500
+4066600209409|Edeka hyunga Paulaner Cola 0,5l 1l|Paulaner|38|0|9.5|0|0|9.5|0|0||500
 4067796207361|Nachtcreme|Collagen
 4068134078209|Schoko Espresso|Genuss Plus|511|10|44|31||32|13|0.03||
 4068134100993|Getreide-Fruchtriegel|Babydream
@@ -1984,14 +1984,14 @@
 8480000264961|Vinagre Balsamico de Modena|Hacendado|123|1|25|0||25|0|0.06|15|
 8480000866561|Ajo granulado|Hacendado|111|5.3|18.6|0.25|5.8|1.2||0.02||115
 8534378121217|Digital box|Fumot
-8585002505729|Zakysaná Smetana|Meggle
+8585002505729|Zakysaná smetana|Meggle
 8585002528001|Creme Trio|Meggle
-8586000751361|041015 mlieko sušené|
-8586000923393|408004 klinček|
+8586000751361|Mlieko sušené|
+8586000923393|Klinček|
 8586008306945|Zeleninová směs s brokolicí|Dle Gusta
 8586008962561|Deva Excelent|Deva
-8586009417473|366078 káva barista|
-8586014358785|407001 korenie 4 farieb|
+8586009417473|Káva barista|
+8586014358785|Korenie 4 farieb|
 8586025608961|Creatine monohydrate|GymBeam
 8588007709697|Yummies multivitamin|GymBeam
 8594003431937|Tschechischer Honig|
@@ -2203,7 +2203,7 @@
 9356522000129|Passionfruit Liqueur|Aubrey
 93566209|Spriteno sugar|Sprite
 95235585|Coca-Cola|Coca-Cola
-9555589200385|12001087 Coca cola|Coca-Cola|42|0|10.6|0||10.6|0|0||
+9555589200385|Coca cola|Coca-Cola|42|0|10.6|0||10.6|0|0||
 9556092781569|Tamarind|
 9600340270593|Tremoço extra, Lupinen|Azeifruto|296.2|8.4|55.4|2.3|10|0.2|0.4|0.67|15|800
 9903371123457|Thunfisch Burger Spicy|Dörig`;

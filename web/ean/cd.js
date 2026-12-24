@@ -204,7 +204,7 @@
 29043149|Feines Käsebuffet|Hofburger
 29065165|Dessertcreme mit Sahne|Ursi|100|3.1|16|2.7||13|1.8|0.1|200|200
 29067213|Römerbraten|Die Thüringer|404|24|2.1|33.3||2.1|13.3||8.3|100
-29067725|Kulturheidelbeeren Klasse 1; Marokko, Portugal, Spanien 1.11€ 125g Schale 1kg|Natur Lieblinge|46|0.6|6.1|0.6|4.9|||0||125
+29067725|Kulturheidelbeeren Klasse 1; Marokko, Portugal, Spanien|Natur Lieblinge|46|0.6|6.1|0.6|4.9|||0||125
 3017800246733|Lentilles vertes cuisinées sans sel ajouté Bio engagé|D'Aucy
 3021761208525|Compote Pomme Banane Mangue|Pompote|59|0.5|13|0.5|1.2|11|0.1|||360
 3023260031437|Feta bio|Salakis|272|15.7|0.8|22.8||0.8|16.2|2.8||150
@@ -665,7 +665,7 @@
 4040033005005|Madeleine aux œufs|Gusto DeBrio|470|5.8|57|24|0.95|35|2.2||25|
 4040600081869|Kos frutash|Compania|125|2.5|18|4.7|||||125|
 4041383002317|Holunder-Birne Fruchtaufstrich|Frankenholunder
-4042448340429|Für Fliesen und Metall (2x4kg) 5,03 €|tesa Klebestreifen
+4042448340429|Für Fliesen und Metall (2x4kg)|tesa Klebestreifen
 4043533013709|Tonic Water||34|0|8.1|0||8.1|0|0||
 4044146004429|Belgische Waffel|Boom|402|6|55|20|1.6|27|10|1.1|90|90
 4044207408333|Mein Lieblingsbrötchen|Meine Lieblingsbrötchen|263|10|43|4.5||1.5|4.5|1.1||420
@@ -756,7 +756,7 @@
 4056489484493|Eier|
 4056489511885|Anchoas|Lidl|175|26.6|0|7.6||0|1|||
 4056489512141|Salchichón pimienta|Dulano|313|23|3.6|23|0|3.6|8.5|3.5|8|
-4056489512653|Paleta de cebo ibérica (|Lidl|292|27|1|20|0|0.5|6.7|4.3|90|90
+4056489512653|Paleta de cebo ibérica|Lidl|292|27|1|20|0|0.5|6.7|4.3|90|90
 4056489540045|Ridge cut sea salted hand cooked potato crisps|Deluxe|533|6.6|51.7|32.6|3.5|0.4|3.9|1.02||150
 4056489558989|Spelta Noodles|Culinea|111|3.1|17|2.7||3.8|0.9|0.7||
 4056489561293|Ranch sauce|Batts|308|0.1|9|28.8|0.1|0.3|2.4|0.28|15|25
@@ -1966,7 +1966,7 @@
 8585002421197|Zapečené kuře smetana žampiony|Maggi
 8585004500173|Batonik musli śliwka|
 8585030353101|Šampiňóny|Natur Farm
-8586000920781|401685 bravčové pečené|
+8586000920781|Bravčové pečené|
 8586015875533|Pohanka|
 8586019960013|Emília káva zrnková|Zlate Zrnko
 8593837270477|Grilovaná zelenina|Vitana

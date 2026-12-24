@@ -617,7 +617,7 @@
 4023800062104|Marzipan Coated in Dark Chocolate|Schluckwerder|454.5|6.1|66.7|18.2|3|63.6|3|0|33|100
 4023900539544|Sweet & Sour Sauce|Bamboo Garden|175|0.1|42.8|0||40.8|0|2.85||200
 4023900542360|Mango Chutney mild 4023900542360|Bamboo Garden|236|0.4|55|0.1||54.9||||230
-4024379112856|Würstchen mit Kalbfleisch Rauchfrisch 200g 2.65€ 1kg 14.45€|MAGO Berlin
+4024379112856|Würstchen mit Kalbfleisch Rauchfrisch|MAGO Berlin
 4024514021272|Bio Bruschetta||170|3.7|20|8.1||18|0.5|1.3||290
 4024776000664|Tortellini Käse|
 4024884012696|Dinkelrusti Bio-Brötchen|Herzberger Bäckerei|288|9.1|53|3.7|1.7|1.5|1|1.53|50|250
@@ -689,7 +689,7 @@
 4047008011160|Cake in the box vanilla|Dr. Oetker|335|7|51|11||32|3.2|0.49||
 4047247255448|Vakuumierfolien|Ambiano
 4047247277976|Frischkäse Fass Käuter|Fair & Gut|257|5.5|4.6|24||3.2|16|9.84||
-4047247299992|Aldi RIO D'oro Würzsaft 100% Saft aus Konzentrat Zitrone 0.69€ 0,2 l Flasche|Rio d'Oro|25|0.5|1.6|0.5||1.6|0.1|||200
+4047247299992|Aldi RIO D'oro Würzsaft 100% Saft aus Konzentrat Zitrone|Rio d'Oro|25|0.5|1.6|0.5||1.6|0.1|||200
 4047247328920|Kirsche|Paroli|387|0.5|96|0.5||72|0.1|0.03||250
 4047247376280|Premium smoothie|Rio d'Oro|53|0.5|11|0.5||8.4|0.1|||
 4047247382168|Cappuccino|Moreno|26|1.1|3.3|0.9||2.5|0.9|0.11||
@@ -798,7 +798,7 @@
 4061458048408|Fleischbällchen Napoli||163|7.4|9.1|11||5.3|4.1|1.9||450
 4061458050968|Red Chili Mix|Gourmet
 4061458069656|Vegane Biopaste Champion Shiitake|Mein Veggie Tag|218|4.2|12|16||0.9|1.8|1.1||125
-4061458072472|Bio-Honig im Spender Mild kontrolliert ökologische Erzeugung 2.49€ 340g Spender|ALDI Nord Aufstriche BIO|302|0.5|75|0.5|0|75|0.1|0.02||340
+4061458072472|Bio-Honig im Spender Mild kontrolliert ökologische Erzeugung|ALDI Nord Aufstriche BIO|302|0.5|75|0.5|0|75|0.1|0.02||340
 4061458119832|Hähnchenbrust-Filetstücke - Paprika|Güldenhof|121|22|1.8|2.8||1.8|0.3|2.2||150
 4061458145688|Rahm-Rosenkohl|All Seasons|71|2.8|8.1|2.4||6.2|0.8|0.56||500
 4061458197656|Zwiebelkuchen Elsässer Art|OSNA Nährmittel|186|7.5|23|6.5||6.6|1.6|1.7||300
@@ -1598,7 +1598,7 @@
 5997349307288|Hot chocolate sós karamell ízű forró fehér csokoládé italpor salted caramel|Mantaro|420|3.6|84|7.6|2|56|6.4|1|25|
 5997380353176|Epres-bevonós mese mézes keksz|Detki|515|6.9|60|26.9||24.2|16.8|0.7|11.2|
 5997403120280|Àfonyalekvár|Pacific
-5997603563160|812276 econatural 19 j|
+5997603563160|Econatural 19 j|
 5997642113944|Watt Energy drink|Watt|45|0|10.8|0||10.8|0|0.09|250|250
 5997659523736|Bolero Mix|Eisberg|28|1.7|4.2|0|1.7|2.6|0|0.12||
 5998003165848|Extra sonks|Herz|101|17|2|2.8||1|1.1|1.77|16.7|
@@ -2014,11 +2014,11 @@
 85308312|Rama mit Meersalz|Rama|713|0.5|0.5|79||0.5|32|||
 8585000210328|Banán v čokoláde|Figaro
 8585002435224|Bratpapier ital. Kräuter|Maggi
-8586004534168|361085 čaj obličky|
-8586008107672|Piškoty Špaldové|Nature Line
-8586009854872|100% Šťáva chlazená Jablečno Řepná|Rio Fresh
+8586004534168|Čaj obličky|
+8586008107672|Piškoty špaldové|Nature Line
+8586009854872|100% Šťáva chlazená jablečno Řepná|Rio Fresh
 8586019509656|Echt Ungarische Puszta Kolbasz|Király
-8588003037336|Mediteran salama|Tauris
+8588003037336|Mediteran saláma|Tauris
 8588005309592|Šalát rímsky 300+ SK čerstvý|Metro Chef
 8590132015512|Nové kořenil mleté|
 8590421014936|Rozinky sultánky|Albert

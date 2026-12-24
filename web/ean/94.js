@@ -148,7 +148,7 @@
 11053972|Gabel König Semmelknödelrolle||207|7|27|7.4|0|3.1|2.1|1.3||
 11633556|Kafferep|IKEA|507|5|61|26||41|14|0.65|20|600
 11907732|Clear honey|Tesco|333.3|0.67|82.7|0||82.7|||15|
-1203043610772|Chtoura Garden Marhuľový sirup|
+1203043610772|Chtoura Garden marhuľový sirup|
 1220000450196|BBQ Sauce|Sweet Baby Ray's
 13177492|Maple syrup|McEnnedy
 13405588|Pure Whey isolate|Bulk|360|81|5|1|3.4|1.4|0.5||30|
@@ -1997,7 +1997,7 @@
 8480000644244|Helado Choco Cookies|Hacendado|298|5.5|32|16|2|28|10|0.27||
 8585000705428|Sunflower oil|Deliol
 8585002432148|Rajčinová polievka s cestovinami|Carpathia
-8586009418388|366061 káva crema|
+8586009418388|Káva crema|
 8586022218644|Saffron extract|GymBeam
 8588008304020|Tauris domáca klobása|
 8588008828564|Legenda Cherry Liquer Rum 35%|Marsen
@@ -2007,15 +2007,15 @@
 8591601000084|Citrony|
 8594000736660|Mandle v mléčné čokoládě a skořici|Poex
 8594014080148|Karlsbader Oblaten|
-8594041517204|Kostelecka klobasa|
+8594041517204|Kostelecka klobása|
 8594045800340|Celerky|Ludma Trading
 8594173832084|Čokoládový jogurt|MiniMlékárna Mláka
 8594197511316|Enjoy|Joxty
 8594207020180|Crispy crickets|Grig
 8594403707540|Bière|
-8595019697812|Dolcezza Hořká čokoláda 60%|Dolcezza
+8595019697812|Dolcezza hořká čokoláda 60%|Dolcezza
 8595121826452|Á la Mozart|Krajanka
-85959828|Můj skyr Ostružina|Milko
+85959828|Můj skyr ostružina|Milko
 86167444|Amandelpuree|Lidl|653|23|4.3|58|11|3.5|5.7|||
 8680716507028|Maulbeeren getrocknet|Mumcu
 8680782523540|Patos|

@@ -511,7 +511,7 @@
 4009268017344|Roundies|
 4009286516416|Filet Steak|Block House
 4009491021248|Fruits|Valensina|42|0.3|9.6|0.1|0.3|9.3|0.02|||
-4009491022016|Orange 100% Saft aus Konzentrat -48% UVP 2.49€ 1.29€ 1-L-Flasche Liter 1.29€|Valensina|43|0.7|9|0.2|0.2|9|0.04|0||1000
+4009491022016|Orange 100% Saft aus Konzentrat -48% UVP|Valensina|43|0.7|9|0.2|0.2|9|0.04|0||1000
 4009491022528|Peach zero|Valensina|3|0.05|0.4|0.01|0.1|0.4|0|0.06|1000|1000
 4009775102144|Magische Kerzen|Riethmüller
 4009790003648|Jumbo-Kürbiskerne, geröstet und gesalzen|Meienburg|582|36.7|2.9|47.9||1|9|1.1||
@@ -670,7 +670,7 @@
 4041954160576|Mevlevi Tee|
 4042382520000|Bananenchips|Obsthof Müller
 4042421000128|Texturgeber|Basic textur
-4042441015744|Aldi Vitalis Blasenpflaster, 6X 5X5 Set, Mix 2,89€|
+4042441015744|Aldi Vitalis Blasenpflaster, 6X 5X5 Set, Mix|
 4043985200320|Geflügelwürzfleisch||86|9.7|3.5|3.5||0.6|1.8|||165
 4044024504256|Rii der Rouladen|Sostmann
 4044703019712|Mandarin Energy Drink|Booster|35|0.02|8.5|0.01||8.5||0.03|330|
@@ -1583,7 +1583,7 @@
 7610200014016|Engadinereurdt|
 7610200065216|Wild rice mix|Mister Rice|349|8|74|1.3|4.5|0.5|0.2|0|60|1000
 7610216184000|Flutes sesame 125G|Kambly|502|15|49|26|6|3|5|1.3|30|125
-7610238227136|The original Grapefruit (|Schweppes|37.2|0|9.3|0|0|9.2|0|0||500
+7610238227136|The original Grapefruit|Schweppes|37.2|0|9.3|0|0|9.2|0|0||500
 7610244011200|Entre Sierras Colombia|La Semeuse
 7610271777216|Käse Griller pikant|Growa
 7610287336384|Tonic Water|Alpinesse
@@ -1897,15 +1897,15 @@
 8480017669568|Corn Flakes Copos|Dia Retail España S.a.u|365|6|80|1|6|6|0.5|0.98|365|500
 8585004503488|Protein Bar Stracciatella Flavour|Tekmar
 8586000925120|Bobkový list celý|Thymos
-8586004530368|233157 čaj čistiaci ľadvinový|
-8586009416896|233012 čaj Brusnica jahoda|
-8586009417152|366101 Popradská Caffé Espresso Blend káva zrnková|Popradská
-8586014357696|401163 Bylinkové máslo|
+8586004530368|Čaj čistiaci ľadvinový|
+8586009416896|Čaj Brusnica jahoda|
+8586009417152|Popradská Caffé Espresso Blend káva zrnková|Popradská
+8586014357696|Bylinkové máslo|
 8586026398144|ZMB6 chelate|GymBeam
 8588003256256|Granátové jablko|Slovatys
 8588008280256|Brown &CO.syrups|
 8588009441984|Poctivé párky|Berto
-8590421005248|Piskoty|Nature's Promise
+8590421005248|Piškoty|Nature's Promise
 8590421057216|Šunkáček|Albertovo Uzenářství
 8593837224128|Čočka ve varných sáčcích|Vitana
 8594003430336|Honig|

@@ -527,7 +527,7 @@
 4012346520803|Schwarzer tee|Lebensbaum
 40123875|Suppe mit Rind|Knorr
 4012481542371|Wildlachssteak|Femeg
-4012625430755|Reisnudeln von Marmara 1kg 1.69€|Marmara|351|11|72.7|1|3.2|3.3|0.3|||500
+4012625430755|Reisnudeln von Marmara|Marmara|351|11|72.7|1|3.2|3.3|0.3|||500
 4012625431011|Aşurelik Buğday|Marmara
 4012625449955|Grüne Oliven|Marmara
 4012679002083|Wolkensteiner Bananen-Nektar|Sachsenland|50|0.1|12.5|0.1||12.5|0.1|0.8||700
@@ -1707,7 +1707,7 @@
 7613036128483|Laminas De Chocolata Negra 70% Cacau|Nestlé|584|7.6|32.7|45.5||26.1|28.2|0||
 7613036384995|KUB OR Bouillon 64 cubes Promo 33% Offert|Maggi
 7613036386531|French a la française|Thomy|186|0.8|2.6|19||0.4|2|1.7||450
-7613036870115|368041 Nescafé 2 in 1|Nescafé|475|2.5|51.2|27.5|6.2|7.5|25|1.22|8|
+7613036870115|Nescafé 2 in 1|Nescafé|475|2.5|51.2|27.5|6.2|7.5|25|1.22|8|
 7613036940771|Cápsula expresso|Starbucks
 7613036989923|Shredded wheat|Nestlé
 7613037018851|Gold Vanilla Latte|Nescafé
@@ -1972,7 +1972,7 @@
 8436025311203|Bio Serrano Schinken|Bio Bardales|243|29|0.5|14|0|0.5|4.9|4.2||
 8437014360547|Pistazien geschält|Bio comercio
 8437016004067|Sardinen (geräuchert)|Catrineta
-8437016407011|La Chata Broccoli 500g 1.49€ 1kg 2.98€|ALDI Gemüse La Chata
+8437016407011|La Chata Broccoli|ALDI Gemüse La Chata
 8445290161123|Irish latte|Nescafé|37|0.7|6.2|0.9|0.2|4.4|0.7|||
 8445290361059|Nestle Docello Sauce Choconut (chocolat noisette)|Docello|585|4.5|49|40.8|2|48.3|5.5|0.27|15|750
 8445290663139|Multicereales 0%|Nestlé|400|12|74.4|4.8|4.4|21.2|1.6||25|
@@ -1991,15 +1991,15 @@
 8480000680419|Petit sabor fresa|Hacendado|101|7.5|11|3||11|2|0.08||360
 8500000658659|Santero|
 8585002433763|Houbová|Maggi
-8586004534243|361083 čaj rakytnik|
-8586004534755|448040 fit drink|
+8586004534243|Čaj rakytník|
+8586004534755|Fit drink|
 8586010871011|Paradajka šťava 100%|Coop Jednota
-8586012820963|245003 kokos|
+8586012820963|Kokos|
 8586015912931|Boni pomazánkové se šunkou|
 8586019508963|Mecom dlhe klobásky|
 8586025570275|Creatine|BodyWorld
 8588000524259|Budiš grep|Slovenské pramene a žriedla
-8592809002467|Jablko, Hruška Rakytník|Ovocňák
+8592809002467|Jablko, hruška rakytník|Ovocňák
 8593837256419|Mletá masa|Vitana
 8594001031139|Paradajkové pyré|Otma
 8594003462115|Špagety vaječná cestovina|Ideál

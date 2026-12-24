@@ -914,7 +914,7 @@
 4068445000272|Knusprige Roggen Brötchen|Classic|246|9.2|46|1.5|5.6|3.1|0.5|1||560
 4068500003408|Wein-Sauerkraut|J. & W. Stollenwerk|25|1.1|2.7|0.1||1.2|0|0.9||810
 4068706501968|Magdalenas|
-4068706502736|Chips Salz 200g Beutel 1.19€ 1kg 5.95€|Sun Snacks|535|6.5|51|33|4|0.5|3|1.2||240
+4068706502736|Chips Salz 200g Beutel|Sun Snacks|535|6.5|51|33|4|0.5|3|1.2||240
 4068706677328|Sauerkirsche|Golden Power|51|0|12|0||12|0|0.21|500|500
 4069365040720|Bratwurst|
 4069365086544|Hering|Almare
@@ -1563,7 +1563,7 @@
 5941000025424|Ruffles barbeque|Ruffles|542|6.1|54|32|4.2|2.3|4||260|
 5941006107216|Eugenii|Dobrogea|464|4.3|64.4|20.9||32.8|3.7|0.65||36
 5941047837264|ROM Buzz|Rom|571|7|51|37.5||47|19.5|0.16||
-5941101000016|47348 picnic bisc5941101000016|
+5941101000016|Picnic bisc5941101000016|
 5941168000592|Ketchup dulce|Univer|115.9|1|26.2|0.2|0.4|22|0|1.5||
 5941168003920|Pasta de tomate|Univer|86|4.1|13.2|0.4|3.7|13.2|0|0.03||
 59412304|Delicios caise|Danone|63.2|3|9.6|1.6||9.4|1.1|0.08|125|125
@@ -1931,7 +1931,7 @@
 8480010281040|Muesli crujiente|Eroski|493|11|54|25|5.5|14|2.9|0.26|30|500
 85282896|Guacamole|Old El Paso|102|1.6|10.9|5.4||3.2|1.8|1.7||
 8584444005200|Šampiňóny|Clever
-8586022775376|Salam torrero|Mecom
+8586022775376|Salám torrero|Mecom
 8588004548176|30 sec in mango heaven|30 Sec in Fruit Heaven
 8588004656208|Chilipaste|
 8592071483728|Boisson cranberry light carrefour|

@@ -202,7 +202,7 @@
 29002993|Vegane Fischstäbchen|Mein Veggie Tag|218|11|12|13||1.1|1.1|1.4|155|155
 29026289|Peru-Sardellen Ringe in Öl mit Kapern|Il Gusto Dell'Italia/ALDI|208|24|0.6|12||0.5|2.6|14||
 29027057|Eier (Freilandhaltung)|Hofland|153|13|0.6|11|0|0.5|3.3|0.32||
-29029617|Bio Honig cremig 500g Glas 3.75€ 1kg 7.50€ 29029617|ALDI Nord Aufstriche BIO|302|0.4|75.1|0.1|0|75.1|0.1|0.1|20|500
+29029617|Bio Honig cremig 500g Glas|ALDI Nord Aufstriche BIO|302|0.4|75.1|0.1|0|75.1|0.1|0.1|20|500
 29031665|Schokofiguren Weihnachten|
 29032945|Original Sahne Muh-Muhs|
 29033713|Crema Medium Kapseln|Morena
@@ -543,7 +543,7 @@
 4010442301425|Nuss Mix Mit Cranberries|Farmer's Snack|537|17|37|34||37|4.3|||225
 4010442451953|Tropical Super Mix|Farmer's Snack
 4010955157489|Edelmarzipan Thüringer Bratwurst mit Senf|Odenwälder Marzipankonditorei
-4010955820017|Anis Bonbons würzige Kräuterbonbons mit Anisgeschmack 150g 2.49€ 1kg 16.60€|EDEKA Sweets for my Sweet
+4010955820017|Anis Bonbons würzige Kräuterbonbons mit Anisgeschmack|EDEKA Sweets for my Sweet
 4011700855025|Eau de Parfum|S.Oliver
 4011831454449|Merlot Pays D'OC|
 4011900645105|Sherry - Sandemann|
@@ -703,7 +703,7 @@
 4047247278065|Rote Bete Salat||109|0.9|13|5.6|1.8|12|0.5|1.2||400
 4047247435505|Bauchspeck|Gut drei Eichen|306|19|1|25||1|11|3.8||
 4047247583985|Avocadocreme Guacamole scharf||188|1.8|5.2|17||3.4|3.1|0.79||150
-4047247610865|Schwein Schweinekottlet 700g 4.99€ 1kg 7.13€|Aldi Meine Metzgerei
+4047247610865|Schwein Schweinekottlet|Aldi Meine Metzgerei
 4047247679473|Aldi Schwein GUT Drei Eichen Koch-Hinterschinken Voll im Geschmack|ALDI SCHWEIN Böklunder|103|20|1|2||1||1.87|16|300
 4047247813105|Muscheln|Tesokos del Sur
 4047777148913|MF Ziarna dla Kanarków na Pierzenie|
@@ -883,7 +883,7 @@
 4066599881969|Spring greens risotto||86|6.2|11.3|2.5|2.9|1.2|0.4|1.25|350|
 4067796150513|Codimento bianco Essig|dmBio
 4068134079473|Kaffee|enerBiO
-4068134156785|Leinsamen geschrotet Limitierte Maxi Edition 800 g 2,99€ (1 kg 3,74 €)|GLAS klein rossmann Vorrat enerBiO
+4068134156785|Leinsamen geschrotet Limitierte Maxi Edition|GLAS klein rossmann Vorrat enerBiO
 4068261033201|Cola Riiver - River - River|
 4068263060465|Empanada Carne al Pastor|Special|229|6.5|32.5|10.3|2.6|6.4|3.2|1.83||160
 40685809|Karotten|Stollenwerk|24|0.8|3.1|0.2||3.1||||420

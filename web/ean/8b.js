@@ -999,7 +999,7 @@
 4255719327627|Protein Milkyccino Strawberry Raspberry Swirl|More Nutrition
 4260000812171|Orangenmarmelade|San Vicario
 4260000813963|Tomatensugo al Basilico|San Vicario|73.5|1|9|3.5||9|0.5|1.1||330
-4260011991179|Herrmann Gewürze Premium Qualität Orangenschalen gemahlen 30g 1.89€ 1kg 63.00€|HERRMANN Gewürz
+4260011991179|Herrmann Gewürze Premium Qualität Orangenschalen gemahlen|HERRMANN Gewürz
 4260014353547|Natives Leinöl nussig-herb|
 4260019320971|Ziegerklee-Tofu|Lord of Tofu
 4260024160395|Pommes Baharati (Pommes Gewürzsalz)|Osmanli Baharatlari
@@ -1904,14 +1904,14 @@
 85365643|Coca-Cola Starlight|Coca-Cola|0|0.02|0|0||0|0|||
 85467019|Tigullio gran pesto alla genovese senza aglio||471|3.2|9.3|45|1|7.7|6.1|3.2||
 8585047300235|Getrocknete Früchte|
-8586009030795|098144 Slovakia kurča|
+8586009030795|Slovakia kurča|
 8586018182027|Arašídy s příchutí pálivé papriky|Encinger
 8590421073803|Agave syrup|Nature's Promise Bio
-8593807654283|Vanilkovy Jogurt|
+8593807654283|Vanilkový jogurt|
 8594000323723|Raw marakuja & kokos|Star
 8594009922699|Krušovice 4pack|
 8594159531659|Creatine Monohydrate|Amix Advanced Nutrition
-8594196350091|Kefir|
+8594196350091|Kefír|
 8594737230219|Stoptussin|Teva czech industries
 8595601102731|Lorrbeerblätter|Vegana
 8595602543755|Brit duck egg shell|

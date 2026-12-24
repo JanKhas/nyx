@@ -908,7 +908,7 @@
 4068134204332|Protein Wafer Milk Chocolate pistachio|WellMix
 4068445000364|Rosenbrötchen Kernig|Kaufland|270|8.9|48.2|6|6.2|3|0.7|||
 4068706016684|Vespermett|Gut drei Eichen
-4068706172588|Thunfischfilets in eigenen Saft MSC-zertifiziert 1.29€ 150g ATG 195g Dose 1kg|ALDI ALMARE Fisch
+4068706172588|Thunfischfilets in eigenen Saft MSC-zertifiziert|ALDI ALMARE Fisch
 4068706252204|Apfelstrudel|Pan Tiefkühlprodukte|226|3.1|27.8|10.9|1.6|12.2|5.5|0.36||600
 4068706673580|Cappuccino White|Barissimo
 4069800300204|Pils|Nörten-Hardenberger
@@ -1169,7 +1169,7 @@
 4311501161388|Pesto Alla calabrese|G&G|271|4|14.4|21.6||10.5|4.1|0.98||190
 4311527945900|Möhren|
 4311532179116|Schnittkräuter Thymian 15g 15g (1 kg = 66 €)Gtin 4311532179116|Aldi Gewürze
-4311532181676|Minze 15g 1.29€ 1kg 86€ Gtin 4311532181676|EDEKA hayunga Kräuter
+4311532181676|Minze|EDEKA hayunga Kräuter
 4311532249772|Paprika|
 4311532356012|Peperoni Mix|Edeka Regional
 4311596497324|Smusi Püree aus Karotte, Mango, Banane und Birne|Euco|54|0.5|10.6|0.3||9.2|0.1|0.06|100|100
@@ -1330,7 +1330,7 @@
 5032227496620|WD40|
 5050083779244|Coco pops|Kellogg's|386.5|8|75|4.5|7|29|2.5|0.8|30|
 5050665048492|Katsu Curry||115.5|2.8|25.2|0.19||||||
-5051007098540|Wheat Tortillas|Tesco|310|9.9|52|6.5|2.3|1.9|6.5|2.26|62.5|
+5051007098540|Pšeničné placky tortilla|Tesco|310|9.9|52|6.5|2.3|1.9|6.5|2.26|62.5|
 5051007153836|Peanut|Tesco
 5051146329260|Flavoured Laban Mango|Dandy|91.5|2.8|15.6|1.9|0.4|||||
 5051622523052|Light choices chicken & gravy pie|Tesco|251.5|9.1|23.1|13.2|1.6|1.9|5.7|0.81|167|
@@ -1972,7 +1972,7 @@
 8584014869676|Toilettenpapier ECO Recycling|K-Classic
 8584057050796|Food supplement|
 8585002478252|Dörgicsei csibeleves|Maggi
-8586004530092|361055 čaj šalvia|
+8586004530092|Čaj šalvia|
 8588000669356|Bryndza gastro plnotučná|Slatina
 8588003914156|Novalgin 500mg|
 8588005312172|Rajčiny kríčkové SK čerstvé|
@@ -2017,7 +2017,7 @@
 8710625821356|Triple Sec|De Kuyper
 8711000432556|L'or espresso|L'or Espresso|1|0|0|0||0|0|0|5|208
 8711000529324|3in1 Amestec de cafea solubila|Jacobs|399.1|2.1|85.5|4.8|0|73|4.8|0.1||17.5
-8711000560556|366043 káva Jacobs|
+8711000560556|Káva Jacobs|
 8711000584620|Splendente Espresso 7 50|L'OR
 8711103301292|Käsestangen|Old Amsterdam
 8711200339884|Tomatensuppe|Knorr

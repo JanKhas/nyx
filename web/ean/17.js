@@ -1963,12 +1963,12 @@
 8480000832023|Barra de pan|Mercadona|267|8.6|55|1|2.1|2.3|0.2|1.48|250|250
 8585002438935|Grillfix für Fleisch|Maggi
 8586007690519|Water|
-8586010423319|137075 vepy cheese|
+8586010423319|Vepy cheese|
 8590311101975|Fruity Straw|Candy Connection
 8590345412887|Nice bites nuss mischung|Billa
 8590345414423|Paštika s kanadskými brusinkami|Srdce Domova
 8590421015063|Pochoutka obalovaná sladká|Ahold
-8590421065495|Delikata cokolada|
+8590421065495|Delikata čokoláda|
 8593837256471|Kuře pečené bez soli|Vitana
 8593837256983|Houbové koření|Vitana
 8594004631831|100% jablko|Toma

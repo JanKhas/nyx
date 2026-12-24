@@ -1184,7 +1184,7 @@
 4311501466834|Hühnerfrikassee . Gut und Günstig|
 4311501771730|Wildfond|Edeka Genussmomente
 4311527951314|Tafeltrauben|
-4311532183762|Edeka hayunga Kräuter Rosmarin 15g 1.29€ 1kg 86€ Gtin 4311532183762|EDEKA Kräuter
+4311532183762|Edeka hayunga Kräuter Rosmarin|EDEKA Kräuter
 4311536916434|Kaffeefilter|
 4311596017874|Cremedusche Honig und Milch|Otto Cosmetic
 4311596475346|Pazifische Schollenfilets in Knusperpanade|Femeg|183|12|13.9|8.5||2.4|0.5|0.73|125|250
@@ -1198,7 +1198,7 @@
 4316268512978|Zapfen Milchcreme|Netto MD|570|6.8|52.6|36.6|0|51.8|21.4|0.2||150
 4316268607186|Wild Berry|Stardrink|37|0|8.9|0||8.9|0|0.01||1500
 4316268613330|Schnitzel Wiener Art|
-4316268637138|Netto Clarkys Linsenchips Joghurt Gurke 100g 1,14€ 1kg 11,40€|Clarkys|476|14|56|21|3.4|4.5|1.7|2.8||100
+4316268637138|Netto Clarkys Linsenchips Joghurt Gurke|Clarkys|476|14|56|21|3.4|4.5|1.7|2.8||100
 4316268640978|Lungo Kaffee-Kapseln|Heim
 4316268659666|Jäger Sauce|Carat|26|0.7|5.3|0.2|0|0.9|0|1.2||750
 4316268662482|Hähnchen Geschnetzeltes|Gourmeat|114.1|23|1|2||1|1|2.81|255|250
@@ -1981,7 +1981,7 @@
 8590132015314|Kmín mletý|Kotányi
 8590421038802|Datlové sušenky s citronovým olejem|Nature's Promise
 8593807600082|Cavalier jablečný koláč|Olma
-8593837256402|401082 kor. pizza|
+8593837256402|Kor. pizza|
 8593837256914|Ryby|Vitana
 8594006245074|Zon laguna|
 8594007641042|Eidam 30%|Česká Cena
@@ -2087,7 +2087,7 @@
 8851959002322|Coke|Coca-Cola|40.7|0|10.5|0||10.5||0|295|
 8852116710098|Klebereis|
 8853969004242|Jasmin Reis|Aroy-D
-8856628200146|Wild Flower Honey (|Thai Honey|333.3|0|83.3|0||61.1||0|18|360
+8856628200146|Wild Flower Honey|Thai Honey|333.3|0|83.3|0||61.1||0|18|360
 8859754500050|Premium vegan oyster sauce|Megachef|121|3.1|27|0||22||10.13|25|570
 8888017300946|Heineken 0.0 Beer|Heineken|21|0|4.8|0|0|1.3|0|0||330
 8901030649554|Lime Seasoning Powder 500 gm|Knorr

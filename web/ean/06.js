@@ -689,7 +689,7 @@
 4046489021958|Farine bio|Navarre|344|12.1|67.2|1.8|5.2|1.4|0.3|||
 4046881043206|Nägelsförst Meine Glücksmomente 2021 (Scheurebe)|
 4047196059654|Delikatne|Isana med
-4047247012614|Aldi King's Crown Gemüse Gurkensalat nach dänischer Art 670g 1.29€ 1kg 3.58€|King's Crown|59|0.6|13|0.5||13|0.1|0.73||670
+4047247012614|Aldi King's Crown Gemüse Gurkensalat nach dänischer Art|King's Crown|59|0.6|13|0.5||13|0.1|0.73||670
 4047247034630|Kartoffel-Eintopf|La Finesse|58.2|1.8|7.2|2.2|1|0.6|0.8|0.75|400|800
 4047247108614|Kartoffel- Gratin|Gourmet
 4047247263238|Pfirsich|Westminster Tea|2|0|0.6|0|0|0.5|0|0||
@@ -1413,7 +1413,7 @@
 5901478012166|Classic Paper towel, 2ply, 8 rolls|
 5901529084678|Słonecznik prażony solony|Snaxters|633.2|29|4.3|54|7|4.2||0.12||140
 5901529112326|Mozarella Wiórki|La Campagna|155|13|1|11||||||
-5901583409158|367115 káva delice|
+5901583409158|Káva delice|
 5901588026374|Czeko tubka czekoladowa|E. Wedel|565|7.1|51|37|2.3|50|14|0.21|25|50
 5901588027142|Ptasie mleczko||443|2.8|57|22|2.7|4.8|14|||
 5901592127494|Table Foods Christmas Mix|Perla|208|5.4|3.2|19|1.5|2.2|8.2|1.8||390
@@ -1874,10 +1874,10 @@
 8582000096518|Aftershock Blueberry|Evolved
 8583026700038|Lightly sea salt 65|
 8585049904134|Sólet lecsókolbásszal|
-8586004536070|233144 čaj pľúca|
+8586004536070|Čaj pľúca|
 8588007578118|Collagen|
 8590421069318|Perník se švestkami|Kitbis
-8593837256198|401472 steak 7 kor|
+8593837256198|Steak 7 kor|
 8593837259526|Ryby mořské|Vitana
 8593894912518|Kolonáda premium mléčná|Opavia
 8594006932998|Tchyně|Primator
@@ -2072,7 +2072,7 @@
 9100000908038|Noodles salat||131|4.3|19|3.7|2.1|5.3|0.4|1.2||
 9100000909318|Bio Apfel & Banane|Natur pur
 9100200100614|Bratwurst|Tann|236|15|1.1|19||0.7|7.6|2||
-9120003413254|Frischer XXL-Blech-Pizzateig xxl 550g 2.79€ 1kg 3.62€|Tante Fanny|276|7.8|47|5|1.5|2.7|1|1.9||550
+9120003413254|Frischer XXL-Blech-Pizzateig xxl|Tante Fanny|276|7.8|47|5|1.5|2.7|1|1.9||550
 9120007515398|Zweigelt|Fomaine Pöttelsdorf
 9120010940934|Himbeersirup Grass|
 9120016621318|Urdinkelfleckerln|

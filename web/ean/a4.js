@@ -1977,7 +1977,7 @@
 85274532|Vanilla Greek Yogurt|Danone
 85623972|Ritornelli|Barilla|480|6.8|64.3|21|3.5|28|5.8|0.4||
 8585002445476|Nouilles A Poêler Saveur Curry - Sachet de|Maggi
-8586009415844|233414 čaj báza citron|
+8586009415844|Čaj báza citron|
 8586027941028|Morbidius Pre|Veiny Galaxy
 8588000133284|Prírodná minerálna voda Sklo|Sulinka
 8591119002020|Babyvoeding|Olvarit
@@ -1987,10 +1987,10 @@
 8594045871524|Champignons|
 8594060007076|Hair booster|
 8594186830756|Zahuštěná šťáva hruška se zázvorem|Bohemsca
-8595072603300|477022 kypriaci prášok|
+8595072603300|Kypriaci prášok|
 8595241517988|Olivy zelené s paprikovou pastou|Giana
 8595602526628|Brit prem by nature sensitive|
-8595606203556|098678 pom bar kečup|Haribo
+8595606203556|Pom bar kečup|Haribo
 8595717709732|Wholegrain Oats|Vilgain
 8606006110372|Puding Vanille|Aroma
 8682054504868|Giresun Fındığı|

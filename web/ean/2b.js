@@ -1,6 +1,6 @@
 /* (c) Open Food Facts contributors, ODbL 1.0 */(window.EAN??={})['2b']=`0001200017195|Pepsi diet|Pepsi|0|0|0|0||||0.04|221.8|
 0003944545323|Mie Nudeln|Bamboo Garden
-0004045357099|Leichtgenuss feine Kräuter Aus der Kühlung 150g Becher 1.11€ 1kg 7.40€|ALDI BRESSO Frischkäse-Spezialität|190|9|4.8|15||3.5|10|1.1||150
+0004045357099|Leichtgenuss feine Kräuter Aus der Kühlung 150g Becher|ALDI BRESSO Frischkäse-Spezialität|190|9|4.8|15||3.5|10|1.1||150
 0004223878187|Gummy Bear|Haribo|342.9|8.6|77.1|0||48.6||0|35|
 0005700000299|Tomato Ketchup|Heinz
 0006421437739|Knobi Sauce|Veris
@@ -615,7 +615,7 @@
 4027012003115|Nadia|Pomodori Pelati
 4027016310059|Kaisergemüse|Jütro|26|2|3.3|0.2||1.2|0.1|||750
 4027016506155|Gemüsemischung mit Erbsen & Möhren|Jütro|84|3|6.4|4.4||4.9|2.5||300|
-4027394010411|Yayla Ücgen Yayla dreieckiger Blätterteig Ücgen Yufka (23 Stück) 360g 2,49€|Yayla Ücgen Yufka
+4027394010411|Yayla Ücgen Yayla dreieckiger Blätterteig Ücgen Yufka (23 Stück)|Yayla Ücgen Yufka
 4027565129003|Cellulosepulver|Canina
 4027900111403|Tomate Mozzarella|Fuchs
 4028131009835|Hexenwahn|Titan GbR
@@ -846,7 +846,7 @@
 4068400000811|Scheuermilch|
 4068706076459|Baby Peperoni|King's Crown|74|1.5|10.7|0.9|8.4|0|0.3|5||
 4068706099243|Tyrolini BBQ|My Vay
-4068706431531|Langkorn und Wildreis 250g 1.49€ 1kg 5.96€|ALDI BIO REIS Express|161|3.2|31.9|2.2|0.4|0.2||0.39|250|250
+4068706431531|Langkorn und Wildreis|ALDI BIO REIS Express|161|3.2|31.9|2.2|0.4|0.2||0.39|250|250
 4068706476587|Raclette speck|
 4069365039403|Röstitoast|
 4069365292075|Bliss Balls Dattel-Himbeer Cashew|
@@ -1421,7 +1421,7 @@
 5712871199275|Mamone Mandeln|JAN Import|602.8|23|6.2|54|9.9|6.2|4.4|0.01|25|200
 5712872469803|Fruchtmus Apfel-Banane|Go Öko|70|0.6|14.4|0.5||12.5|0.05|0|100|100
 5712873784875|Gewürzgurken|Harvest Best
-5713284490027|Flüssiger Chili Extra Scharf, Bio zum würzen 40g 2,79 € Inhalt: 0.04 Kilogramm|Northern Greens|27|0.98|3.5|0.5||2.2|0|9.18||40
+5713284490027|Flüssiger Chili Extra Scharf, Bio zum würzen|Northern Greens|27|0.98|3.5|0.5||2.2|0|9.18||40
 5741200319275|Spring Rolls - Vietnamese style Vegtables|Daloon|205|3.6|27|8.8||2.9|0.9|0.95||320
 5744003144235|Classic Pads|Kaffee Kapslen
 5765228308011|Tamari|Urtekram
@@ -1679,7 +1679,7 @@
 7622201442859|Barretta ai cereali integrali|Saiwa|409|5.7|60|16||26|2.9|0.6||40
 7622202030635|Plant Based|Philadelphia
 7622202047275|Czekoladki|Milka
-7622202204203|131639 Bake Rolls bacon|Tuc|443.1|12|19|44||5.9|1.6|1.48|30|80
+7622202204203|Bake Rolls bacon|Tuc|443.1|12|19|44||5.9|1.6|1.48|30|80
 7622210110251|Oreo Vainilla|Mondelez
 7622210286123|Milka tuc|Milka|515|6.6|61|26|2.9|50|15|0.82|35|
 7622210308139|Milka|Milka
@@ -1918,14 +1918,14 @@
 8480000124715|Delizze|Hacendado|576|8.7|44|42||34|13|0.26|13.5|216
 8480000173867|Salsa ranch|Hacendado|402|1.1|5|41.5||4.1|6.6|2.5||250
 8480000348203|Cacahuete frito con sal|Hacendado|600|23|14|48.1|8.2|4.6|5.8|0.82||250
-8480000650283|Caramelos de goma Colours (|Hacendado|334|4.2|78|0.2||43|0.2|0.2||250
+8480000650283|Caramelos de goma Colours|Hacendado|334|4.2|78|0.2||43|0.2|0.2||250
 8480000824875|Mini pan cebolla|Hacendado|531|8.2|54.8|30.5||4.4|3.5|2.7||170
 8480012035627|Yogurt griego natural|Ifa Retail|124|2.9|5.7|10|0|5.7|6.5|0.1||
 8480017201195|Gazpacho suave|Día|41|0.8|3.5|2.3||3.3|0.4|0.8||1000
 8480017224491|Tortilla de patatas fresca con cebolla|Día|147|5.2|11|9||0.5|1.6|1.18|200|600
 8480017506603|Atún claro natural|Día|122|26|0|2||0|0.5|1.5||
 8588003842091|Slunečnicový olej|Gold Plus
-8590014817579|Jablkový Nápoj|Koruna
+8590014817579|Jablkový nápoj|Koruna
 8590132015659|Skořice mletá|Kotányi
 8592472000043|Mohnfüllung|
 8592890001707|Tatarský biftek|Dobré Maso
@@ -1940,8 +1940,8 @@
 8594007641899|Tatarská omáčka|Agricol
 8594013395243|Oškvarky|Fresh
 8594014861099|Nutred flexit|
-8594073178411|Flap Jack Meruňka + pekan|Nutrend
-8594163860011|Tretter's Řepa a celer|Chips Praha
+8594073178411|Flap Jack meruňka + pekan|Nutrend
+8594163860011|Tretter's řepa a celer|Chips Praha
 8594177020203|SnackIt beef steak bar|
 8594181014571|Protein soup Lentil flavour|Keto Diet
 8595006319659|Kuřecí párky Striptýzky|Vodňanské Kuře

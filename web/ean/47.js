@@ -234,7 +234,7 @@
 28395591|75% Rote Früchte|Best Moments Penny|216|0.8|50|3||48|1|0.02||250
 28401223|BBQ Classic Sauce|Sommer Party
 29035335|Choco Tatzen||538|5.3|56|32||25|18|0.25||
-29064519|Aldi Gemüse Zuckererbsen 200g 1.99€ 1kg 9.95€|ALDI Gemüse
+29064519|Aldi Gemüse Zuckererbsen|ALDI Gemüse
 29135431|Piadina|M&S Food|284|11.2|41.9|7|4.1|3|1.6|0.88|48|192
 2953940021063|Zlatá dusená šunka|
 3011360082503|Soupe forestière aux cèpes|Knorr|49|0.9|4.1|3.1|0.5|0.5|1.6|0.68|250|500
@@ -1925,11 +1925,11 @@
 8480000155207|Rum (weiß)|
 8480000860743|Jamón cocido extra finas lonchas|Mercadona|101|18.6|0.9|2.5||0.9|0.9|1.9|10|225
 8497872201543|Lavacheauirit|
-8586000920903|401682 rychlosol|
+8586000920903|Rychlosol|
 8586003982151|Novalim Procel Špirály bezlepkové cestoviny|Procel
-8586008519239|245020 coconut CBA|Encinger
-8586009412935|233273 čaj detský|
-8586014352967|401487 sedliacke zemiaky|
+8586008519239|Coconut CBA|Encinger
+8586009412935|Čaj detský|
+8586014352967|Sedliacke zemiaky|
 8590077346887|Maková náplň|Penam
 8590421019207|Perníčky s ovocnou náplní|Albert
 8591674531911|Omnk|Treo
@@ -1940,7 +1940,7 @@
 8594159533639|Creatina|Amix Production
 8595153900359|Chinese Chicken|
 8595153902407|Yakisoba Instant Noodles|In Taste
-8595564524359|137146 Rýžová Kaše karamel & mandle|Bona Vita
+8595564524359|Rýžová kaše karamel & mandle|Bona Vita
 8595602543687|Brit Beef & Chicken|
 8595646212167|Balance príchuť citrón|DrWitt
 8595710906695|17 - Zhytnytsia Yevropy|Rodinný pivovar Zichovec

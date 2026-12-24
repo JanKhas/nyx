@@ -212,7 +212,7 @@
 28292197|Weizenbrot mit Fleischkäse, Fein und Krautsalat||247|8.5|23|13||7.5|3.8|1.47||
 29032037|White flakes|Gletscherkrone|384|6.5|86.2|0.9|2.7|24.9|0.4|0.4||
 29033829|Trink schokolade||443|10|62|16|5.5|61|13|0.5||
-29049189|Edelmarzipan-Brot 125g 0,89€ Packung 1kg 7,12€|Wintertraum|446|6.8|65|18||65|4|0.01||175
+29049189|Edelmarzipan-Brot|Wintertraum|446|6.8|65|18||65|4|0.01||175
 29434725|Granola super seeded|M&S Food|474|12.3|50.8|22.5|9.4|6.7|2|0.03|45|400
 29990757|Olivenöl||822|0|0|91.3||0|13.7|0||
 3017760686693|Mikado chocolat noir|Glico|468|6.4|66|18|5.6|32|11|0.78|25|90
@@ -1937,7 +1937,7 @@
 8480000050021|Arroz basmati aromático|Hacendado|355|9|78|0.6|0|0.5|0.2|0|70|1000
 8480000145765|Barquillos rellenos sabor nata|Hacendado|498|3.4|69|23||42|12|0.33|8.8|210
 8480000650085|Xuxes Top Ten|Hacendado|354|4.3|84|0.5||58|0.1|0.09||
-8584002008933|384344 puding mandle dr. oetker|
+8584002008933|Puding mandle dr. oetker|
 8588007251813|Fitness berto šunka hydinová|
 8588008312421|Zeler očistený celý|Metro Chef
 8590421038437|Lemon juice|
@@ -1949,10 +1949,10 @@
 8594001249381|Papánek čokoláda smetanový krém|Ranko
 8594005161061|Lázeňské oplatky náplň s příchutí vaječného likéru|CLIP Luhačovice
 8594007643749|Eidam údený 30% plátky|Fine Life
-8594016241509|Vejce z Podestýlky Xl6 Zlatá Vejce A.s|
+8594016241509|Vejce z Podestýlky Xl6 Zlatá vejce A.s|
 8594044442725|Vídeňský párek s fazolemi gustito|
 8595054900069|Sójový nápoj Zajíc natural|Mogador
-8595072637541|137598 kaša dr-oetker mala na|Dr. Oetker
+8595072637541|Kaša dr-oetker mala na|Dr. Oetker
 8595602543717|Brit lamb duże|
 8595602564453|Brit raw treat odporność|
 8595646203493|Kapsička jablko-jahoda-mrkev|Kubík baby
@@ -2020,7 +2020,7 @@
 8718989037413|IJsbergsla|Dekamarkt|14|1|1.4|0.2|||||200|400
 8719134155877|Mousse de douche|Rituals
 8719200225893|Normal salted margarine|Flora|542|0.5|0.5|60||0.5|23|0.8||380
-8719200276581|Plant Butter, Spreadable (|Flora|713|0.5|0.5|79||0.5|26|1.08|15|400
+8719200276581|Plant Butter, Spreadable|Flora|713|0.5|0.5|79||0.5|26|1.08|15|400
 8720182386021|Calve ketchup|Unilever|94|1.4|21|0.5|0|20|0.1|1.9||250
 8720182889829|Indonesia Noodle Soup|Knorr|35|1.2|6.5|0.5|0.6|1.2||0.59||
 8721317700453|Unox Cup-a-soup kip|Knorr|24|0.6|4.4|0.5|0.5|2.9|0.3|1.73||36

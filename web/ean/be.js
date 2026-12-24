@@ -640,7 +640,7 @@
 4046869001150|Blütenhonig|K-Classic|300|0|75|0|0|75|0|0||500
 4047008009150|Mug Cake|Dr. Oetker|236|6.9|44|3.2||25|1.5|0.4||
 4047196057278|Pasta do zębów bio z miętą|Alterra Rossmann
-4047247029438|Kokosöl 1l 7,99€|Aldi GUT bio|899|0|0|100|0|0|92|0||1000
+4047247029438|Kokosöl|Aldi GUT bio|899|0|0|100|0|0|92|0||1000
 4047247429054|Cider - Herb|PurPom
 4047247510974|Natives Olivenöl Extra||824|0.5|0.5|92||0.5|14|||500
 4047247528382|Tex-Mex für Wraps chicken|cocina Mexicana|90|4.5|7.3|4.4||3|1.2|||400
@@ -787,7 +787,7 @@
 4061458077118|Thunfisch Filets|Tresors del Sur|350|21|0.5|30||0.5|4.6|0.93||250
 4061458098366|Bruschetta Aufstrich||372|1.7|6.1|37||4.6|4.5|1.3||190
 4061458119870|Herzhafte Rindfleischsalami|Gut drei Eichen|347|21|0.5|29||0.5|13|4||100
-4061458219198|Aldi Hofburger Käse Gouda gerieben 250g 1.99€ 1kg 3.96€|Hofburger|356|24|2|28||0.1|20|1.7||250
+4061458219198|Aldi Hofburger Käse Gouda gerieben|Hofburger|356|24|2|28||0.1|20|1.7||250
 4061459108286|Kartoffeln|
 4061459139006|Hrustljav arasidni namaz|Gourmet Finest Cuisine|611|27|15|48|7.5|5.5|5.8|0.01|50|
 4061459166910|Champignons Butter|Käfer
@@ -848,7 +848,7 @@
 40685502|Grünkohl|Stollenwerk|24|2.1|0.9|0.5||0.5|0.1|0.7||660
 4068706355646|Soyasauce Kap Style|Hreen Garden
 4068706405822|Buchweizen|Aldi Bio|349|13|65|3.2|4.1|1.1|0.7|0.01||500
-4068706431678|Vollkorn Reis Und Braune Linsen 250g 1.49€ 1kg 5.96€|Aldi Bio Reis|150|4.1|26.5|2.7|1.9|0.4|0.4|1.98|125|250
+4068706431678|Vollkorn Reis Und Braune Linsen|Aldi Bio Reis|150|4.1|26.5|2.7|1.9|0.4|0.4|1.98|125|250
 4068706549182|Harrypotterheft|
 4068706727870|Gourmet Schinkenwürfel fettreduziert|Gut drei Eichen
 4068706811838|Bunte gemüsemischung|All Seasons|69|2.5|12|0.5||3.3|0.1|0.05||
@@ -891,7 +891,7 @@
 4102180001726|Roggenvollkornbrot|Falsirolli|191|5.2|34.3|1.3|10.6|2.9|0.2|||500
 4102430072766|Bitburger glutenfrei|
 4102560010942|Wasser|Rhön Sprudel|1|0|0|0||0|0|0.01||750
-4103080065726|Küstenmix Orange 6x0.33ml 4.99€ plus 0.90€ Pfand 0.15€ für 1 Flasche|Edeka Flensburger
+4103080065726|Küstenmix Orange|Edeka Flensburger
 4104420177086|Mais-Amaranth Waffeln Rosmarin|Alnatura|386|6.9|86|1.1|2|0.6|0.1|0.28||150
 4104420177598|Marino|Alnatura
 4104420228030|Apfelmark|Alnatura|41|0.5|8.9|0.5|1.6|8.8|0.1|0||700

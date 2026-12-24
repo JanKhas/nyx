@@ -215,8 +215,8 @@
 29011841|Champagner|Veuve Durand
 29033089|Mild 100% Arabica|Markus
 29034369|Chicken Liver Patr|Moreno|443|7.6|6.2|42.9|||13.9|||288
-29061761|Vicasol Spitzpaprika Spitzpaprika rot Klasse 1 Marokko Spanien 500g 1.79€ 1kg|ALDI GEMÜSEe Vicasol
-29086337|GUT Drei Eichen Landleberwurst 250g 1.69€ 1kg 6.78€|Gut drei Eichen|565|16.8|33.5|38.8||4.6|4.6|0.1||250
+29061761|Vicasol Spitzpaprika Spitzpaprika rot Klasse 1 Marokko Spanien|ALDI GEMÜSEe Vicasol
+29086337|GUT Drei Eichen Landleberwurst|Gut drei Eichen|565|16.8|33.5|38.8||4.6|4.6|0.1||250
 29087105|Goldbarschfilet|Freihofer
 2957854015361|Malokarpatská saláma|
 3011360001665|Sauce aux 4 fromages|Knorr|530|15|34|37||5|23|2.6||
@@ -658,7 +658,7 @@
 4047247292801|Currygewürzketchup|Delikato
 4047247408769|Erbsen mit Möhren|King's Crown
 4047247864961|Gefüllte Waffel Eier|Oster Phantasie|526|5.2|59.2|29.2|2.4|34.5|15.4|0.18||250
-4047247995009|Rindfleischleberwurst Aus der Kühlung 150g 1.79€Packung 1kg 11.93€|Aldi Meine Metzgerei
+4047247995009|Rindfleischleberwurst Aus der Kühlung|Aldi Meine Metzgerei
 4047329131905|Schweinefleischknacker|Orginal Radeberger
 4047329254017|Delikatess Lachsschinken|Meister Metzger|118|24|1|2||0.5|0.9|4||150
 4047777252481|SG konina słodki ziemniak senior 400|
@@ -830,7 +830,7 @@
 4063367142529|Thunfischfilets im eigenen Saft|K-Classic|98|23|0.5|0.7||0.5|0.2|||
 4063367163265|Aprikosen|Kaufland|75|0.5|16|0.5|2|15|0|0.01||480
 4063367208577|Bio Caffé Crema Ganze Bohne|Kaufland
-4063367213953|Pěnové želé bonbony s broskvovou příchutí|K-Classic|351|4.6|82|0|0|54|0|0.3||
+4063367213953|Pěnové želé bonbóny s broskvovou příchutí|K-Classic|351|4.6|82|0|0|54|0|0.3||
 4063367308673|Mungobohnen Keimlinge||25|2.6|2.4|0.5|1.5|2.3|0.1|0||
 4063367335297|Paprika Sauce|Kaufland
 4063367336577|Waffelhörnchen|
@@ -981,7 +981,7 @@
 4260143961217|Espresso|
 4260154150273|Tortellini alla Bolognese||161|9.3|14|7||1.6|1.7|1.3||
 4260159921281|Bauernbrot||208|5|36.4|2.9||1.4|1.6|1.2||
-4260165698177|Grüner Tee Gunpowder 100g 3,79€ 1kg. 37.90€|Herrmann Gewürze Premium Qualität
+4260165698177|Grüner Tee Gunpowder|Herrmann Gewürze Premium Qualität
 4260165699969|Kürbis|Herrmann Gewürze
 4260170541185|Friendly Fire Extreme Hot Sauce with Carolina Reaper||52|1.3|12|0||8.9|0|7||
 4260171052673|MCT Oil|Kulau|855|0|0|95|||94.9||5|
@@ -1859,14 +1859,14 @@
 8480000733313|Mix de encurtidos|Hacendado|40|1.1|0.9|3.1|2.1|0.5|0.6|1.75||370
 8480000829313|Croissant|Mercadona|447.2|7.2|43|27|1.2|9.8|13|0.61|36|430
 8586000987777|Red Berries|Strongbow
-8586009412737|361330 čaj kamilka|
+8586009412737|Čaj kamilka|
 8586009859969|Pulp&Lemon|Body & future
-8586014351489|401361 muškátový oriešok mletý|
-8586014352257|404031 fenikel|
+8586014351489|Muškátový oriešok mletý|
+8586014352257|Fenikel|
 8586017715073|Hot paprika powder|Dle Gusta
 8586017717121|Steak|Dle Gusta
 8586019851649|Martin 12° pivo vratná PET fľaša|Wywar
-8588000032129|366013 káva štandard|
+8588000032129|Káva štandard|
 8588004691841|Aliejus|
 8588005730945|Grillowa|Pierre Baguette
 8588007151489|Rajčiny cherry červené čerstvé vanička|
@@ -1961,7 +1961,7 @@
 8722700046721|Flora Original|Flora|538|0|0.5|60||0.5|12|0.21||
 8801389031041|Black Bean Paste|Jinmi|177|14|22|3.7||13|0.5|||300
 8809059291009|Yakisushi Nori, Algenblätter, Ca|Yaki Nori|353|44|44|0.4||3.6|0|1.8||
-8809395750017|17000059 KCK Kimnori Original Flavor Seasoned Seaweed|Kimnori
+8809395750017|KCK Kimnori Original Flavor Seasoned Seaweed|Kimnori
 8850124023681|Grounded coffee|Nescafé|250|0|50|0|0|0|0|0|2|100
 8850180060033|Shrimp Paste|Trachang|133.3|26.7|6.7|0|0|0|0||15|
 8850389121153|Mogu-mogu|Mogu Mogu

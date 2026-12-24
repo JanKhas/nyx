@@ -504,7 +504,7 @@
 4009300013341|Orange Splash|Tea Lounge
 4009491025949|Kinderpunsch hell|Valensina
 4009491026717|Pink Grapefrut Elektolyt Drink|Valensina|2|0.02|0.2|0.04|0.1|0.2|0.04|0|500|500
-4009600034077|Paprika edelste (|Ubena
+4009600034077|Paprika edelste|Ubena
 4009700039453|Danone MyPRO+ 25g Protein 5100mg BCAAs Erdbeer-Himbeer Geschmack|Mypro|59|8.3|5.4|0.5||5.2|0.3|0.17||291
 4009700072733|Cold brew Coffee Vanille weniger Zucker|Stök|30|1.3|5|0.5||4.3|0.3|0.08|230|230
 4009790007325|Protein power|
@@ -611,7 +611,7 @@
 4027394003741|Köy Ayranı|Yayla|33|1.7|2.8|1.7||2.4|1.2|0.6||1000
 4027767300125|6 frische grosse Eier aus Bodenhaltung|Luisenhof
 4027900248093|Edeka Fuchs Tellicherry Pfeffer|Edeka Fuchs Tellicherry Pfeffer
-4027900257309|Dänisches Rauchsalz 5,99 € In den Warenkorb Inhalt: 0.125 kg Glas (47,92 €* / 1|Edeka Gewürze Fuchs
+4027900257309|Dänisches Rauchsalz|Edeka Gewürze Fuchs
 4027900283933|Speisenatron|
 4028242016029|ABC Eiernudeln|
 4028286011165|Senfgurken|Hainich|19|0.6|1.6|0.3|0.5|1.6|0|1.5||330
@@ -812,7 +812,7 @@
 4061459713053|Pizza Mac and Cheese|American|259|11|28|11|2|2.4|5.7|0.72||550
 4061459742237|Pommes||147|2.5|25|3.5|2.5|1|0.4|0.04||
 4061459887389|Apfelnektar|Rio d'Oro|37|0|8.7|0||8.5|0|0.01||1500
-4061459987997|Hackfleisch. 1kg 12.23€|Aldi GUT bio|248|19|0|19||0|8.8|0.15||800
+4061459987997|Hackfleisch.|Aldi GUT bio|248|19|0|19||0|8.8|0.15||800
 4061461207069|Protein Caramel Bar Vanilla|Multinorm by Aldi|348|30|29|14||4.4|9|0.51|45|
 4061461465117|Schinkenspeck Heu|Arlberger
 4061461486365|Erdnüsse, ungesalzen|Farmer|629|25|11|52|11|5.3|7.9|0.04||200
@@ -1278,7 +1278,7 @@
 5055950620957|Vanilla Protin|Bulk
 5055950621725|Pure whey protein cinnamon cereal milk|Bulk|387.5|68.8|19.1|3.8|2.5|10|1.9|0.8|32|
 5055958703645|Raspberry burst flapjack|Graze|453|6.5|54|22|16|17|7|0.5||53
-5056025435421|09353 brewdog jack hammer|
+5056025435421|Brewdog jack hammer|
 5056053308957|Immune Support|Yorkshire Provender|37|2|3.2|1.4|1.7|1.4|0.1|0.41||400
 5056104535837|Skinny Flapjack Banoffee|MyProtein|310|20|49|3.3|10|2.7|0.6|0.54||50
 5056142400029|Multigrain Bloomer|Jacksons of Yorkshire|246.7|11.1|37.8|9.8|3.8|4.2|1.8|0.81|45|800
@@ -1922,7 +1922,7 @@
 8446426255389|Baiocchi|Barilla|511|7.5|60|26|3.3|21.5|10.5|0.75||
 8480000050205|Arroz vaporizado|Hacendado|345|7.9|76|0.7|1.5|0.6|0.2|0||1000
 8480017100573|Croissants|Día|470|6.9|47|28||12|14|0.68||
-8586010870557|368113 cappuccino oriešok CBA|
+8586010870557|Cappuccino oriešok CBA|
 8586011331101|Kojenecká voda nesycená|Kofola
 8586020782109|Frizzante víno ružové vratná plechovka|Matyšák
 8588001758493|Beetroot with horseradish|Lumarkt
@@ -1931,10 +1931,10 @@
 8594008553757|Zweigeltrebe 2023|Habánske Sklepy
 8594017500445|Kapor filetovaný - hranolky vákuum|
 8594034582301|BIO Mini Eidam|ekofarma Javorník
-8594045602333|Tradiční Vepřové sádlo|Brick
+8594045602333|Tradiční vepřové sádlo|Brick
 8594045653533|Rosso|Villa Italia
 8594181014557|Protein soup PEA Cream flavour|Keto Diet
-8594196523037|BIO jogurt z Bělečka Borůvka|Bělečko
+8594196523037|BIO jogurt z Bělečka borůvka|Bělečko
 8594218000669|Brotchips Sauerrahm Kräuter|
 8595098011165|Frapko jahoda|Frape
 8595603530013|Slim''ss|

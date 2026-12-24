@@ -260,7 +260,7 @@
 3180504102084|Knoblauch|
 3185370615492|Ice Imperial Rose|Moet & Candon
 3191220000196|Dattes Deglet Nour branchées|Aduna|294|3.1|60.2|2.1|8|59.3|1.1|0.01||1000
-3228022170052|Rondele spreadable cheese "citron givre|Président|309|6|5|29||3|20|1.3|30|125
+3228022170052|Rondele spreadable cheese citron givre|Président|309|6|5|29||3|20|1.3|30|125
 3228857001156|DooWap pépites chocolait ss additif|Barilla|340|8.3|47.4|12.1|3.9|16.4|3.9|0.75|40|320
 3229820801476|Mijoté lentilles et lait de coco|Bjorg|90|3.4|8.6|4|3|6.1|1.8|0.5||630
 32366532|Biscuits au muesli|Sondey|537|13.8|47.7|31.4|4|22.3|6.5|0.13||
@@ -541,7 +541,7 @@
 4013200882884|Korean Fried Chicken Sauce & Marinade|Lien Ying|69|1.5|11|1.9||7.9|0.3|1.7|50|240
 4013222930372|Klöße|
 4013228459204|Lindenblüte|Berliner Luft
-4013493000132|Edeka Meierei Horst Schlagsahne 250 g 1.79€ 1kg 7.16€|Meierei Horst
+4013493000132|Edeka Meierei Horst Schlagsahne|Meierei Horst
 4013608014276|Weichkäse Champignon|Herzgut|365|16|0.1|33|0.6|0.1|22|1.6||150
 4013743000516|Mona gourmet|Röstfein
 4014049001412|Joghurt mild Kirsche|Mark Brandenburg|104|3|16.5|2.8||15.2|1.8|0.12|200|200
@@ -2037,7 +2037,7 @@
 8906002005956|Pesto Italian basil|Dr. Oetker|319|5.9|9.1|28.8||2.5|6|3.33|45|
 8934588133060|Xá Xị Hương|Mirinda|46.5|0|12|0|0|12|0|0.01|200|1500
 8934684011460|Instant Nudeln|A-One|464|8|56|22||4|12|||85
-8935001723332|17001372 Mentos incredible chews strawberry|Mentos
+8935001723332|Mentos incredible chews strawberry|Mentos
 8936044400068|Reispapier|
 8961008218564|Lactogen 1|Nestlé
 8990800021188|Beats fruit|Mentos

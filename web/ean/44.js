@@ -1419,7 +1419,7 @@
 5410076027460|Greek style cheese/avocado oil|Pringles|488|4.6|57|25||2.6|7|1.7||
 5410146406980|Actimel (Danone)|Danone|76|2.8|12|1.5||11.9|1|0.1||
 5410218008388|Maredret Bier|
-5410601008452|Salzdiamanten Klarsichtdose 100 Stück oder 1200g 3.99€ 1kg 3.33€|famila Red Band|363|1.6|87|0.2||50|0.1||11.5|1200
+5410601008452|Salzdiamanten Klarsichtdose 100 Stück oder|famila Red Band|363|1.6|87|0.2||50|0.1||11.5|1200
 5411156009284|Béchamel|Balade|135|2.9|6.7|10.6|0.4|4|7|0.62||300
 5411188119364|Soja Amandes|Alpro|52|4|0.4|3.3|1.1|0|0.5|0.11||500
 5411188123460|Alpro Vanilla|Alpro|166|2.3|16.4|8||9.2|2.3|0.2|34|35
@@ -1559,7 +1559,7 @@
 5908235955780|Masło ekstra|Kanka
 5908248127044|Papier toaletowy z celulozy, 2w, (PTB201)|
 5908252813636|Morele suszone|
-5908252864836|10025 pinta kwas rho|
+5908252864836|Pinta kwas rho|
 5908278511172|Akazienhonig|
 5909000571716|Kula z czekolady wielkanoc|
 59095620|Cotton Dry|Rexona
@@ -1628,7 +1628,7 @@
 6600665174852|Puffies Chocolat lait et blanc|Prozis|450|36|36|23|0.7|5.7|14|||
 6901779709252|Vermicelli noodles|
 6920143501636|Gewürz süss sauer Rippchen Geschmack|Lian Hua
-6935270641988|15000244 White Elephant Chicken Noodles Soup|Baixiang|475.7|8.8|54.6|24.6||||5.75|111|
+6935270641988|White Elephant Chicken Noodles Soup|Baixiang|475.7|8.8|54.6|24.6||||5.75|111|
 6939168500036|Peanut nougat|
 7001490819908|Pizza quattro fromaggi|Dr. Oetker|265|11|24|14|1.6|2.8|6.2||340|
 7002353033028|Putenschinken|Berger|101|19|1.2|2||||||
@@ -1976,9 +1976,9 @@
 8480012013892|Agua mineral natural|Eliges
 8585002445636|Maggi Bouillon|Maggi
 8585027935044|Nature|
-8586000920132|398035 čierne korenie mleté|
-8586000920644|401687 guľášove korenie|
-8586009412676|361326 čaj medovka|
+8586000920132|Čierne korenie mleté|
+8586000920644|Guľášove korenie|
+8586009412676|Čaj medovka|
 8586017270084|Goral Lime|Goral Lime
 8586019502404|Gastro mini párky|Kaiser
 8586020104260|Bagietka katalonska|

@@ -102,7 +102,7 @@
 0680275064572|Glühweingewürz|English Tea Shop
 0688267036156|Organic 100% Juice|Nature's Promise|45.8|0|12.5|0||12.5|0|0.03|240|1814.4
 0688267594748|Crunchy Green Leaf Lettuce|Nature's Promise
-0690225301244|Basmati Aged 1kg (|India Gate|355|8.8|79|0.5||0.5|0.1|0||1000
+0690225301244|Basmati Aged 1kg|India Gate|355|8.8|79|0.5||0.5|0.1|0||1000
 0691835504124|Sweet Chili Chicken Thigh|Lidl|133|16.8|7.1|3.5|0|6.2|0.88|0.73|113|
 06978556|Smoothie Apfel-Banane-Mango-Maracuja|Kaufland|53|0.6|11|0.5||10|0.1|0.01||
 0705632743164|Schwarzkümmel|Nashira
@@ -716,7 +716,7 @@
 4056489231356|Chicken Bites|
 4056489232124|Herring fillets|Nixe|188|11.5|4.6|13.3||4.6|3.9|0.85|200|600
 4056489232636|Kong strong|Kong Strong
-4056489255932|Eigen Vak Sol & Mar Chorizo zum Grillen oder Braten scharf 2.99€ Je 300g 1kg|LIDL Sol & Mar|483|19|2.7|44||1.3|17|2.8||300
+4056489255932|Eigen Vak Sol & Mar Chorizo zum Grillen oder Braten scharf|LIDL Sol & Mar|483|19|2.7|44||1.3|17|2.8||300
 4056489256700|Fiambre sándwich york|Realvalle|101|12.9|7.2|2.3||1.3|0.8|2||
 4056489306108|Dulano Salami|
 4056489310204|Organic coffee|Lidl
@@ -800,7 +800,7 @@
 4061458227452|Olivenöl|Gourmet Finest Cuisine|822|0.5|0.5|91||0.5|13|||250
 4061458229500|Cremi Pfeffer|Hofburger|254|6|3|24||3|16|1.3||150
 4061458277884|Hänchen- Lyoner mit Gemüse|Güldenhof|206|13|1|17||0.8|5.6|2.2||90
-4061458278652|Taste OF Ireland Irische Angus Burger Aus der Kühlung 2.89€ 260g Packung 1kg|Aldi Taste OF Ireland|239|18|0.5|19||0.5|8.6|1.35||260
+4061458278652|Taste OF Ireland Irische Angus Burger Aus der Kühlung|Aldi Taste OF Ireland|239|18|0.5|19||0.5|8.6|1.35||260
 4061459143164|Bio Olivenöl|Castello|828|0.5|0.5|92|0|0.5|15|0.01||750
 4061459222524|Käsespätzle|Gourmet Finest Cuisine|161|8.2|19|5.6|0.8|0.1||1.49|350|
 4061459270396|Sex on the Beach - Kaltaufguss-Früchtetee|Ostfriesische Tee Gesellschaft|2|0|0.6|0||0.2|0|0||40
@@ -923,7 +923,7 @@
 42258940|Japan Style Bowl|Kühlmann|207|6.5|15.3|12.9||4.5|1.5|1.25||
 42392316|Eistee|Westminster|28|0|6.8|0||6.8|0|0||1000
 42413820|Jostabeere|Kleiner Klopfer
-42436348|Netto Genusswelt Pilz. Champignon-Köpfe gefüllt mit Frischkäse 230g 1.99€ 1kg|Genusswelt|147|2.9|1.2|14||0.5|4.5|2.1||230
+42436348|Netto Genusswelt Pilz. Champignon-Köpfe gefüllt mit Frischkäse|Genusswelt|147|2.9|1.2|14||0.5|4.5|2.1||230
 42486268|Karamell Brezel|Ritter Sport|568|5.8|51|37||45|21|0.46|16.7|
 4250038949116|Bio-Kichererbsen|Claasen
 4250120741628|Bodylotion|
@@ -1938,8 +1938,8 @@
 8445291410428|Zöldfűszeres Bolognai Szósz|Maggi|53|1.1|10|0.5|1.2|6.8||1.18|500|
 8445291705852|Chewing wheels banaan|Nestlé|427|6.2|77|9.9|2.9|2.6|1.1|1|7|28
 8445292322300|Nestlé Dessert Noir Doux|Dessert|516|5.7|58.4|27.2|6.9|54.6|16|0.01|25.6|170
-8584002009596|384308 puding čokoláda 3v1|Dr. Oetker
-8586000920828|409033 bobkový list|
+8584002009596|Puding čokoláda 3v1|Dr. Oetker
+8586000920828|Bobkový list|
 8586018182140|Poleva jahoda|
 8592509012476|Medová malina|AnnoVino
 8592711004412|Špagety bezvaječné|

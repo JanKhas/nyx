@@ -520,7 +520,7 @@
 4010355204950|Kokosmilch|dmBio|220|1.7|3.4|22|0.5|2|22|0.01||200
 4010355211606|Apfelsine Mit Dreikorn|dmBio|116|1.9|22.2|1.1|2.3|14.8|0.3|0.01||190
 4010442411094|Kürbiskerne|Farmer's Snack|610|37|2.9|48|6|1|9.1|0||200
-4010442413654|Mango-Ananas-Mix mit Kokoschips 130g 2.49€ 1kg 19.15€|ALDI Farmer's Snack|401|3.3|65|12||58|9.9|0.16||130
+4010442413654|Mango-Ananas-Mix mit Kokoschips|ALDI Farmer's Snack|401|3.3|65|12||58|9.9|0.16||130
 4010442458198|Studentenfutter mit Kaki und Mango|Farmer's Snack|451|9.9|43|25||37|4.5|0.03||
 4010534012758|Fleischkäse|Mehlig & Heller|301|16.5|2.2|25.5||0.8|5.4|2.2||250
 4011470992982|Sport Fit||18|0|4.3|0||4.3|0|||
@@ -1912,9 +1912,9 @@
 8480000566614|Tiras pollo|Mercadona|107|23.4|0.6|1.2|0|0.6|0.4|1.77|94|140
 8480017267542|Tortillas de trigo integral|Día|292|9.7|42|7.5||1.9|1.4|0.88||320
 8586000750678|Jogurt biely|Sabi
-8586000923478|409473 tymián|
-8586009417046|366105 káva cena|
-8588003231062|447082 semienka citron|
+8586000923478|Tymián|
+8586009417046|Káva cena|
+8588003231062|Semienka citron|
 8590421053270|Ovesná kaše jablko skořice|Kitbis
 85905238|Pařížský salát|Varmuža
 8591119002198|Appel Banaan Sinaasappel 6+ Maanden|Olvarit
@@ -1929,7 +1929,7 @@
 8594158580054|Törtchen Medownik|Medoks
 8594173832022|Jahodový jogurt|MiniMlékárna Mláka
 8594181282390|Beavia luggi|
-8594199710038|DUO Sušenka a Amaretto|Hollandia
+8594199710038|DUO sušenka a Amaretto|Hollandia
 8594222600022|Cookie Protein|Passion
 8595003417686|Hořčice Spak|
 8595231212374|Kofola|

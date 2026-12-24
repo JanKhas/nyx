@@ -580,7 +580,7 @@
 4015154026611|Wander mädel Johannisbeere|Apoldaer
 4015200031859|Persil|
 4015200032115|Megaperls Color|Spee
-4015200033907|Lidl Henkel Somat Spülmaschinen-Tabs Excellence Premium 5in1 67 1.246St. 11.99€|Somat
+4015200033907|Lidl Henkel Somat Spülmaschinen-Tabs Excellence Premium 5in1 67 1.246St.|Somat
 4015481008755|Bio Geflügelfleischwurst||192|13|1|15|0.5|1|6|2.26|80|
 4015481188211|Bio Rindfleisch-Burger|Bio Balance|151|15|3.5|8.5|2.5|2|4|1.97||
 4015518726003|Wildschwein-Wiener|Harzer Spezialitäten|207|15|0.5|17||0.5|6.7|1.5|42|250
@@ -647,7 +647,7 @@
 4027900287603|Chili Bird eye|Fuchs
 4027900311667|Cumin ganz|Fuchs
 4027900609139|Rosa Beeren|Fuchs
-40279411|Edeka Gewürze Fuchs Beifuß gemahlenen 30g 3.79€ 1kg 126.33€|Fuchs
+40279411|Edeka Gewürze Fuchs Beifuß gemahlenen|Fuchs
 40279923|Safran|Fuchs
 4028336180339|HeidelbeerSeco|
 4028700072307|Bio Blütenhonig|Immenhof
@@ -849,7 +849,7 @@
 4061464055667|Pfirsiche|Sweet Valles|68|0.6|15.6|0.1||14.6|0|0.02||820
 4061464360563|Basilikum|
 4061464764019|Schnitt Kräuter||14.3|1.1|1|0.5|1.8|0.6|0.01|0.06||
-4061464862067|Aldi My Way Haferghurt Heidelbeere 400g 1.19€ 1kg 2.98€|Aldi MyWay
+4061464862067|Aldi My Way Haferghurt Heidelbeere|Aldi MyWay
 4061464912243|Porridge Hafermahlzeit - Klassisch|Golden Bridge|124|3.3|20.9|2.8|1.3|6.7|0.49|0.19|225|325
 4062139015283|IT Mango|Lipton|19|0.5|4.6|0.5|0|4.5|0.1|0.07||500
 4062300283763|Bircher muesli|Hipp|62|0.9|13|0.3|0|9.2|0|0.05||
@@ -1150,7 +1150,7 @@
 4306283161459|Heidelbeere konfi|CN
 4311501143667|Kalmata Oliven mit Stein, eingelegt|Edeka Herzstücke
 4311501595251|Einmalhandschuhe|G&G
-4311527573363|Edeka Herzstücke Salarico Salat vom Feld 1ST. 1.99€|
+4311527573363|Edeka Herzstücke Salarico Salat vom Feld 1ST.|
 4311532161395|Frische äpfel|
 4311532616307|Trauben|
 4311536094323|Backpapier|Priva
@@ -2006,9 +2006,9 @@
 84978547|Mozzarella|Italiamo|268|14.5|0.8|23||0.8|15|0.73||
 8585002438003|Klar Kjøttbuljong|Nestle norge
 8586003167091|Chardonnay|Château Topoľčianky
-8586008396403|Horčica plnotucna|
+8586008396403|Horčica plnotučná|
 8586015136627|Karé & Vajko|Grotto
-8586025850995|401159 kor. kapustnica|
+8586025850995|Korenie kapustnica|
 8588007098227|Sušené jablká|Tawi
 8588007275635|Creazin|GymBeam
 8590345411699|Hořčice|

@@ -586,7 +586,7 @@
 4014400927368|Merci petits|Storck|575|8.6|47.2|38.5||45.2|21.2|0.03|1000|1000
 4014400933000|Lachgummi|Nimm2
 4014472280200|Bionade Holunderblüte|Bionade|20|0.5|5|0.5||4.9|0.1|0.01|330|330
-4014807219592|Bier Nordisch Hell 0.5l 1,29€ Basispreis 2,58€ Liter Zzgl. 0,08 € Pfand|Störtebeker Brauspezialitäten
+4014807219592|Bier Nordisch Hell|Störtebeker Brauspezialitäten
 4014829927048|Bratwurst, grob||255|17.2|0.5|20.7|0|0.5|9.4|2.2|200|200
 4015087776904|Altenburger Grill Senf|Altenburger ORIGINAL
 4015100203400|Haarfarbe|
@@ -1972,9 +1972,9 @@
 8584002009480|Pudink s mangem a kurkumou|Dr. Oetker
 8585000208264|Choco Banana|Figaro
 8585002444424|Cubitos maggi|Nestlé
-8586000920200|399052 škorica mletá|
-8586009411464|233037 čaj višňa jahoda|
-8586009413000|233277 čaj chrípka|
+8586000920200|Škorica mletá|
+8586009411464|Čaj višňa jahoda|
+8586009413000|Čaj chrípka|
 8586017716872|Pepř černý mletý|Dle Gusta
 8586019851656|Ján 13° pivo vratná PET fľaša|Wywar
 8588006514568|Crema de alune|
@@ -1983,7 +1983,7 @@
 8590311104136|Jelly bean splash|Sweet'n fun
 8590421073544|Nuts|
 8593893774216|Rodinná Jojo|Orion
-8593894905992|Disko Sušenky s vanilkovou příchutí|Opavia
+8593894905992|Disko sušenky s vanilkovou příchutí|Opavia
 8594008886664|Křemešník|Lidl
 8594060004488|Testo F-200|
 8594060007816|Fish Oil|Amix

@@ -27,8 +27,8 @@ const pgItems=()=>memo('pgitems',()=>{const o=new Map(),t=Date.now(),I=index(),f
  const c={};for(const h of span(0,28))for(const i of h.items)c[i.ex]=(c[i.ex]||0)+1;
  for(const i in c)if(c[i]>=3&&!o.has(i))o.set(i,{it:{ex:i,lo:S.me.lo,hi:S.me.hi,rest:S.me.rest,sets:I.get(i).at(-1).sets.map(s=>({t:s.t}))},q:null});return o});
 /** Hodnoty posledních tréninků cviku a počet těch na konci bez zlepšení. Bez jakékoli zátěže (kliky bez zapsané váhy těla) rozhodují opakování. */
-const pgFlat=id=>{const x=X(id),h=sess(id),e=h.map(q=>{let m=0;for(const s of q.sets)m=Math.max(m,e1(x,s,undefined,1));return m}),v=e.some(a=>a)?e:h.map(q=>Math.max(...q.sets.map(s=>s.r||0))),w=h.map(q=>q.sets[0].w||0),tr=h.map(q=>sumBy(q.sets.slice(0,2),s=>s.r));
- let a=v.length-1;while(a>0&&w[a-1]==w.at(-1))a--;let j=a;for(let i=a;i<v.length;i++)if(tr[i]>tr[j])j=i;let k=0;for(let i=1;i<v.length;i++)if(v[i]>v[k])k=i;
+const pgFlat=id=>{const x=X(id),h=sess(id),e=h.map(q=>{let m=0;for(const s of q.sets)m=Math.max(m,e1(x,s,undefined,1));return m}),v=e.some(a=>a)?e:h.map(q=>Math.max(...q.sets.map(s=>s.r||0))),w=h.map(q=>q.sets[0].w||0);
+ let a=v.length-1;while(a>0&&w[a-1]==w.at(-1))a--;let j=a;for(let i=a;i<v.length;i++)if(bett(x,h[j],h[i]))j=i;let k=0;for(let i=1;i<v.length;i++)if(v[i]>v[k])k=i;
  const A=v.length-1-j,B=v.length-1-k,pat=S.me.years<1?3:S.me.years<3?4:5;return{v,n:A>=pat?A:Math.max(A,B)}};
 /** Kotouče na jedné straně osy. */
 const pgPlates=(w,b=20)=>{let s=(w-b)/2;const o=[];for(const p of[25,20,15,10,5,2.5,1.25])while(s>=p-1e-6){o.push(p);s-=p}return o};
@@ -136,7 +136,7 @@ const pgEnergy=()=>memo('pgenergy',()=>{const B=bal(),x=expend(),wt=pgWt(),W=wt?
 /** Síla: {k, m prostřední změna v %, L [{x, tr %, k, n série za 8 týdnů}] nejvýš šest nejcvičenějších cviků, up, flat, down počty, off dní od tréninku, need}. */
 const pgPower=()=>memo('pgpower',()=>{const H=span(0,56),c={};for(const h of H)for(const i of h.items)c[i.ex]=(c[i.ex]||0)+i.sets.filter(work).length;
  const all=Object.keys(c).map(i=>({x:X(i),n:c[i]})).filter(q=>q.x.name!=DEL.name&&reps(q.x)).sort((a,b)=>b.n-a.n),L=all.map(q=>({...q,tr:pgTrend(q.x)})).filter(q=>q.tr!=null).slice(0,6).map(q=>({...q,k:pgSt(q.tr)})),off=S.hist.length?pgSpan(S.hist.at(-1).ts,Date.now()):null,ok=L.length>1,m=ok?pgMed(L.map(q=>q.tr)):null,n=k=>L.filter(q=>q.k==k).length,need=[];
- if(!ok){const t0=all.length?Math.min(...all.map(q=>sessAll(q.x.id)[0].ts)):0,left=t0?21-Math.floor((Date.now()-t0)/DAY):21;need.push(off==null?'log your workouts':off>=14?'log a workout':left>0?`repeat the same lifts for ${pl(left,'more day')}`:'repeat at least two lifts from three weeks ago')}
+ if(!ok){const t0=all.length?Math.min(...all.map(q=>sessAll(q.x.id)[0].ts)):0,left=t0?21-dayDiff(key(t0),tk()):21;need.push(off==null?'log your workouts':off>=14?'log a workout':left>0?`repeat the same lifts for ${pl(left,'more day')}`:'repeat at least two lifts from three weeks ago')}
  return{k:pgSt(m),m,L,up:n('up'),flat:n('flat'),down:n('down'),off,need}});
 /** Regenerace a objem: sety za poslední 2 týdny proti 2 až 6 týdnům předtím. {now, was|null sérií týdně, M [[skupina, teď, dřív]], pr g/kg|null, sleep|null, rir|null, nr sérií s RIR, bad [[druh, text]]}. */
 const pgRest=()=>memo('pgrest',()=>{const age=S.hist.length?(Date.now()-S.hist[0].ts)/DAY:0,a=clamp(age/7,1,2),b=clamp(age/7-2,0,4),H=span(0,14),O=span(14,42),A=pgCnt(H),C=pgCnt(O),now=sumBy(H,hsets)/a,was=b>=1&&O.length?sumBy(O,hsets)/b:null,e=pgEff(H),B=bal(),off=pgPower().off,

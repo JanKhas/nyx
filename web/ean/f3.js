@@ -1419,7 +1419,7 @@
 5900888013299|Herbata zielona|Milton
 5900962043891|Nowe pierogi z serem twarogowym i mango|Konspol|191|8.5|34|2|1.5|9.5|1.1|0.2||
 5901002009587|Harira warzywa po marokańsku|So Food|59|2.5|8.6|1|2.4|3.1|0.1|1||400
-5901086074099|233319 teekanne live pink|
+5901086074099|Teekanne live pink|
 5901113401331|Fix śmietankowo-ziołowy|Culineo
 5901113401843|Makaron w sosie serowym|Kuksu|95|5|15|1.6|1.2|2.1|0.9|0.51|315|315
 5901135000307|Przyprawa do pieczeni i mięs duszonych|Prymat|236|11|16|11||5.7|1|36.9|1|20
@@ -1460,7 +1460,7 @@
 5904170060787|Skrzydełka|
 5904215177203|Kefir 1.5%|Pewni Dobrego|45|3.4|4.6|1.5||4.6|1||250|
 5904257043443|Batonik kakao|Helpa|346|7.8|58|8.5|2.7|55|1.7|0.06||20
-5904277113331|368027 káva golf|
+5904277113331|Káva golf|
 5904347170547|Whey Protein Isolate - Strawberry Flavour|Ultraiso|383.4|91.2|1.4|1.4||1.2|0.6|0.4||
 5904387510259|Waffel Tulips|
 5904405411827|Tortilla|
@@ -1923,12 +1923,12 @@
 8531074671091|Protein nacho cheese chips|Quest|468.8|56.2|15.6|18.8|3.1|3.1|4.7|2.58|32|
 85374195|Activia Mix&Go|Activia|110|5.9|15.7|2.6||10.6|1|0.11||
 8585002500083|Slatka pavlaka|Fine i deli
-8586000923379|399051 škorica cene|
-8586009418227|233009 Aromatizovaný ovocný čaj s príchuťou mango a pomaranč|Popradský
+8586000923379|Škorica cene|
+8586009418227|Aromatizovaný ovocný čaj s príchuťou mango a pomaranč|Popradský
 8588006021875|Stego brusnica|
 8590132010227|Gyrosgewürz|Kotany
 8594000784883|Sýr čerstvý termizovaný|Ranko
-8594004491763|081036 ryža paranoid|
+8594004491763|Ryža paranoid|
 8594010421235|Chlebíčkový labužník|FRESH crocodile SANDWICHES
 8594014869491|100% whey protein|Nutrend
 8594031176947|Eidam 30%|Globus

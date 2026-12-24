@@ -2034,10 +2034,10 @@
 8580985682313|Libido Support|CN Supplements
 8585002445193|Supe zogu|Maggi
 8585047304585|Kandierter Ingwer|Metro
-8586011415177|406028 majorán CBA|
+8586011415177|Majorán CBA|
 8586014357641|Instantní nudlová polévka slepičí příchuť|Vistka style
 8586025707657|Blaumohn|K-Classic
-8588000993161|361034 Mäta pieporná|Popradský
+8588000993161|Mäta pieporná|Popradský
 8588001426057|Vajicka|
 8588010097033|Soft creamy protein|
 8589155872905|Magerer Quark|AH frei von Laktose
@@ -2045,7 +2045,7 @@
 8590421053065|Baby Diaper Nature's promise, Maxi|
 8590421075593|Pitted soft dates|Lidl
 8591119001993|Appel Perzik Mango 12+ Maanden|Olvarit
-8591426000009|Prava klobasa jahnacia sunka|
+8591426000009|Prava klobása jahnacia šunka|
 8593893775497|Aero|
 8594003352201|Bernard 10|
 8594007126921|Popcorn slaný|Clever
@@ -2059,7 +2059,7 @@
 8594164761225|Intelligente Knete, Neue Farben|
 8594403154825|Pivo tmavé Sklo|Budvar
 8595019540873|Oregáno|Fine Life
-8595072631945|827010 kyselina citrónová|
+8595072631945|Kyselina citrónová|
 8595139794569|Uzené maso se špenátem a bramborovými knedlíky|Hamé
 8595231214729|Street water|Semtex
 8595587120521|30530 – Inposan Comfort, Towel roll Midi bez dutinky 30530 - Inposan ručník v|

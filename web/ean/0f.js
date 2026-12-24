@@ -1511,7 +1511,7 @@
 5904730501903|Mieszanka chlebowa z zakwasem Chleb Żytni razowy|Naturalnie zdrowe
 5904863001103|Salatka Wielowarzywna|Fructos
 5904905630223|Browar za miastem pełen relaks|
-5905331025935|10029 pinta viva la wita|
+5905331025935|Pinta viva la wita|
 5905386401807|Sushi Box Ayame|Sushi 4 You|137|4.6|23|2.7||5|0.3|1.67||
 5905784352015|Nektar multiwitaminowy|Carrefour Classic|43|0|10|0|0|10|0|0|200|1000
 5906476113679|Torebka z czekolady mlecznej|Dulcis arte
@@ -1934,7 +1934,7 @@
 8480000823311|Burger|Hacendado|264|9.1|46|4.2|3.3|4.7|0.6|1|55|220
 8585000705039|Olej raciol plus|Palma
 8585002426383|Francúzska-carpathia|
-8586004532751|233214 čaj ovocný CBA|
+8586004532751|Čaj ovocný CBA|
 8586012820239|Pistácie pražené solené|Dr. Ensa
 8586015911439|Mana|
 8586017331983|Grana natura pistachio filling|
@@ -1944,13 +1944,13 @@
 8593837254415|Heisser Apfel|
 8593893787407|Orion figurky|Orion
 8594001176335|Bio BiFi Drink|Hollandia
-8594009064719|Tuňak kousky ve slunečnicovem nalevu|
+8594009064719|Tuňák kousky ve slunečnicovem nálevu|
 8594014454031|Trojhránky s příchutí vaječného likéru|Kubištovy trojhránky
 8594033405199|Smetana zakysaná 16%|Ekomilk
 8594042911759|Kroužky s příchutí cibule|Golden Snack
 8594181011983|Protein Shake Strawberry & Banana flavour|Keto Diet
 8595058898447|Okurky|Machland
-8595072606479|474062 palacinky|Dr. Oetker
+8595072606479|Palačinky|Dr. Oetker
 8595241528847|Olivy krájené|Giana
 8600101752079|Meggle Milk|Meggle
 8600947010319|Paprika rot scharf|Aleva

@@ -20,7 +20,7 @@
 0028400421775|Classic Party Size! Potato Chips|Lay's|571|7.1|53.6|35.7|3.6|3.6|5.4|1.52|28|
 0030100928911|Original Club crackers|Kellogg's|500|7.1|64.3|21.4|0|7.1|0|2.23||
 0031000672911|Meatball Rigatoni|Bertolli|158|7.7|18.2|6.2|0.96|1.9|2.4|0.75|209|
-0032644101263|Hartkorn Gewürze Koriander ganz???g 2.99€ 1kg???€|EDEKA HARTKORN Gewürze
+0032644101263|Hartkorn Gewürze Koriander ganz???g|EDEKA HARTKORN Gewürze
 0033544950159|Corona 24pack|Corona
 0033984007567|Acidophilus|Solgar
 0033984041615|>Curcuma - 60 G?lules|Solgar|1|0.2|0.1|0.1||0.1|0.1|0||
@@ -491,7 +491,7 @@
 4007286006159|Rum Kluntje|Wolff
 4007443600015|Suppen|LIE|37|0.01|7|1||||||400
 4007592013711|Kandissticks|Golden Rocks
-4007680105359|Famila Soßen Jürgen Langbein Feine Küche Gemüse-Fond 500 ml 1.99€ 1l 3.98€|Feine Küche Jürgen Langbein|5|0.5|0.8|0||0.7|0|1||500
+4007680105359|Famila Soßen Jürgen Langbein Feine Küche Gemüse-Fond|Feine Küche Jürgen Langbein|5|0.5|0.8|0||0.7|0|1||500
 4008074102671|Ananas saft|Wolfa|51|0.01|11.5|0.1|0.4|0.2|0.02|||1000
 4008077748111|Vanille|Monin|332|0|82.9|0|0|82.9|0|0||
 4008088520591|Sesamsaat geschält|Kluth|652|24|2.8|59|7.3|0.9|9|0.02||250
@@ -821,7 +821,7 @@
 4061459749007|Tiroler Käse|
 4061459774863|Waschmittel Blätter|Tandil
 4061461201807|Linzer Augen|Monare|442.4|6.7|60.6|18.8||20.6|7.3|0.73|16.5|
-4061461317263|Ingwer gemahlen BIO Gewürz Ingwer1.95€ 50 g 3.90€/100g Gtin 4061461317263|Aldi Bio Gewürze
+4061461317263|Ingwer gemahlen BIO Gewürz Ingwer|Aldi Bio Gewürze
 4061461424015|Leberwurst fein|Gut drei Eichen|371|13|1|35||1|14|2.2||250
 4061461447823|Vegane Bällchen|Just Veg!|251|11|6.2|18||2.5|1.5|1.9||300
 4061461544591|Maiskolben sweet Chili|BBQ|80|3.1|13|1.2|2.5|6.2|0.1|0.01|200|600
@@ -1509,7 +1509,7 @@
 5909997066639|Fiprex spray|
 5941132002959|Zahar vanilat bouron|Dr. Oetker
 5941238014863|Mărgele branza|Hochland|92|11|2|4.4||1.9|3.2|0|180|180
-5941348027791|16277 Carloi Cremvursti Pui|Caroli|287|15|0.5|25||0.2|9.1|1.62||280
+5941348027791|Carloi Cremvursti Pui|Caroli|287|15|0.5|25||0.2|9.1|1.62||280
 5941445676175|Cașcaval chips|Chio|529|7.1|47|34||3.3|3.3|1||
 5941445677455|Pui Picant Spicy Chicken|Chio|520|5.5|50|31|5.2|3.1|2.7|1.5|120|120
 5941864008847|Șuncă din piept de pui|Kaufland|108|21.5|1|2||0.5|0.8|1.97||
@@ -1943,11 +1943,11 @@
 8586011411599|Korenie nové celé|Coop
 8586015366031|Jablká Golden Delicious 60+ čerstvé taška|
 8586025702799|Pflaumen|Dr. Ensa
-8588000033935|000778 Poleva biela|
+8588000033935|Poleva biela|
 8588009032847|Yellow Curry|Zalej & Zjedz
 8590421069967|Budapešťská pomazánka|Česká Chuť
 8593837270415|Gyros|Vitana
-8594001193615|Hagymakarikák Cibulové Kroužky|Bersi Snack
+8594001193615|Hagymakarikák cibulové kroužky|Bersi Snack
 8594004478863|Šumavský smetanový|Tany
 8594052734607|Čučoriedky lesné|Holoubek a pravnuci
 8594073537423|Duck Chips|Magnum

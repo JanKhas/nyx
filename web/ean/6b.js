@@ -1582,7 +1582,7 @@
 6294003574123|Mini moments|KitKat
 6422273000299|Brânză dietetică de vacă|Lacteea|66|12|4.1|0.2||4.1|0.1|0.13||250
 64624747|3D bugles|Lay's
-6924743919211|17000195 Lays American Classic Flavour|Lay's|546.5|5.7|52.7|35||1.3|5.7|1.38||
+6924743919211|Lays American Classic Flavour|Lay's|546.5|5.7|52.7|35||1.3|5.7|1.38||
 6936158283115|Tofu Steak|Wulama
 6939216508267|Prickly Ash||345|12.3|37.7|10.4|25.9|2.1|4.8|0.05||30
 6942762700139|Unagi Sauce||193|3.9|43.7|0||37.1|0|6||
@@ -1723,7 +1723,7 @@
 7891000076651|Nescafé|Nestlé
 7891000099179|Crunch|Nestlé|389|6.8|74.7|7||31|2.9|0.48||
 7891000249963|Caldo legumes|Maggi|17.3|0|1.6|0||||||57
-7891000529003|Caldo carne (|Maggi
+7891000529003|Caldo carne|Maggi
 7891150083691|Tempero Pó Limão E Orégano Knorr Meu Assado Pacote|Knorr|200|0|40|0|||||5|25
 7892840825195|Clássica batata|Lay's
 78936171|Iogurte Grego Tradicional Nestlé Pote|Nestlé|121.1|5.1|14.4|4.8|0|14.4|2.7|0.11|90|90
@@ -1922,7 +1922,7 @@
 8480000645227|Sorbetes lima limón|Hacendado|93|0|23|0||21|0|0.05|112|660
 8580791221867|Red wine sauce|Jean Baton
 85827691|Water|Rajec
-8584002003563|447052dr-oetker|Dr. Oetker
+8584002003563|Dr-oetker|Dr. Oetker
 8586017710443|Korenie 4 farieb|Mäspoma
 8588008280171|Brown&CO.syrups|
 8588587183979|Sushi box Sapporo|
@@ -2015,7 +2015,7 @@
 8722700006251|White Tea With Refined Floral Notes|Lipton|4|0.5|0.5|0||0.5|0|0||
 8722700140139|Herbal infusion Cidreira|Lipton|4|0.5|0.5|0||0.5|0|0||
 8722700264811|Bte 25ST The Earl Grey Rfa|Lipton|2|0.5|0.5|0||0.5|0|||45
-8722700485483|Green Ice Tea (|Lipton|15|0.5|3.6|0.5||3.5|0.1|0.01|250|1500
+8722700485483|Green Ice Tea|Lipton|15|0.5|3.6|0.5||3.5|0.1|0.01|250|1500
 8722700892779|Bouillon de légumes déshydratés|Knorr|1|0.5|0.5|0.5||0.5|0.1|0.68||
 8805957017451|Jajang Noodles|All Groo|143|3.9|32.2|0.43|2.2|0|0.13|0.52|230|
 8809125068139|Aloe Vera|

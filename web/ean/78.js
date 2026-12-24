@@ -215,7 +215,7 @@
 29043064|Champions ganze Köpfe|King's Crown
 29065592|Raclette Käse|Franz|360|25.5|1|28||1|18|1.5||
 29066872|Orange Squash -No Added Sugar|Delikato|2|0.1|0.2|0.1||0.2|0.1|0.03||500
-29068920|Blatt Clementinen 2.29€|Aldi Obst
+29068920|Blatt Clementinen|Aldi Obst
 29073016|Hirschkeulenbraten|
 29445240|Egg Mayonnaise|Marks & Spencers|241|8.9|19.7|13.6|2.2|1.6|4.2|1|250|
 3011360085368|Mise en place Estragon|Knorr|419|6|6|42||6|6.6|||340
@@ -1707,7 +1707,7 @@
 7707203352440|French Fries Horneables Delgadas|McCain|159|2.4|26.2|5|3.5|0.25|2.6|0.17|80|1500
 7750458770040|Chocolate Bitter Con Aguaymanto 99%|Perla Montalvo|537.1|11.4|34.3|45.7|11.4|0|34.3|0.09|8.8|
 77716088|Sabor Original|Coca-Cola
-7771609002872|del Valle Citrus|del Valle|20|0|4.9|0||4.6||0.07|200|3000
+7771609002872|Del Valle Citrus|del Valle|20|0|4.9|0||4.6||0.07|200|3000
 7773867853944|Biscino dark chocolate|Lidl|510|7|54|27||31|17|0||
 7791813888376|Pepsi lata|Pepsi
 7797394001272|Mix de frutas|Tic Tac
@@ -1952,10 +1952,10 @@
 8480012047736|Lait de soja|Eliges|33|3.2|1.1|1.7|0.49|0.5|0.3|0.1|250|1000
 8562155694456|Le vele|Verdicchio
 8585002519672|Jogurt rajo jablko|
-8586000923768|401192 kor 4 farieb|
+8586000923768|Korenie 4 farieb|
 8586019960440|Otello káva zrnková|Zlate Zrnko
 8586025707640|Blaumohn|K-Classic
-8588000013944|377079 snack zivanka CBA|
+8588000013944|Snack zivanka CBA|
 8588001426040|Vajicka nove|
 8588006751864|Hydrolyzovaný kolagén pomaranč|GymBeam
 8588008348024|Ovčí jogurt 100% biely|Gemerské Ovečky

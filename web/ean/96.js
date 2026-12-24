@@ -283,7 +283,7 @@
 3175681045910|Sport drink neutral|Isostar|30|0|7.6|0|0|5.2|0|0.1||
 3178530415254|Sablés à l'abricot et aux amandes|Bonne Maman
 3217690063254|Sirop fraise cassis 60 C|Oasis|316|0|79|0|0|79|0|0||600
-3220035610006|Confisuc "spécial Confitures|Saint louis|396|0|99|0|0|99|0|0||1000
+3220035610006|Confisuc spécial Confitures|Saint louis|396|0|99|0|0|99|0|0||1000
 3228881006998|Indian spice|Lipton
 3228881007766|Golden Vanilla|Lipton
 3228881035158|Tchaé thé vert jasmin|Lipton|1|0.1|0.2|0||0|0|||
@@ -847,7 +847,7 @@
 4066447476118|Kastanien Dinkelkekse|dmBio
 4066447601046|Flavour Powder Stratiate|Sportness
 4066447730326|Grain, Franconian Green Spelt|dmBio|359|11|66|3.3|10|1.8|1.1|0.01||400
-4066447749526|Dontodent Gebissreiniger Tabs intensiv 30 St Medizinprodukt 0.95 € 128St 3.25€|dm
+4066447749526|Dontodent Gebissreiniger Tabs intensiv 30 St Medizinprodukt|dm
 4067700027030|Jâgermeister|Jägermeister
 4067796054422|Kokos geraspelt|dm
 4067796082838|Ultra Sensitive Panthenol Handcreme|Balea Med
@@ -858,7 +858,7 @@
 4068261107094|Wellness Flakes Natural|Golden Bridge|385|8.3|82|1.6|5.2|15|0.3|0.85||
 4068262049942|Crème fraîche épaisse bio 30% matière grasse|Aldi Bio|291|2.4|2.8|30|0.5|2.8|20|||
 4068449071766|Body milk|Bioterm
-4068706008214|Ingwer 0.39€ 0.49€ z. B. 100 g 1kg = 3.90€ 4068706008214|Aldi Nord Gemüse Bio
+4068706008214|Ingwer|Aldi Nord Gemüse Bio
 4068706029974|Baumkuchen Spitzen mit Zartbitterschokolade und Eierlikör|Wintertraum|501|6.1|50.9|27.1|3.2|38.4|16.1|0.23||150
 4068706187926|Type cappuccino|Barissimo|36|0.5|6.8|0.7|0.5|6.4|0.6|0.14||250
 4068706512278|Peanut Oil|Asia Garden|819|0|0|91|0|0|14|0|10|
@@ -1969,11 +1969,11 @@
 8445291886230|Hot chili Ramen Noodles|Maggi
 8563666343062|Protein cream|Foodspring|517|21|33|37||7.4|7.1||10|
 8585000721046|Sonnenblumenöl|Palma
-8586009414038|361071 čaj rumancek|
+8586009414038|Čaj rumancek|
 8588001926038|Skvarena Bravcova Mast|Jav
 8590421625750|Čerstvá vejce|Balticovo
 8592784901526|Želé bonbóny s náplní|Enjoy
-8593837270422|401404 Grilované kuře|Vitana
+8593837270422|Grilované kuře|Vitana
 8594001216918|Vitalis 5 žitarica Klasik badem, banane, grožđice|Dr. Oetker
 8594024925590|Rum|the Pearl of Mauritius
 8594033402518|Zakysaná smetana 14%|Clever
@@ -1984,7 +1984,7 @@
 8594161740438|Francouzské houstičky|L'Chefs Pastry
 8594182670486|Orechove Musli|Janovec
 8595002101142|Activia musli|Danone
-8595139738006|Palivy krem|CBA
+8595139738006|Pálivý krem|CBA
 8595139789718|Különleges marhavagdalt|
 8595564502678|Dobrá kaše ovesná s malinami|Bona Vita
 8595566426774|Inositol Combo|Dr. Max
@@ -2045,7 +2045,7 @@
 8712423027350|Tabasco Sauce Epicée Rouge 60ml Lot de 4|McIlhenny
 8712566143894|Chicken Supreme|Knorr|406|13|61|12|2.4|12|6.7|0.86||40
 8712800000662|Fromage frais entier|Campina|129|7.8|2.9|8.8||2.9|5.8|0.1||
-8713800119958|Gummi Stäbchen super sauer Premium Stehbeutel 200g 0.99€ 1kg 4.95€|Red Band|366|1.6|91|0||52|0|0.49||200
+8713800119958|Gummi Stäbchen super sauer Premium Stehbeutel|Red Band|366|1.6|91|0||52|0|0.49||200
 8713800123542|Lakritz|Red Band
 8714100720790|Gebratene Nudeln|Knorr
 8714100744086|Mouliné de legumes vapeur a la fleur de sel|Knorr|33|0.7|4.1|1.4|0.7|1.1|0.9|0.66||

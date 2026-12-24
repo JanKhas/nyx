@@ -532,7 +532,7 @@
 4011752575476|Putenschnitzel|
 4011752576244|Hähnchen Flügel|
 4011752577012|Hähnchenbrustteilstick|
-4011800806132|Aufstriche Schwartau Extra Kufenflitzer Kirsche mit Marzipan 340g 2,69€ 7,91€/kg|Schwartau|234|1|52.4|1.7|1.3|51.8|0.2|0.04||340
+4011800806132|Aufstriche Schwartau Extra Kufenflitzer Kirsche mit Marzipan|Schwartau|234|1|52.4|1.7|1.3|51.8|0.2|0.04||340
 4011900538100|Jules Mumm Rosé Sekt dry|Mumm
 4012200412404|Brotzeit Gurken|Kühne
 4012200463604|Apfel-Rotkohl|Kühne|75|0.8|16|0.1|2.5|15|0.1|1.2||400
@@ -637,7 +637,7 @@
 4026594050036|Toni's Feuer-Sauce||407|0.9|8.6|39.9|3.2|8.6|2.8|2.2||
 4026703010548|Zitronenmarmelade|Bon Sicilia
 4027012150260|Fusilli|Nadia
-4027172495348|SunGold Kiwi Green Klass1. Neuseeland 1St. 0.39€|Netto OBST Zespri
+4027172495348|SunGold Kiwi Green Klass1. Neuseeland 1St.|Netto OBST Zespri
 4028557066740|Pomme de France|Goldstein|80.5|1.8|16.7|0.34|1.8|0.86||0.05||2500
 4028712300276|Frühlingsblüten Honig|Bienenwirtschaft Meissen
 4028855010292|Gorgonzola pikant|La Campagna
@@ -942,7 +942,7 @@
 4250519694580|Cinnamon Cereal Extra Creamy Designer Protein|ESN|378|77|9.4|3.5||3.9|1|1.1|30|
 4250531706612|Frische Bio-Heumilch|Naturkäserei TegernseerLand|68|3.3|4.6|4||4.6|2.4|0.08||1000
 4250616686068|Knabe Mich Null Zucker Kola & Orange|Drinks & More|2|0|0|0||0||0|330|330
-4250632903668|Kulturheidelbeeren 300g 2,00€ 1kg 6,67€|Netto Kaufland|57.7|0.87|10.6|0.33|2.4|10||0||300
+4250632903668|Kulturheidelbeeren|Netto Kaufland|57.7|0.87|10.6|0.33|2.4|10||0||300
 4250635316212|Landwürstchen|Gut Kampen
 4250752201972|Sport ISO Aktiv|Abteil
 4250840803316|Gold's Gym Nutrition Protein Drink|Gold's Gym Nutrition|63|10|4.8|0.4||4|0.2|0.18|500|
@@ -1707,7 +1707,7 @@
 7622201491956|Tender dark amandel|Milka|544|8.5|47|34|5.8|45|18||14|
 7622201764340|Galletas Oreo Original|Oreo
 7622201808884|Anillos|Terrabusi|453.3|6.7|73.3|14.7|1.7|32.3|6.3|0.43|30|170
-7622202202612|131637 Bake Rolls Garlic|Tuc|443|12|62|15|2.9|3.6|1.6|1.48|30|
+7622202202612|Bake Rolls Garlic|Tuc|443|12|62|15|2.9|3.6|1.6|1.48|30|
 7622202280948|Mischung von Alpenmilch Schokolade|Milka|536|6|59|30|1.9|57|18|0.26||
 7622202325236|Milka with love|
 7622210609908|Triple choco|Milka|520|6.1|53|30|2.7|53|18|0.37||
@@ -1954,11 +1954,11 @@
 8594059737588|Stopkašel' medical pastilky|
 8594073176820|ISO drinx orange flavour|Nutrend
 8594185200116|Špaldová celozrnná hladká mouka|
-8595072636148|413064 Gelfix super plus 4:1|Dr. Oetker
+8595072636148|Gelfix super plus 4:1|Dr. Oetker
 8595602559220|Brit acti8|
 8595603575540|Aloe vera 99,5% gel drink s vitaminem C|
 8595643820020|Wok Noodles|
-8595674911988|Ovsánek drink Mango Ananas|Semix
+8595674911988|Ovsánek drink Mango ananas|Semix
 8595685206516|Mixitka Banana & Coconut|
 8606017630708|Sos|
 8606109274100|Gefriergetrocknete Früchtemix|Handful

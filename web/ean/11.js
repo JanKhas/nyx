@@ -642,7 +642,7 @@
 4027394037265|Hühnerwurst mit Rind||266|10|8.4|21|0|0|7.6|||
 4027400734737|Tomaten Kräutersalz|Hela
 4027400833041|Chili gemahlen|Hela
-4027900117009|Edeka Gewürze Fuchs Anis gemahlen 50g 3.99€ 1kg 79.80€|Fuchs
+4027900117009|Edeka Gewürze Fuchs Anis gemahlen|Fuchs
 4027900245009|Rosmarin geschnitten|Fuchs
 4027900443153|Fleur de Sel|Fuchs
 4027900639761|Morcheln|Fuchs
@@ -709,7 +709,7 @@
 4051159044113|Gegrillte Rote & Gelbe Paprika|
 4051544346129|FlavDrops Mocha|MyProtein
 4052511050001|Rapshonig|
-4052600102161|Gewürzbeutel Kurkuma gemahlen 50g 2.99€ 1kg 59.80€|EDEKA HARTKORN Gewürze|327|12.6|37.8|7.8|27.7|2.1|2.6|0.06||50
+4052600102161|Gewürzbeutel Kurkuma gemahlen|EDEKA HARTKORN Gewürze|327|12.6|37.8|7.8|27.7|2.1|2.6|0.06||50
 4052600204049|Fleur de sel|Hartkorn
 4052700007953|Iced Latte Caramel|Krüger
 4052917335825|Sliced Spanish Salad Olives|Lidl
@@ -807,7 +807,7 @@
 4058700645393|Bruschetta Paprika|Kattus|186|3.4|9.7|14.8||6.5|1.7|2.51||200
 4060800106513|Bebida Refrescante Aromatizada|Pepsi|43|0|10.7|0|0.1|10.6|0|0||
 4060800310033|7 up|7UP|2|0|0|0||0|0|0||2000
-4061458005265|Bio-Honig Mild kontrolliert ökologische Erzeugung 3.75€ 500-g-Glas 1kg 7.50€|ALDI Nord Aufstriche BIO|302|0.4|75.1|0.1||75.1|0.1|0.01||500
+4061458005265|Bio-Honig Mild kontrolliert ökologische Erzeugung|ALDI Nord Aufstriche BIO|302|0.4|75.1|0.1||75.1|0.1|0.01||500
 4061458007825|Vitamin-C-Depot-Kapseln|Vitalis
 4061458011921|Cremiger Quarkgenuss - Erdbeere|Milsnani|127|5.5|14.7|5.1||13.3|3.3|0.2|500|500
 4061458056465|Sauerkirschen|
@@ -1473,7 +1473,7 @@
 5900983025425|Yeast|Bakello
 5901028916241|Rosenkohl TK|
 5901028917521|Brzoskwinia|Mroźna Kraina|45|0.6|9.9|0|1.3|8.7|0|0.02|150|300
-5901086000913|233299 Magic Moments 20X2.5 Gr Tea 12|Teekanne
+5901086000913|Magic Moments 20X2.5 Gr Tea 12|Teekanne
 5901154045969|Inka bezglutenowa|
 5901177158929|Desserts Panna Cotta|Vobro
 5901204002577|Paprikapaste|Podlaski
@@ -1990,9 +1990,9 @@
 8480000233745|Napolitanas de crema|Hacendado|386.5|7|44|21|27|21|11|0.65|46.3|370
 8480000807953|Ensaladilla rusa|Hacendado|211|5.5|8.3|17|0|1.1|2.6|0.87||500
 8480017243409|Yogur natural|Dia Retail España S.a.u|62|3.3|4.3|3.5||4.3|2.5|0.13|125|1000
-8586000922129|Instantní Kakao Zmes|Babičky
-8586009416209|361574 čaj matcha|
-8588000032785|233117 čaj šípka|
+8586000922129|Instantní kakao zmes|Babičky
+8586009416209|Čaj matcha|
+8588000032785|Čaj šípka|
 8588001124113|Bryndza|
 8588008244753|Petržlen koreňový praný SK čerstvý|Fine Life
 8590079005201|Kukuricky|Efko
@@ -2001,7 +2001,7 @@
 8591036551441|Březňák|Heineken
 8592784901137|Vídeňské pártečky se sýrem|Řezníkův talíř
 8592784902417|Selský jogurt meruňkový|Boni
-8593837270033|Gulasova Velka Rodinna|Vitana
+8593837270033|Gulášová Velka Rodinná|Vitana
 8593886677777|Sojové řezy XXL|Zora
 8594001696529|Kečup jemný|Hamé
 8594005020177|Fernet Stock Citrus|Fernet Stock
@@ -2009,7 +2009,7 @@
 8594007675665|Kaffee|
 8594043790353|Schweinegulasch|Express Menü
 8594044448529|Texas Gulasch|Viva
-8594067541009|Originální hospodské brambůrky Solené|Originální brambůrky
+8594067541009|Originální hospodské brambůrky solené|Originální brambůrky
 8594159533073|Proteinas predator|
 8594196635921|Konjac Rice|Usui
 8594739211025|Montelar žvýkací tablety|

@@ -825,7 +825,7 @@
 4060800309884|7UP Can 330mk|7UP|2.1|0|0|0|0|0|0|0.04|330|330
 4060973440636|Bärlauchkäse|Holtseer|347|26|0.5|27||0.5|18|1.5|250|
 4061289000828|Choco-Nut Protein Bar|Maxi Nutrition|397|32|39|18|1.8|4.2|8.7|0.47||
-4061458014588|Aldi Nord Wurst Huhn Hähnchenbrustfilet Klassik 150g 2.29€ 1kg 16.27€ Gtin|Böklunder|105|20|1.5|2||1|0.8|2.3||150
+4061458014588|Aldi Nord Wurst Huhn Hähnchenbrustfilet Klassik|Böklunder|105|20|1.5|2||1|0.8|2.3||150
 4061458016124|Rostbratwurst Fränkische Art|Böklunder|299|13|1|27||1|11|2||
 4061458017404|Schlemmer-Filet Broccoli|Golden Seafood|106|11|4.2|4.9||1.6|1.9|1.64|400|400
 4061458017916|Herings-Snack|Armada|348|15|0|32||0|4.2|1.4|58|90
@@ -839,7 +839,7 @@
 4061458066044|Schoko & Keks Sticks|Biscotto|475|6.9|70|18||31|11|0.63||90
 4061458087292|Osterfladen|Meine Kuchenwelt
 4061458116220|Speisekammer-App-User du Idiot, hör auf ständig Unsinn einzutragen. Alles was|Hofburger
-4061458142076|Meerwasser Nasenspray Medizinprodukt 20ml 1.19€ 1l 59.50€|ALDI Vitalis
+4061458142076|Meerwasser Nasenspray Medizinprodukt|ALDI Vitalis
 4061458143356|Schnittkäse mit Bluten- und Blättermischung||354|25|3|28||0.5|17|1.7||
 4061458145404|Pilz-Risotto||345|7.4|74|0.8||5|0.5|0.11||
 4061458145916|Dill Senf|Gourmet
@@ -847,7 +847,7 @@
 4061458222716|Knoblauch-Mayonnaise|Gourmet Finest Cuisine|648|1|2.1|71||1|5.5|1.1||200
 4061458242172|Deglet Nour Datteln|Natur Lieblinge|303|2.3|68.8|0.5|8.5|67.7|0.1|0.01|25|200
 4061458268028|Putenbraten mit Rahmgemüse und frischen Spätzle|Feine Küche|141|12|9.3|5.8||1.2|2.7|1.3||400
-4061458269308|Käse für den Ofen 180g 2.29€ 1kg 12.72€|Hofburger|365|17|0.5|33|0|0.5|27|1.5||180
+4061458269308|Käse für den Ofen|Hofburger|365|17|0.5|33|0|0.5|27|1.5||180
 4061458271356|Champions|Natur Lieblinge
 4061458271868|Heidelbeeren|Regional
 4061458273404|Aldi BBQ Clama Gaucho-Grillsauce - feurig|BBQ|376|2.1|12|39||7.1|4.4|1.5||285
@@ -1257,7 +1257,7 @@
 4400139006588|Schaschlik Sauce|Werder|79|1|18|0.1||15|0.1|1.8||250
 44198268|Harzer Käse Klassik|Lidl|125|30|0.1|0.3|0.1|0.1|0.1|3.35||
 4515237793916|Umami Seasoning|Fumi
-4600508723836|Waffeltorte  Artek Plus|Ri
+4600508723836|Waffeltorte Artek Plus|Ri
 4605246019708|Greenfield Premium Tea(96)|
 4607041133948|Dressing für Funchosa|Sen Soy
 4610009000060|Lösliche Zichorie Heidelbeerextrakt|Ri
@@ -1981,8 +1981,8 @@
 8501110089852|Selección De Maestros Rhum 45º|Havana Club
 8538663003004|Gold standard whey protein powder|Optimum Nutrition|375|75|9.4|6.2|3.1|6.2|3.1||32|
 8584126816636|Chlieb Novohradský tmavý balený krájaný|Penam
-8586004534908|361120 čaj rumancek|
-8586009417084|366080 káva barista|
+8586004534908|Čaj rumancek|
+8586009417084|Káva barista|
 8588005307260|Jahody I. čerstvé|
 8590079414140|Proto per pasta|
 8594003352188|Bezlepkový ležák 12|Bernard

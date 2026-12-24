@@ -912,7 +912,7 @@
 4069309007642|Weisse Fondant Sterne|Arko|381|0.6|86|3.8||78|2.3||13|
 4069365645338|Flüssiger Knoblauch|
 4070308275482|ReweBio|Sauerkirschen
-4070757015066|Kohlwurst Geräuchert 5er 300g 2.49€ 8,30€|ALDI Landbeck|315|17.5|0.5|27||0.5|10.8|2.85||300
+4070757015066|Kohlwurst Geräuchert 5er|ALDI Landbeck|315|17.5|0.5|27||0.5|10.8|2.85||300
 4070757166362|Katjang Peanuts|
 4070765053722|Tonka bean sugar|dmBio|405|0.4|98|0.3|0|97|0.2|0.01||16
 4070765099546|Sportness Protein Coffee Caramel Latte||376|71|9.3|5.5||4|3.3|0.47|30|
@@ -1324,7 +1324,7 @@
 5053947642906|Edamame beans in pods|Tesco|153|14|4.8|7.3|6|2|0.9||40|
 5053990158362|Salt and vinegar|Pringles
 5053990158874|Sour cream & onion|Pringles|536|4.6|56|32||2.4|3|1.4||
-5053990161690|098382 pringles|Pringles|522|6.9|54|30|4.2|2.5|2.8|1.5|165|
+5053990161690|Pringles|Pringles|522|6.9|54|30|4.2|2.5|2.8|1.5|165|
 5053990186778|Pringles original 1€|Pringles
 5054269483802|Beef gravy pots|Tesco
 5054269603354|Low calorie sweeteners|Tesco|294|10.7|61.3|0||61.3|0|0.7||
@@ -1651,9 +1651,9 @@
 6415600594714|Zero Sugar Ananas & Greippi|Fanta|3.2|0|0.32|0||0.32||0.03|250|
 6416453040410|Dumle Taste of Gingerbread|Fazer|474|3.1|67|21||54|17|0.29|6.7|295
 6430057697306|Tropical|7UP|39|0|10.7|0|0|10.7|0|0.03|355|
-6902934990362|12000335 Kiyuro Assorted Jelly|Chichi|64|0|15.7|0|||0|0.06|200|
+6902934990362|Kiyuro Assorted Jelly|Chichi|64|0|15.7|0|||0|0.06|200|
 6907592000026|Soybean Curd Sauce / Nước Tương Đậu Nành|Wangzhihe|175.2|10|7|12|||0|8.75||340
-6911316003866|17002065 chupa chups ocean fun|Chupa Chups
+6911316003866|Chupa chups ocean fun|Chupa Chups
 6921211110170|Crazy Dips|Chupa Chups
 6921211112730|Mentors pure fresh|Mentos
 6922848604186|Green tea|Lipton

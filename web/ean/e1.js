@@ -227,7 +227,7 @@
 28074977|Pastrami Pfefferkruste|Mike Mitchell's|111|21|1|2.5||1|1.2|2.07||
 28397793|Tomaten mit Frischkäse|
 28402657|Maccheroncini|Landfreund
-29041121|! Bratpaprika Ursprung: Marokko - Spanien Klasse I 200-g-Beutel 0.77€ 1kg-Preis|ALDI Grill Time!
+29041121|! Bratpaprika Ursprung: Marokko - Spanien Klasse I 200-g-Beutel|ALDI Grill Time!
 29066209|Baked potatoes|Holstensegen|141.2|2.9|12.3|8.6||2.4|0.71|0.4|325|650
 29086177|Spreewälder Schinkenknacker|Golßener Fleisch- und Wurstwaren|301|20.9|1.4|23.5||0.8|11.5|2.7||300
 29420001|Dosenbrot Pumpernickel|Mühlengold|174.2|4.8|36.5|1||7.8|0.3|1.25|38|500
@@ -628,7 +628,7 @@
 40309217|Gänseschmalz|Laru
 4030957414113|Letscho|Lukas
 4030957809889|Waffelblätter|Timoscha
-40309729|Edeka Laru Zwiebelschmalz 150g 1.89€ 1kg 12.60€|EDEKA Laru|872|0.5|2.5|96||0.6|45|1.2||150
+40309729|Edeka Laru Zwiebelschmalz|EDEKA Laru|872|0.5|2.5|96||0.6|45|1.2||150
 4031829253601|Italienische Kräuter (TK)|Ökoland|38|2.4|4.7|0.4|3|2.7|0.1|0.04||50
 4032549017313|Trufalie|Matroschka|599.8|3.8|49|42|5.3|45|33|0.01||250
 4032549037281|Piombir Dessert Mein Lieblings Quark|Dovgan|400|11|34|24||27|17|0.08|35|
@@ -1897,7 +1897,7 @@
 8583790040545|Protein2O, Protein Enhanced Water, Wild Cherry Splash, Wild Cherry Splash|
 8585002444257|Bouillon Kub Huile d'Olive et Herbes 18 cubes|Maggi
 8585006704609|Chillischoten scharf getrocknet|
-8586000920545|407074 čierne korenie celé|
+8586000920545|Čierne korenie celé|
 8586000921313|Oregano|
 8586001018081|Ryžová krupica celozrnná|Racionella
 8586015136481|Bagietka salami|Tomcio Paluch
@@ -1914,7 +1914,7 @@
 8594159082465|Baby Diaper Dada Pure, Maxi|
 8594201581281|Banán v čokoládě|Zalij.to
 8594405101537|Becherovka|Jan Becher
-8595072600033|835023 Tortovej želé červená|
+8595072600033|Tortovej želé červená|
 8595081596129|Mak modrý|
 8595121896929|Ardennes pâtè|Mortier
 85973985|Soda pop|Dr Pepper
@@ -1939,7 +1939,7 @@
 8710908976865|Mashed potato|Knorr|81|1.5|9.2|3.7|1.1|0.8|1.1||200|
 8710912102625|Gouda Holland mittelalt|Frico|400|25|0.1|33|0|0.1|23|1.9|30|150
 8711000366561|Café long velours|Tassimo
-8711000515297|366389 Jacobs Velvet Crema|Jacobs
+8711000515297|Jacobs Velvet Crema|Jacobs
 8711000539361|Kaffee Crema Intenso|Jacobs
 8711000545249|Espresso intense 8|Tassimo|341|13.9|20.3|13.9|39.7|||0.1||118.4
 8711000851937|Jacobs Crema Pads - Kräftig|Jacobs Douwe Egberts

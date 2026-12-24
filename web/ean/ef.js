@@ -1674,7 +1674,7 @@
 7610700016367|Ricola zitronenmelisse|Ricola
 7610800019695|Hartweizengriess|Coop naturaplan|352|12|70|1.5|3.4|1|0.5|0||500
 7610800030447|Tomaten gehackt|Coop Qualité & Prix|21|1.3|3.4|0|1|3.4|0|0|200|400
-7610900063727|Mix it Cherry Yogurt (|Emmi|104.5|3.5|17|2.5||16|1.6|0.08||250
+7610900063727|Mix it Cherry Yogurt|Emmi|104.5|3.5|17|2.5||16|1.6|0.08||250
 7610900162543|Café Emmi Latte double Zéro|Emmi|45|3|4.4|1.7||3.9|1||230|
 7610900279791|Saucenhalbrahm|Emmi
 7611100074223|Fond brun|Knorr|10|0.8|1.5|0.1||0.7|0|0.6||
@@ -1962,15 +1962,15 @@
 8480000391919|Zumo de piña|Hacendado|50|0.5|11.3|0|0.2|11.3|0|0||
 8480000707567|Fussion Chocolate Speculoos|Hacendado|554|5.4|56|34|1.4|41|14|0.2|7.3|110
 8480000808943|4 piadinas|Hacendado|315|7|53|8.5|1.7|5.8|1.3|1.9|80|320
-8585002444271|Bouillon Kub Légumes Méditerranéens 8 cubes|Maggi
-8588000013807|377073 snack krúžky CBA|
-8588000385775|131424 Chipsy ryžový|
+8585002444271|Bouillon Kub légumes Méditerranéens 8 cubes|Maggi
+8588000013807|Snack krúžky CBA|
+8588000385775|Chipsy ryžový|
 8588007511535|Živel pomaranč|
 8590421069295|Olivy|
 8592784902127|Želé v čokoládě s příchutí černý rybíz|Enjoy
 8594001242863|Trvanlivé mléko polotučné|Bohušovická mlékárna
 8594001243631|Dobrůtka s příchutí vaječného likéru|Ranko
-8594001345007|Aqua Bella Neperlivá|Fontea
+8594001345007|Aqua Bella neperlivá|Fontea
 8594003218927|Choceňské pomazánkové Skyr|Choceňská mlékárna
 8594008040943|Mirinda Orange|Mirinda
 8594020977647|Holandský řízek, šťouchané brambory|Apetit

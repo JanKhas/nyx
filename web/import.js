@@ -136,8 +136,9 @@ function impPlan(I){
  for(const w of I.add){const seen=new Set;for(const i of w.items){let t=T.get(i.title);if(!t)T.set(i.title,t={title:i.title,n:0,h:0,F:{w:0,r:0,s:0,d:0},ts:0});t.n+=i.sets.length;t.ts=w.ts;if(!seen.has(i.title)){seen.add(i.title);t.h++}for(const s of i.sets){if(s.w)t.F.w++;if(s.r!=null)t.F.r++;if(s.s!=null)t.F.s++;if(s.d!=null)t.F.d++}}}
  const hv=new Map,nm=new Map,ct=new Map,ck=(c,eq)=>c?.n&&c.sure?c.n.replace(/\s*\([^)]*\)$/,'')+'|'+(eq||c.eq):'';
  for(const x of S.ex){for(const q of x.hv||[])hv.set(q.toLowerCase(),x);if(!nm.has(nz(x.name)))nm.set(nz(x.name),x);const k=ck(catFind(x.name),x.eq);if(k&&!ct.has(k))ct.set(k,x)}
+ // Dva názvy v jednom souboru jsou dva cviky, i když je katalog zná pod jedním: podobný název se použije, jen když ho soubor sám nemá.
  I.T=[...T.values()].map(t=>{const p=old.get(t.title);if(p?.mine)return{...p,n:t.n,h:t.h,F:t.F,ts:t.ts};
-  const c=catFind(t.title),ex=catInfo(t.title);if(c&&ex)c.exact=1;const type=impType(c,t.F,t.n),x=hv.get(t.title.toLowerCase())||nm.get(nz(t.title))||ct.get(ck(c)),fit=x&&(x.type==type||reps(x)&&['wr','bw','as'].includes(type));
+  const c=catFind(t.title),ex=catInfo(t.title);if(c&&ex)c.exact=1;const type=impType(c,t.F,t.n),z=ct.get(ck(c)),x=hv.get(t.title.toLowerCase())||nm.get(nz(t.title))||(z&&![z.name,...z.hv||[]].some(q=>q!=t.title&&T.has(q))?z:null),fit=x&&(x.type==type||reps(x)&&['wr','bw','as'].includes(type));
   t.x={name:t.title,p:c?.p||[],s:c?.s||[],eq:type=='bw'&&c?.type!='bw'?'bez':c?.eq||(type=='wr'?'jin':'bez'),type};
   t.to=fit||x&&hv.get(t.title.toLowerCase())==x?x.id:'';t.why=t.to?'':x?'type':!c?'none':!c.sure?'guess':'';t.sure=!t.why;return t}).sort((a,b)=>a.sure-b.sure||b.n-a.n);
  return I}
@@ -183,13 +184,19 @@ function impCheck(I){const D=new Set(I.dup.map(d=>d.h)),o={w:0,s:0,r:0,v:0};for(
 defs({hvrt:{at:0,no:0,seen:[]}});
 const HVOLD=120*DAY,HVGEN=/^((quick|early|late|my|new|rychly|muj|novy) )*((morning|noon|midday|afternoon|evening|night|midnight|lunch|lunchtime|empty|ranni|dopoledni|poledni|odpoledni|vecerni|nocni) )?(workout|training|session|trenink)?$/;
 const HVF={U:/\b(upper|vrsek|vrch)/,L:/\b(lower|spodek|spodni)/,P:/\b(push|tlak)/,T:/\b(pull|tah)/,G:/\b(legs?|nohy|quad|hamstring|glute)/,F:/\b(full ?body|cele telo)/,C:/\b(chest|prsa|hrudnik)/,B:/\b(back|zada)/,S:/\b(shoulder|ramena|delt)/,A:/\b(arms?\b|ruce|biceps|triceps)/,O:/\b(torso|trup)/,M:/\b(limbs?|koncetiny)/,X:/\banterior/,Z:/\bposterior/};
-/** Název bez data na konci a zdvojených mezer; klíč navíc bez velikosti písmen, háčků, mezer a pomlček. */
-const hvName=s=>String(s||'').replace(/\s+/g,' ').replace(/[\s,(-]*\b(\d{4}-\d{2}-\d{2}|\d{1,2}[./]\s?\d{1,2}([./]\s?(\d{4}|\d{2}))?\.?)\)?\s*$/,'').trim(),hvKey=s=>nz(hvName(s)).replace(/[\s\-–—_:|,]+/g,'');
+/** Název bez data a „(copy)“ na konci a zdvojených mezer; klíč navíc bez velikosti písmen, háčků, mezer a pomlček. */
+const hvName=s=>String(s||'').replace(/\s+/g,' ').replace(/(\s*[\s(-]copy( \d+)?\)?)+\s*$/i,'').replace(/[\s,(-]*\b(\d{4}-\d{2}-\d{2}|\d{1,2}[./]\s?\d{1,2}([./]\s?(\d{4}|\d{2}))?\.?)\)?\s*$/,'').trim(),hvKey=s=>nz(hvName(s)).replace(/[\s\-–—_:|,]+/g,'');
 const hvGen=s=>HVGEN.test(nz(hvName(s)).replace(/[^a-z ]+/g,' ').replace(/ +/g,' ').trim())&&!/\d/.test(hvName(s)),hvFam=s=>{s=nz(s);return Object.keys(HVF).filter(k=>HVF[k].test(s))};
 /** Název bez posledního rozlišení: Upper A -> Upper. */
 const hvStem=s=>s.replace(/[\s\-–—:#(]+([A-Fa-f]|\d{1,2}|I{1,3}|IV|V)\)?$/,'')||s;
 /** Program před názvem dne: „PPL - Push“ -> PPL. Den, týden a část těla programem nejsou. */
 const hvPre=s=>{const m=s.match(/^(.{2,40}?)(?:\s+[-–—|]\s+|:\s+)\S/);return m&&!/^(day|week|den|tyden|workout|trenink)\b/.test(nz(m[1]))&&!hvFam(m[1]).length?m[1].trim():''};
+/** Společný konec za částí těla: „Upper Doma“, „Posterior Doma“ -> Doma. Popis zaměření nebo pořadí složkou není. */
+const hvSuf=s=>{const w=s.split(' ');for(let i=1;i<Math.min(w.length,4);i++){const t=w.slice(i).join(' ');if(hvFam(w.slice(0,i).join(' ')).length&&!hvFam(t).length)return/^\p{L}[\p{L} ]{2,}$/u.test(t)&&!/\b(day|den|body|workout|trenink|session|routine|training|heavy|light|volume|strength|power|hypertrophy|emphasis|focus(ed)?|full|new|old|try|tryout|am|pm|and|a|s|with|short|long|home|day)\b/.test(nz(t))?t:''}return''};
+/** Liší se dva názvy jen překlepem v jednom slově (jedno písmeno, nebo dvě prohozená), nebo nedopsaným posledním slovem? Čísla a krátká slova musí sedět přesně. */
+const hvTypo=(a,b,few)=>{const A=nz(hvName(a)).split(/[^a-z0-9]+/).filter(Boolean),B=nz(hvName(b)).split(/[^a-z0-9]+/).filter(Boolean),D=A.map((x,i)=>i).filter(i=>A[i]!=B[i]);if(A.length!=B.length||D.length!=1)return false;
+ let x=A[D[0]],y=B[D[0]];if(/\d/.test(x+y))return false;if(few&&D[0]&&D[0]==A.length-1&&x.length>3&&y.startsWith(x))return true;if(x.length>y.length)[x,y]=[y,x];if(x.length<6||y.length-x.length>1)return false;
+ let i=0;while(i<x.length&&x[i]==y[i])i++;return x.length<y.length?x.slice(i)==y.slice(i+1):x.slice(i+1)==y.slice(i+1)||x[i]==y[i+1]&&x[i+1]==y[i]&&x.slice(i+2)==y.slice(i+2)};
 const hvJac=(a,b)=>{let n=0;for(const x of a)if(b.has(x))n++;return n/(a.size+b.size-n||1)};
 /** Jméno složky pro pár názvů, které se střídaly. */
 function hvFold(N,ts){
@@ -203,39 +210,54 @@ function hvOrder(L){
  t.forEach(([ts,i],k)=>{if(k)M[t[k-1][1]][i]++;const w=monday(key(ts));if(w!=wk)st[i]++;wk=w});let best=null,bs=-1;
  for(let a=0;a<n;a++){const o=[a];let s=0;while(o.length<n){const l=o.at(-1);let m=-1;for(let j=0;j<n;j++)if(!o.includes(j)&&(m<0||M[l][j]>M[l][m]||M[l][j]==M[l][m]&&L[j].name.localeCompare(L[m].name)<0))m=j;s+=M[l][m];o.push(m)}s+=M[o.at(-1)][a];if(s>bs||s==bs&&st[a]>st[best[0]]){bs=s;best=o}}
  const rk=i=>{const n=L[i].name,t=n.slice(hvStem(n).length).match(/[a-z]|\d+/i)?.[0]||'';return(t?/\d/.test(t)?+t:nz(t).charCodeAt(0)-96:1)*1e4+(L[i].fam.some(f=>'UPOXF'.includes(f))?0:5e3)-st[i]},k=best.reduce((a,i,j)=>rk(i)<rk(best[a])?j:a,0);return[...best.slice(k),...best.slice(0,k)].map(i=>L[i])}
-/** Cviky rutiny podle posledního tréninku skupiny: pořadí, supersety a série, rozsah opakování z posledních osmi. Váhy se neukládají, navrhují se samy podle minula. */
+/** Cviky rutiny z posledních šesti tréninků skupiny: co se opakuje aspoň ve třetině, nejvýš tolik, kolik jich trénink obvykle má, v obvyklém pořadí, s nejčastějším rozpisem sérií.
+ *  Dva cviky na stejné svaly, které se nikdy nepotkaly, jsou náhrada jeden za druhý a zůstane častější. Rozsah opakování je z posledních osmi. Váhy se neukládají, navrhují se samy podle minula. */
 function hvItems(H,ids){
- const h=H.at(-1),P=H.slice(-8);return gyKeep(h.items,i=>i.sets.length&&ids.has(i.ex)).map(i=>{const x=X(i.ex),R=P.flatMap(q=>q.items.filter(z=>z.ex==i.ex).flatMap(z=>z.sets.filter(s=>(s.t=='N'||s.t=='F')&&s.r).map(s=>s.r))).sort((p,q)=>p-q);let lo=x.lo||S.me.lo,hi=x.hi||S.me.hi;
+ const L=H.filter(h=>h.items.some(i=>i.sets.length&&ids.has(i.ex))).slice(-6),P=H.slice(-8),n=L.length,M=new Map,cnt=[];
+ L.forEach((h,w)=>{const oc={},I=h.items.filter(i=>i.sets.length&&ids.has(i.ex)),K=I.map(i=>i.ex+'#'+(oc[i.ex]=(oc[i.ex]||0)+1));cnt.push(I.length);
+  I.forEach((i,j)=>{let m=M.get(K[j]);if(!m)M.set(K[j],m={k:K[j],ex:i.ex,W:new Set,sc:0,pos:0,T:new Map,ss:new Map});m.W.add(w);m.sc+=1+w/n/2;m.pos+=I.length>1?j/(I.length-1):0;const t=i.sets.map(s=>s.t).join('');m.T.set(t,(m.T.get(t)||0)+1+w/n/9);m.last=i;const z=i.ss&&K[j+1]||'';m.ss.set(z,(m.ss.get(z)||0)+1+w/n/9)})});
+ const top=q=>[...q].sort((a,b)=>b[1]-a[1])[0][0],size=cnt.sort((a,b)=>a-b)[n>>1]||0,O=[],same=(a,b)=>a.ex!=b.ex&&grp(X(a.ex).p)&&grp(X(a.ex).p)==grp(X(b.ex).p)&&![...a.W].some(w=>b.W.has(w));
+ for(const m of[...M.values()].filter(m=>m.W.size>=Math.ceil(n/3)).sort((a,b)=>b.sc-a.sc||a.pos/a.W.size-b.pos/b.W.size))if(O.length<size&&!O.some(o=>same(o,m)))O.push(m);
+ O.sort((a,b)=>a.pos/a.W.size-b.pos/b.W.size);
+ // Superset zůstane pohromadě, i když průměrné pořadí vyjde jinak.
+ for(const o of[...O]){const k=top(o.ss),j=O.findIndex(z=>z.k==k);if(k&&j>=0&&O[O.indexOf(o)+1]!=O[j]){const[z]=O.splice(j,1);O.splice(O.indexOf(o)+1,0,z)}}
+ return O.map((m,j)=>{const x=X(m.ex),R=P.flatMap(q=>q.items.filter(z=>z.ex==m.ex).flatMap(z=>z.sets.filter(s=>(s.t=='N'||s.t=='F')&&s.r).map(s=>s.r))).sort((p,q)=>p-q);let lo=x.lo||S.me.lo,hi=x.hi||S.me.hi;
   if(R.length&&reps(x)){lo=R[Math.floor((R.length-1)*.1)];hi=R[Math.ceil((R.length-1)*.9)];const m=R[R.length>>1];if(hi-lo>6){lo=Math.max(lo,m-3);hi=Math.min(hi,m+3)}if(hi-lo<2)hi=lo+2}
-  // Poznámka patří k rutině, jen když byla stejná i minule.
-  const nt=i.note&&P.at(-2)?.items.some(z=>z.ex==i.ex&&z.note==i.note)?i.note:'';
-  return{ex:i.ex,lo,hi,rest:x.rest??S.me.rest,note:nt,ss:i.ss?1:0,sets:i.sets.map(s=>({t:s.t}))}})}
+  // Poznámka patří k rutině, jen když byla stejná i v posledních dvou trénincích s tímto cvikem.
+  const N=P.flatMap(q=>q.items.filter(z=>z.ex==m.ex)).slice(-2),nt=N.length>1&&N[0].note==N[1].note?N[0].note:'';
+  return{ex:m.ex,lo,hi,rest:x.rest??S.me.rest,note:nt,ss:top(m.ss)&&O[j+1]?.k==top(m.ss)?1:0,sets:[...top(m.T)].map(t=>({t}))}})}
 const hvSig=()=>[S.hist.length,S.hist.at(-1)?.id,S.hist[0]?.id,S.ex[0]?.id,S.rout.map(q=>q.id+q.name+q.fold).join(),S.fold.map(q=>q.id+q.name).join(),S.ex.length,S.hvrt.at].join('|');
-/** {F:[{id existující složka|'',name}], R:[{name,key,id existující rutina k přesunu|'',hs,n,ts,items,f index do F|-1,on,once}], have} */
+/** own [[id rutiny, která už je, [id tréninků téhož názvu]]]. {F:[{id existující složka|'',name}], R:[{name,key,id existující rutina k přesunu|'',hs,n,ts,items,f index do F|-1,on,once}], have} */
 function hvPlan(){
- const last=S.hist.at(-1),P={k:hvSig(),F:[],R:[],have:0};if(!last)return P;
+ const last=S.hist.at(-1),P={k:hvSig(),F:[],R:[],have:0,own:[]};if(!last)return P;
  const ids=new Set(S.ex.map(x=>x.id)),G=new Map,gen=[],xs=h=>new Set(h.items.map(i=>i.ex).filter(e=>ids.has(e)));
  for(const h of S.hist){if(!xs(h).size)continue;if(hvGen(h.name)){gen.push(h);continue}const k=hvKey(h.name)||nz(h.name);let g=G.get(k);if(!g)G.set(k,g={key:k,H:[],N:new Map});g.H.push(h);const n=hvName(h.name)||h.name,c=(g.N.get(n)||0)+1;g.N.set(n,c);if(!(g.N.get(g.name)>c))g.name=n}
+ // Překlepy a nedopsané názvy k častějšímu z obou, stejně psaný název zůstane ten běžnější.
+ for(const g of[...G.values()].sort((a,b)=>a.H.length-b.H.length)){const t=[...G.values()].filter(t=>t!=g&&(t.H.length>g.H.length||t.H.length==g.H.length&&t.H.at(-1).ts>g.H.at(-1).ts)&&hvTypo(g.name,t.name,g.H.length<3&&t.H.length>2)).sort((a,b)=>b.H.length-a.H.length)[0];if(t){t.H=[...t.H,...g.H].sort((a,b)=>a.ts-b.ts);t.ks=[...(t.ks||[t.key]),...(g.ks||[g.key])];G.delete(g.key)}}
  // Tréninky bez vlastního názvu: jen když se opakují s podobným obsahem a nejsou to jen nepojmenované známé rutiny.
  const known=[...G.values()].map(g=>xs(g.H.at(-1))),C=[];for(const h of gen){const x=xs(h);if(known.some(k=>hvJac(k,x)>=.6))continue;const c=C.findLast(c=>hvJac(c.x,x)>=.6);c?(c.H.push(h),c.x=x):C.push({x,H:[h]})}
  for(const c of C)if(c.H.length>1&&c.x.size>1){const m=mus(c.H.at(-1).items),b=MU.filter(q=>m[q]).sort((a,b)=>m[b].n-m[a].n).slice(0,2).join(' and ')||'Routine';let n=b,i=2;while(G.has(hvKey(n)))n=b+' '+i++;G.set(hvKey(n),{key:hvKey(n),name:n,H:c.H})}
  // Co už mezi rutinami je. Do nových složek se přesouvají jen ty ze společné složky Hevy, kterou dělala starší verze.
  const flat=new Set(S.fold.filter(f=>f.name=='Hevy'&&S.imps.some(b=>b.fold==f.id)).map(f=>f.id)),byK=new Map(S.rout.map(q=>[hvKey(q.name)||nz(q.name),q])),byI=new Map(S.rout.map(q=>[q.id,q])),L=[...G.values()];
- for(const g of L){const l=g.H.at(-1);g.q=byK.get(g.key)||byI.get(l.rid);g.mv=!!g.q&&!g.q.arch&&flat.has(g.q.fold);g.have=!!g.q&&!g.mv;g.ts=l.ts;g.n=g.H.length;g.fam=hvFam(g.name);g.b=new Set(g.H.filter(h=>h.ts>l.ts-182*DAY).map(h=>Math.floor(h.ts/(14*DAY))));g.once=!g.q&&g.n<2&&!(last.ts-g.ts<28*DAY&&g.fam.length)}
+ for(const g of L){const l=g.H.at(-1);g.ks||=[g.key];g.q=g.ks.map(k=>byK.get(k)).find(Boolean)||byI.get(l.rid);g.mv=!!g.q&&!g.q.arch&&flat.has(g.q.fold);g.have=!!g.q&&!g.mv;g.ts=l.ts;g.n=g.H.length;g.fam=hvFam(g.name);g.b=new Set(g.H.filter(h=>h.ts>l.ts-182*DAY).map(h=>Math.floor(h.ts/(14*DAY))));g.cur=last.ts-g.ts<HVOLD||g.n>3&&last.ts-g.ts<270*DAY;g.once=!g.q&&(g.n<2&&!(last.ts-g.ts<28*DAY&&g.fam.length)||g.n<3&&!g.cur)}
  const U=L.filter(g=>!g.once);let K=[];
- // 1. společný začátek názvu, 2. co se střídalo ve stejných týdnech, 3. zbylé dny, které do takového období patří.
+ // 1. společný začátek nebo konec názvu, 2. co se střídalo ve stejných týdnech, 3. zbylé dny, které do takového období patří.
  const pre=new Map;for(const g of U){const p=nz(hvPre(g.name));if(p)pre.set(p,[...(pre.get(p)||[]),g])}for(const[,a]of pre)if(a.length>1)K.push({g:a,name:hvPre(a.reduce((x,y)=>y.ts>x.ts?y:x).name)});
- const inP=new Set(K.flatMap(c=>c.g)),V0=U.filter(g=>!inP.has(g)).map(g=>({g:[g]})),sim=new Map,sm=(a,b)=>{let m=sim.get(a);if(!m)sim.set(a,m=new Map);let v=m.get(b);if(v===undefined)m.set(b,v=hvJac(a.b,b.b));return v},link=(a,b)=>sumBy(a.g,x=>sumBy(b.g,y=>sm(x,y)))/a.g.length/b.g.length;
+ const suf=new Map;for(const g of U){if(K.some(c=>c.g.includes(g)))continue;const p=nz(hvSuf(g.name));if(p)suf.set(p,[...(suf.get(p)||[]),g])}for(const[,a]of suf)if(a.length>1)K.push({g:a,name:hvSuf(a.reduce((x,y)=>y.n>x.n?y:x).name)});
+ const inP=new Set(K.flatMap(c=>c.g));let V0=U.filter(g=>!inP.has(g)).map(g=>({g:[g]}));const sim=new Map,sm=(a,b)=>{let m=sim.get(a);if(!m)sim.set(a,m=new Map);let v=m.get(b);if(v===undefined)m.set(b,v=hvJac(a.b,b.b));return v},link=(a,b)=>sumBy(a.g,x=>sumBy(b.g,y=>sm(x,y)))/a.g.length/b.g.length;
  for(;;){let bs=.4,q=null;for(let i=0;i<V0.length;i++)for(let j=i+1;j<V0.length;j++){const v=link(V0[i],V0[j]);if(v>=bs&&(v>bs||!q)){bs=v;q=[i,j]}}if(!q)break;V0[q[0]].g.push(...V0[q[1]].g);V0.splice(q[1],1)}
  for(const c of V0.filter(c=>c.g.length<2)){const g=c.g[0];let bs=.6,t=null;for(const d of V0)if(d.g.length>1){const u=new Set(d.g.flatMap(z=>[...z.b])),v=[...g.b].filter(x=>u.has(x)).length/g.b.size,near=d.g.some(z=>nz(hvStem(z.name))==nz(hvStem(g.name))||z.fam.some(x=>g.fam.includes(x)));if(v>=(near?.6:.9)&&v>bs){bs=v;t=d}}if(t){t.g.push(g);V0.splice(V0.indexOf(c),1)}}
+ // Zbylé dny známého rozdělení k sobě, i když se nestřídaly pravidelně.
+ for(const f of['PTG','UL','XZ']){const a=V0.filter(c=>c.g.length<2&&c.g[0].cur&&c.g[0].fam.length==1&&f.includes(c.g[0].fam[0]));if(a.length>1){V0=V0.filter(c=>!a.includes(c));V0.push({g:a.flatMap(c=>c.g)})}}
  K=[...K,...V0].map(c=>({...c,ts:Math.max(...c.g.map(g=>g.ts))})).sort((a,b)=>b.ts-a.ts);
  const seen=new Set(S.hvrt.seen),fi=(name,id='')=>{const f=S.fold.find(z=>id?z.id==id:nz(z.name)==nz(name)&&!flat.has(z.id)),i=P.F.findIndex(z=>f?z.id==f.id:nz(z.name)==nz(name));return i>=0?i:P.F.push({id:f?.id||'',name:f?.name||name})-1},
-  put=(g,f)=>P.R.push({name:g.mv?g.q.name:g.name,key:g.key,id:g.mv?g.q.id:'',hs:g.H.map(h=>h.id),n:g.n,ts:g.ts,items:g.mv?g.q.items:hvItems(g.H,ids),f,on:g.once||seen.has(g.key)?0:1,once:g.once?1:0}),old=[];
- for(const c of K){const o=hvOrder(c.g),cur=o.filter(g=>last.ts-g.ts<HVOLD),nw=cur.filter(g=>!g.have);old.push(...o.filter(g=>last.ts-g.ts>=HVOLD&&!g.have));if(!nw.length)continue;
-  const at=cur.filter(g=>g.have&&S.fold.some(f=>f.id==g.q.fold)).map(g=>g.q.fold)[0];let f=-1;
+  put=(g,f)=>P.R.push({name:g.mv?g.q.name:g.name,key:g.key,ks:g.ks,id:g.mv?g.q.id:'',hs:g.H.map(h=>h.id),n:g.n,ts:g.ts,items:g.mv?g.q.items:hvItems(g.H,ids),f,on:g.once||g.ks.some(k=>seen.has(k))?0:1,once:g.once?1:0}),old=[];
+ for(const c of K){const o=hvOrder(c.g),cur=o.filter(g=>g.cur),nw=cur.filter(g=>!g.have);old.push(...o.filter(g=>!g.cur&&!g.have));if(!nw.length)continue;
+  // Dny bez společného jména jdou k tomu, který už ve složce je. Pojmenované rozdělení má svou.
+  const at=c.name?'':cur.filter(g=>g.have&&S.fold.some(f=>f.id==g.q.fold)).map(g=>g.q.fold)[0];let f=-1;
   if(at)f=fi('',at);else if(cur.length>1||c.name){const b=c.name||hvFold(cur.map(g=>g.name),Math.min(...cur.map(g=>g.H[0].ts)));let n=b,i=2;while(P.F.some(z=>nz(z.name)==nz(n)))n=b+' '+i++;f=fi(n)}nw.forEach(g=>put(g,f))}
  if(old.length){const f=fi('Older');old.forEach(g=>put(g,f))}
- L.filter(g=>g.once).sort((a,b)=>b.ts-a.ts).slice(0,40).forEach(g=>put(g,-1));P.have=L.filter(g=>g.have).length;return P}
+ L.filter(g=>g.once).sort((a,b)=>b.ts-a.ts).slice(0,40).forEach(g=>put(g,-1));P.have=L.filter(g=>g.have).length;P.own=L.filter(g=>g.q).map(g=>[g.q.id,g.H.map(h=>h.id)]);return P}
 let HV=null;const hvGet=()=>{if(HV?.k!==hvSig())HV=hvPlan();return HV},hvOn=P=>P.R.filter(q=>q.on);
 /** Uloží zaškrtnuté: nové složky, nové rutiny, přesun starších ze složky Hevy; tréninky naváže na rutinu. */
 function hvMake(P){
@@ -245,7 +267,16 @@ function hvMake(P){
  const nw=T.map(q=>{const o=q.id?rout.find(z=>z.id==q.id):N.find(z=>z.k==q);for(const h of q.hs)id[h]=o?.id;if(!q.id){const{k,...z}=o,b=imps.find(b=>b.id==im.get(q.hs.at(-1)));if(b)b.rout=[...(b.rout||[]),z.id];return z}return o}).filter(Boolean),ns=new Set(nw.map(z=>z.id)),was=new Set(S.fold.map(z=>z.id)),mine=new Set(S.rout.map(q=>q.id));
  const nf=fold.filter(z=>!was.has(z.id)).map(z=>z.id),b=imps.findLast(b=>b.rout?.some(i=>ns.has(i)));if(b&&nf.length)b.folds=[...(b.folds||[]),...nf];
  S.rout=[...rout.filter(z=>!ns.has(z.id)),...nw];S.fold=fold.filter(f=>!(f.name=='Hevy'&&mv.length&&S.rout.every(q=>q.fold!=f.id)));S.imps=imps;
- S.hist=S.hist.map(h=>id[h.id]&&!mine.has(h.rid)?{...h,rid:id[h.id]}:h);S.hvrt={...S.hvrt,at:Date.now(),seen:[...new Set([...S.hvrt.seen,...P.R.filter(q=>!q.once).map(q=>q.key)])]};MEM.clear();return nw}
+ S.hist=S.hist.map(h=>id[h.id]&&!mine.has(h.rid)?{...h,rid:id[h.id]}:h);S.hvrt={...S.hvrt,at:Date.now(),seen:[...new Set([...S.hvrt.seen,...P.R.filter(q=>!q.once).flatMap(q=>q.ks)])]};MEM.clear();return nw}
+/** Undo hromadného přidání: o = stav před ním, volá se hned po něm. Vrátí jen to, co přidání udělalo; co člověk stihl potom (rozběhnutý trénink, jídlo, úprava), zůstane. */
+function backTo(o){
+ const K=['ex','rout','fold','imps','hist'],B=Object.fromEntries(K.map(k=>[k,new Map(S[k].map(x=>[x.id,JSON.stringify(x)]))]));
+ return()=>{const F={};
+  for(const k of K){const C=new Map(S[k].map(x=>[x.id,x]));F[k]=[...o[k].filter(x=>C.has(x.id)||!B[k].has(x.id)).map(x=>{const c=C.get(x.id);return!c||JSON.stringify(c)==B[k].get(x.id)?x:c}),...S[k].filter(x=>!B[k].has(x.id))]}
+  const use=new Set([...F.hist,...F.rout,...(S.act?[S.act]:[])].flatMap(h=>h.items.map(i=>i.ex))),ex=new Set(F.ex.map(x=>x.id)),fo=new Set(F.fold.map(f=>f.id));
+  F.ex.push(...S.ex.filter(x=>use.has(x.id)&&!ex.has(x.id)));F.rout=F.rout.map(q=>q.fold&&!fo.has(q.fold)&&B.fold.has(q.fold)?{...q,fold:''}:q);
+  const gone=new Set(S.rout.map(q=>q.id));F.rout.forEach(q=>gone.delete(q.id));const un=h=>gone.has(h.rid)?{...h,rid:''}:h;F.hist=F.hist.map(un).sort((a,b)=>a.ts-b.ts);
+  S={...S,...F,act:S.act&&un(S.act),hvrt:o.hvrt};HV=null;MEM.clear()}}
 /** Nabídka na úvodní stránku Workout: jen jednou, jen když je z čeho skládat. */
 const hvCard=()=>{if(S.hvrt.at||S.hvrt.no||!S.hist.some(h=>h.src))return'';const n=hvOn(hvGet()).length;return n?card(`<div class="im-top"><b class="t17">${pl(n,'routine')} in your history</b></div>${btn('Review routines','hvroutines')}${btn('Not now','hvno','','line im-c')}`,'p'):''};
 /** Vlastní cviky, u kterých se svaly nepoznaly. Kardio z katalogu svaly nemá schválně. */
@@ -256,11 +287,11 @@ Z.hvrt=()=>{
  const lib=card(row('Exercises in your library',{v:nb(S.ex.filter(x=>!x.arch).length),a:'hvlib',ch:1})+(nm?row('Without muscles',{v:nm,a:'hvmiss',ch:1}):''));
  if(!P.R.length)return H+empty(!S.hist.length?'There are no workouts to build from yet.':P.have?'Every routine in your history is already here.':'No workout repeats under one name yet.')+lib;
  const S1=(f,t,L)=>L.length?`<div class="sec"><h2>${E(t)}</h2>${f==='once'?'':`<button class="gmo" data-a="hvfm" data-i="${f}" aria-label="${E(t)}, folder menu">${ic('ellipsis',20)}</button>`}</div>`+card(L.map(q=>hvRow(P,q)).join('')):'';
- return H+card(`<div class="im-top"><span class="n28">${n}</span><b>${n==1?'routine':'routines'}</b><small>${nf?'in '+pl(nf,'folder'):''}</small></div>${n?btn(all?'Create all':`Create ${pl(n,'routine')}`,'hvsave'):''}`,'p')+note('Hevy does not export routines or folders. These come from the last workout of each name.')
- +P.F.map((f,i)=>S1(i,f.name,P.R.filter(q=>q.f==i))).join('')+S1(-1,'No folder',P.R.filter(q=>q.f<0&&!q.once))+S1('once','Done once',P.R.filter(q=>q.f<0&&q.once))+lib};
+ return H+card(`<div class="im-top"><span class="n28">${n}</span><b>${n==1?'routine':'routines'}</b><small>${nf?'in '+pl(nf,'folder'):''}</small></div>${n?btn(all?'Create all':`Create ${pl(n,'routine')}`,'hvsave'):''}`,'p')+note('Hevy does not export routines or folders. These come from what repeats in the latest workouts of each name.')
+ +P.F.map((f,i)=>S1(i,f.name,P.R.filter(q=>q.f==i))).join('')+S1(-1,'No folder',P.R.filter(q=>q.f<0&&!q.once))+S1('once','Done once or twice',P.R.filter(q=>q.f<0&&q.once))+lib};
 Z.hvone=o=>{const P=hvGet(),q=P.R[o.i];if(!q)return head('Routine')+empty('This is no longer here.','Back','close');let L=0;const h=S.hist.find(z=>z.id==q.hs.at(-1)),C=gyCards(q.items);
  return head(q.name,{r:hb('checkmark','close','','Done',{st:1})})+card(`<label class="row fld"><span class="rt"><span>Name</span></span><input class="im-in" id="hvn" data-on="hvname" aria-label="Name" value="${E(q.name)}" autocomplete="off" enterkeyhint="done"></label>`+row('Folder',{v:E(P.F[q.f]?.name||'No folder'),a:'hvto',i:o.i,ch:1}))
- +impSec('Exercises',q.items.length+', as on '+dt(q.ts))+card(C.map(c=>{const A=c.length>1?'ABCDEFGHIJ'[L++]||'':'';return c.map((i,k)=>{const it=q.items[i],x=X(it.ex),z=h?.items.filter(z=>z.ex==it.ex)[q.items.slice(0,i).filter(z=>z.ex==it.ex).length];return row((A?A+(k+1)+' ':'')+x.name,{s:E((z?.sets||[]).slice(0,6).map(s=>(s.t=='N'?'':s.t+' ')+stx(x,s)).join(', ')),v:`<span class="dim im-n">${pl(it.sets.length,'set')}${reps(x)?`, ${it.lo}–${it.hi}`:''}</span>`})}).join('')}).join(''))};
+ +impSec('Exercises',q.items.length+', last done '+dt(q.ts))+card(C.map(c=>{const A=c.length>1?'ABCDEFGHIJ'[L++]||'':'';return c.map((i,k)=>{const it=q.items[i],x=X(it.ex),z=h?.items.filter(z=>z.ex==it.ex)[q.items.slice(0,i).filter(z=>z.ex==it.ex).length];return row((A?A+(k+1)+' ':'')+x.name,{s:E((z?.sets||[]).slice(0,6).map(s=>(s.t=='N'?'':s.t+' ')+stx(x,s)).join(', ')),v:`<span class="dim im-n">${pl(it.sets.length,'set')}${reps(x)?`, ${it.lo}–${it.hi}`:''}</span>`})}).join('')}).join(''))};
 Z.hvfn=o=>{const P=hvGet();o.n??=P.F[o.f]?.name||'';return head(o.f==null?'New folder':'Rename folder',{x:1,r:hb('checkmark','hvfs','','Save',{st:1})})+text(`stk.${S.stk.length-1}.n`,o.n,'Folder name',{enter:'hvfs',id:'hvfi'})};
 Z.hvmiss=()=>head('Without muscles')+card(hvNoMus().map(x=>row(x.name,{a:'hvex',i:x.id,ch:1})).join(''))+note('They are not counted in muscle statistics until you set them.');
 Object.assign(A,{
@@ -269,7 +300,7 @@ Object.assign(A,{
  hvfm(i,el){const P=hvGet(),L=P.R.filter(q=>q.f==i&&!q.once),on=L.every(q=>q.on);return menu(el,[+i>=0&&['Rename',()=>push('hvfn',{f:+i}),{ic:'pencil'}],[on?'Untick all':'Tick all',()=>{L.forEach(q=>q.on=on?0:1);draw()},{ic:'checkmark'}]],P.F[i]?.name||'No folder')},
  hvto(i,el){const P=hvGet(),q=P.R[i],go=f=>{q.f=f;q.once=0;q.on=1;draw()};return menu(el,[...P.F.map((f,k)=>[f.name,()=>go(k),{on:q.f==k}]),['No folder',()=>go(-1),{on:q.f<0}],['New folder',()=>push('hvfn',{q:+i}),{ic:'folder'}]],'Move to')},
  hvfs(){const o=topv(),P=hvGet(),n=(o.n||'').trim();if(!n)return $('hvfi').focus();if(o.f!=null)P.F[o.f].name=n;else{let k=P.F.findIndex(f=>nz(f.name)==nz(n));if(k<0){const z=S.fold.find(f=>nz(f.name)==nz(n));k=P.F.push({id:z?.id||'',name:z?.name||n})-1}Object.assign(P.R[o.q],{f:k,on:1,once:0})}pop()},
- hvsave(){const P=hvGet();if(!hvOn(P).length)return;const o=S,im=IMP;S={...S};const L=hvMake(P);IMP=null;S.stk=[];S.tab=1;sy={};hap('success');draw();toast(`Created ${pl(L.length,'routine')}`,()=>{S=o;HV=P;IMP=im;MEM.clear()})}});
+ hvsave(){const P=hvGet();if(!hvOn(P).length)return;const o=S,im=IMP;S={...S};const L=hvMake(P),back=backTo(o);IMP=null;S.stk=[];S.tab=1;sy={};hap('success');draw();toast(`Created ${pl(L.length,'routine')}`,()=>{back();P.k=hvSig();HV=P;IMP=im;if(!S.stk.length&&S.tab==1&&!S.act)S.stk=o.stk})}});
 ON.hvname=el=>{const q=hvGet().R[topv().i];if(q)q.name=el.value.trim()||q.name};
 
 // ---------- export ----------
@@ -299,6 +330,7 @@ const impHow=()=>`<ol class="im-how"><li>Hevy: Profile, Settings, Export &amp; I
 function impStart(){const P=[...S.imps].reverse();
  return head('Import')+card(impHow()+(NV?btn('Choose file','impfile'):`<label class="fill im-file">Choose file<input type="file" accept=".csv,.json,.txt,text/csv,application/json" data-file="impfile"></label>`)+btn('Paste text','imppaste','','line im-c'),'p')+note('Reads Hevy and Strong CSV and NYX backups. Nothing is saved before you confirm.')
  +(S.hist.length?card(row('Rebuild routines from history',{a:'hvroutines',ch:1})):'')
+ +(SEED?.v?card(row('Add my Hevy routines again',{a:'seedagain',ch:1})):'')
  +(P.length?impSec('Imported')+card(P.map(b=>row(b.kind=='meas'?'Measurements':b.kind=='strong'?'Strong':'Hevy',{s:dt(b.at)+', '+hm(b.at),v:b.kind=='meas'?pl(b.wt.length+b.body.length,'entry','entries'):pl(b.n,'workout'),a:'impold',i:b.id})).join('')):'')
 }
 /** Upozornění na useknutý soubor do náhledu. */
@@ -356,3 +388,50 @@ Object.assign(ON,{
  impname(el){impEdit(t=>t.x.name=el.value.trim()||t.title)},
  imptype(el){impEdit(t=>t.x.type=el.value)},impeq(el){impEdit(t=>t.x.eq=el.value)}});
 READY.push(()=>NV&&A.opened());
+
+// ---------- vlastní data z aplikace ----------
+// Aplikace může v sobě mít export z Hevy (App/Seed, soukromý repozitář, sem nikdy nepatří). Přidá se jednou samo, po vykreslení a až když není co přerušit.
+//   nat('seed',{do:''}) -> {v verze, done naposledy přidaná} nebo null, do:'read' -> text JSON {v,csv,ex:[{t název v Hevy,p,s,eq,step,was:[starší odhady]}]}, do:'done' zapíše, že je hotovo.
+//   Hotovo se pamatuje v telefonu i ve stavu (S.seed), aby se po návratu starší zálohy ani po nové instalaci s obnovou nepřidalo znovu.
+let SEED=null,seedOn=0;
+const seedSig=x=>[x.p.join('+'),x.s.join('+'),x.eq].join('|'),seedFree=()=>!S.act&&!(IMP&&!IMP.done)&&!(S.stk||[]).some(o=>/^(rout|hvrt|hvone|imp|exedit|gypick|ord)/.test(o?.v||''));
+/** Doplní do stavu, co v něm chybí: tréninky (jen když v něm žádné z Hevy nejsou), cviky, rutiny a složky. Vlastní a upravené věci nechá být. Vrací počty. force = i to, co už jednou viděl. */
+function seedAdd(D,force){
+ const I=impHevy(impCSV(D.csv)),O=new Map(D.ex.map(e=>[e.t,e])),n={hist:0,ex:0,rout:0,fix:0},by=new Map;I.file='Hevy';
+ S={...S,ex:S.ex.map(x=>x.hv?{...x,hv:[...x.hv]}:x),imps:S.imps.map(b=>({...b})),hist:S.hist.map(h=>({...h}))};
+ const was=new Set(S.ex.map(x=>x.id)),had=S.hist.length;impPlan(I);const have=I.dup.some(d=>S.hist.find(h=>h.id==d.h)?.src=='hevy'),im=S.hist.filter(h=>h.src=='hevy').map(h=>h.ts),fill=x=>{const e=O.get(x.hv?.[0]);if(e)Object.assign(x,{p:[...e.p],s:[...e.s],eq:e.eq,step:e.step})};
+ // Importoval jen část (starší nebo useknutý soubor): doplní se, co je před ní a za ní. Díra uvnitř je smazaný trénink a zůstane.
+ if(have&&I.add.length&&sumBy(S.imps.filter(b=>b.kind=='hevy'),b=>b.n)<I.W.length){const a=Math.min(...im),b=Math.max(...im),no=new Set(I.add.filter(w=>w.ts>=a&&w.ts<=b));I.W=I.W.filter(w=>!no.has(w));impPlan(I)}else if(have)I.add=[];
+ if(I.add.length){impRun(I);S.ex.forEach(x=>was.has(x.id)||fill(x));n.hist=S.hist.length-had}
+ if(have||!n.hist){
+  // Historie už tu je. Chybějící cvik se doplní, jen když ho neměl žádný z jejích tréninků, jinak ho smazal nebo sloučil s jiným.
+  const H=new Map(S.hist.map(h=>[h.id,h])),seen=new Set(I.dup.flatMap(d=>H.get(d.h).items.length?d.w.items.map(i=>i.title):[])),nm=new Set(S.ex.flatMap(x=>[x.name,...x.hv||[]]).map(nz));
+  for(const e of D.ex)if(!seen.has(e.t)&&!nm.has(nz(e.t))){S.ex.push({id:uid(),name:e.t,p:[...e.p],s:[...e.s],eq:e.eq,type:e.type||'wr',step:e.step,img:'',hv:[e.t]});n.ex++}
+  // Svaly, které starší import jen odhadl a od té doby se jich nikdo nedotkl.
+  S.ex=S.ex.map(x=>{const e=O.get(x.hv?.[0]);const st=x.step==EQ[x.eq]?.[1]&&x.step!=e?.step;if(!e||x.name!=e.t||!e.was?.includes(seedSig(x))&&!(st&&seedSig(x)==seedSig(e)))return x;n.fix++;return{...x,p:[...e.p],s:[...e.s],eq:e.eq,step:x.step==EQ[x.eq]?.[1]?e.step:x.step}})}
+ MEM.clear();if(force)S.hvrt={...S.hvrt,seen:[]};const P=hvPlan(),mine=new Set(S.rout.map(q=>q.id));
+ // Tréninky bez rutiny se naváží na jeho vlastní rutinu stejného názvu.
+ for(const[i,L]of P.own)for(const k of L){const h=S.hist.find(h=>h.id==k);if(h&&!mine.has(h.rid)){h.rid=i;n.link=1}}
+ // Rutina ze staršího importu, které se nikdo nedotkl, je slepá kopie posledního tréninku: dostane nový obsah.
+ const pat=I=>I.map(i=>i.ex+i.sets.map(s=>s.t).join('')).join();for(const q of P.R)if(q.id){const o=S.rout.find(z=>z.id==q.id),h=S.hist.findLast(h=>h.src&&nz(h.name)==nz(o.name));if(h&&pat(o.items)==pat(h.items.filter(i=>i.sets.length)))S.rout=S.rout.map(z=>z==o?{...o,items:hvItems(S.hist.filter(h=>q.hs.includes(h.id)),new Set(S.ex.map(x=>x.id)))}:z)}
+ if(hvOn(P).length)n.rout=hvMake(P).length;MEM.clear();return n}
+async function seedGo(force){
+ if(!NV||window.DEMO||seedOn)return;seedOn=1;
+ try{
+  // Starší aplikace operaci nezná a není co řešit.
+  try{SEED=await nat('seed',{do:''})}catch{SEED=null}
+  if(!(SEED?.v>0))return;const v=SEED.v,old=S.seed?.v>=v;
+  if(!force&&(old||SEED.done>=v)){if(old&&!(SEED.done>=v))await nat('seed',{do:'done'});return}
+  if(force?!!S.act:!seedFree()){if(force)toast('Finish the workout first');else SEED.wait=1;return}
+  const D=JSON.parse(await nat('seed',{do:'read'}));
+  // Bez uloženého stavu a jeho kopie se nic nemění, zkusí se to při dalším spuštění.
+  if(await flush()!==true)return;await nat('backupnow',{tag:'seed'});
+  if(force?!!S.act:!seedFree()){SEED.wait=force?0:1;return}
+  const o=S,mark={v,at:Date.now()};let n;try{n=seedAdd(D,force)}catch(e){S=o;MEM.clear();throw e}
+  S.seed=mark;HV=null;const any=n.hist||n.ex||n.rout||n.fix,back=any&&backTo(o);draw();
+  if(await flush()===true){await nat('seed',{do:'done'});SEED.done=v}
+  if(any||force)toast(any?(n.hist?`${pl(n.hist,'workout')}${n.rout?' and '+pl(n.rout,'routine'):''} from Hevy added`:n.rout?`${pl(n.rout,'routine')} from Hevy added`:'Exercises from Hevy updated'):'Nothing new to add',back)
+ }catch(e){log('seed: '+err(e));if(force)toast('Not added: '+err(e))}finally{seedOn=0}}
+A.seedagain=()=>seedGo(1);
+AFTER.push(()=>{if(SEED?.wait&&!seedOn&&seedFree()){SEED.wait=0;setTimeout(seedGo,400)}});
+READY.push(()=>{if(NV&&!window.DEMO)setTimeout(seedGo,500)});

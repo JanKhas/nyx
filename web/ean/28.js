@@ -758,7 +758,7 @@
 4056489131304|Scharreleieren|Lidl|132|12.3|0.2|9.1|0|0.2|3|0.39||
 4056489148968|Creamy|Milbona (Lidl)|136|3.1|14|7.4||14|5|||
 4056489152552|Hummus Roated Garlic|Lidl|285.7|7.1|17.9|21.4||3.6|1.8|0.76||283.5
-4056489198376|Iceberg lettuce (|Lidl|14|1|1.6|0.5||1.6|0.1|0.13||
+4056489198376|Iceberg lettuce|Lidl|14|1|1.6|0.5||1.6|0.1|0.13||
 4056489204008|Potato croquettes|Lidl|201|3.5|22|10.5||2|3|1.4||
 4056489226024|Radler|Perlenbacher
 4056489230120|Filetto di Petto di Pollo allevato senza antibiotici||99|23|0|0.8||0|0.3|||
@@ -937,7 +937,7 @@
 4105960003880|Citrus-Marakuja|Deit|3|0|0.5|0|0|0.5|0|0.05||1000
 4170000166184|Beluga Linsen|Hecht Hriesbach
 42006312|Cola-mix|Flummi|37|0|9.1|0|0|9.1|0|0||
-42211624|extra professionalMars Extra Professional|extra professionalMars|147|0|61.4|0|0|0|0|0||
+42211624|Extra professionalMars Extra Professional|extra professionalMars|147|0|61.4|0|0|0|0|0||
 42256168|Stilles Mineralwasser|Acqua Morelli
 42258728|Nanami Sushi|Natsu|135|2.8|27.7|1.2||6.1|0.2|2.25|190|190
 42278184|Astra Rakete|Astra
@@ -1924,30 +1924,30 @@
 8480024649256|Yogur Griego Natural|Alteza|123|2.9|5.3|10||5.3|6.5|0.1|125|500
 8480201379624|Sabores|Danone
 8582820024616|Gourmet meat sauce|
-8586004535592|361098 čaj mozog|
-8586014071592|233095 čaj lymfa|
+8586004535592|Čaj mozog|
+8586014071592|Čaj lymfa|
 8586015363368|Jablká mix 75+ I. SK čerstvé|
-8588000054312|233100 čaj pečeň žlčník|
+8588000054312|Čaj pečeň žlčník|
 8588000560936|Chlieb vitaminerál|Kráľovská Pekáreň
 8588002356520|Outlaw Tea Liqueur|Tatratea
 8588005367080|Oregano oil|
 8590421043752|Natures bio|
 8592601110056|Park Lane Super Sour Blackcurrant Rings|
-8593837256488|401400 krídelká meď|
+8593837256488|Krídelká meď|
 8594001692712|Kaldini tuna paté|
 8594004855848|Otodine|
 8594005162792|Lázeňské oplatky s hruškami a hřebíčkem|CLIP Luhačovice
 8594006325288|Smetana čerstvá ke šlehání 33%|Boni
 8594009216552|Mexikanische Gewürze|Vegana
-8594010890024|Horcice|
+8594010890024|Hořčice|
 8594012090408|Mořská sůl hrubozrnná|Solsanka
-8594035220776|Gordon Bleu, Vařené Brambory|Apetit
+8594035220776|Gordon Bleu, vařené brambory|Apetit
 8594171920424|Pažítka čerstvá vanička|Metro Chef
 8594180462120|Černý rybíz|Kvasničkův ovocný sirup
 8594189083432|Perfetto per fare il babbel tea|
 8594403417128|Czech Imported Lager|Budweiser
 8595054901288|Boisson en poudre|
-8595231219496|Jupik pomeranč|
+8595231219496|Jupík pomeranč|
 8595566417192|Glycerol čípky projimadlo|Dr. Max
 8595671300648|Jen jogurt borůvkový|Mlékárna Kunín
 8627540809768|Teilentrahmte Milch|Qualité & Prix|46|3.2|4.9|1.5||4.9|0.9|||500
@@ -2018,7 +2018,7 @@
 8721274837032|Cookie Dough Ice Cream Sticks|Ben & Jerry's|281.5|4.2|27.7|16.9|1.1|26.2|8.6|0.2|65|
 8721800406312|Leerdammer L'original|Leerdammer|352|26|0.5|27.5|0|0.5|18.5|1.5||125
 8723400780328|Bonbons tendres Air eucalyptus menthol les 4 rouleaux de|Mentos|387|0|92|1.9||69|1.9|0.1||37.5
-8801073142312|15001217 Carbonara Buldak Spicy Ramen|Buldak|371.4|6.9|63.8|16.2|1.5|7.7|6.9|2.56|130|650
+8801073142312|Carbonara Buldak Spicy Ramen|Buldak|371.4|6.9|63.8|16.2|1.5|7.7|6.9|2.56|130|650
 8801094001704|Sprite čaj|Sprite|0|0|0|0||||0.02|500|
 8802340112168|Chum Churum - Peach|Soonhari
 8809137700904|Koreanischen gemischter Reis|

@@ -670,7 +670,7 @@
 4047247731119|Olivenöl|
 4047247775663|Barissimo Classic|Markus Kaffee
 4047247831727|Haselnusskerne gehackt & geröstet|Back Family
-4047247847087|Mini raw cake 192g 3.98€. 1kg. 20.73€|Gourmet Finest Cuisine
+4047247847087|Mini raw cake|Gourmet Finest Cuisine
 4047247926447|Energy Drink Lotus mit Karamellgeschmack|Flying Power X-TREME|44|0|10|0|0|10|0|0.21||250
 4047329257391|Frühstücksschinken|Radeberger|227|22|0.9|15||0.5|8.5|4.3||140
 4047777037743|PetBalance Skin&Coat|
@@ -796,7 +796,7 @@
 4061458042031|Chili-Cheese-Nuggets diverse|Frostkrone|255|8.4|25|13||2.4|5.8|1.8||250
 4061458043311|Camembert|Roi de Triffle|252|18|0.5|20||0.5|14|1.3||240
 4061458089135|Müsliriegel Schoko Banane|Brüggen|435|7.3|63|16|5.1|25|7.9|0.22|25|200
-4061458109871|Butter-Spekulatius 250g 2.29€ 1kg 9.16€|Wintertraum|497|6|67.3|22.2|2|29.1|14.4|0.04|11|250
+4061458109871|Butter-Spekulatius|Wintertraum|497|6|67.3|22.2|2|29.1|14.4|0.04|11|250
 4061458166447|Fitness-Bowl - Edamame & Bulgur mit Broccoli in Mintdressing|Jütro|94|4.2|7.5|4.3||2.8|0.5|0.67|400|400
 4061458215855|Bio-Fruchtjoghurt Pfirsich|Aldi Bio|94|3.7|12.9|2.8||12.2|1.8|0.1||150
 4061458243759|Birne rot, Sorte: Forelle|Natur Lieblinge
@@ -1445,7 +1445,7 @@
 5900259133359|Paprika|Lay's|508|6.1|53|29|4.9|2.5|2.2|1.08|40|
 5900300543663|Gravy|Knorr
 5900344992175|Śledzik na raz z suszonymi pomidorami i ziołami włoskimi|Lisner|297|6.6|4.5|28||3.5|3|3.2|100|100
-5900396012975|233402 čaj divoka višňa|
+5900396012975|Čaj divoka višňa|
 5900396013231|Grandma's Tea|Mokate.sa
 5900397757615|A La Drożdżówka Z Serem I Kruszonka|Łowicz|108|1.8|22|1.1||22|0.3|0||
 5900437000367|Pizzinis|Dr. Oetker
@@ -1940,12 +1940,12 @@
 85376175|Yoothie|Danone|190|7|26|6||24|3.8|0.25||
 85661103|Fraise|Light & Free|50|4.7|7.5|0.05||7.1|0.06|0.18||125
 8586002451887|Karfiol hlbokomrazený|Vinica
-8586004530863|233148 čaj zimný|
+8586004530863|Čaj zimný|
 8586025691567|Protein glow bar|Beast Pink
 8588009416111|Imunoglukan|
 8590132010159|Chili con Carne|Kotányi
 8592890006191|Gothajský salám|Řezníkův talíř
-8593807600303|Cavalier Javorový sirup s vlašským ořechem|Olma
+8593807600303|Cavalier javorový sirup s vlašským ořechem|Olma
 8594004693167|Geladrink|
 8594171929519|Pažítka čerstvá kartón|Metro Chef
 8594177690031|Bezinka se skořicí|Babiččin ovocný čaj

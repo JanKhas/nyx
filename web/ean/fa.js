@@ -1947,10 +1947,10 @@
 8480000865274|Seitan|Hacendado|124|24.1|2.9|1.8|0.1|0.4|0.5|0.58|250|250
 8578989962234|Caesar salade|Plus|139|5|4.5|11.1|||||275|275
 8584004025082|Hazelnut wafer crispy|Sedita
-8585002432506|Rajská Sladká|Maggi
-8586000923386|400833 karí korenie|
-8586009039354|098263 Onion and Cream Flavoured Crisps|Slovakia
-8586009418234|233008 čaj marakuja|
+8585002432506|Rajská sladká|Maggi
+8586000923386|Karí korenie|
+8586009039354|Onion and Cream Flavoured Crisps|Slovakia
+8586009418234|Čaj marakuja|
 8586011417850|Ryby|Dle Gusta
 8586018951418|Kešu jádra|Farmland
 8586025608954|Creatina monoidrato|

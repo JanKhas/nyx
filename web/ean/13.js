@@ -855,7 +855,7 @@
 4061461968915|Wildlachsfilets|Golden Seafood|104|19.2|0|2.4|||0.48|0.24|125|250
 4061462152467|Chicken Nuggets|Jack's Farm|192|14.6|11.3|9.5|1.5|1.6|3.2|1.2||1000
 4061462247699|Ingwer Pur Kräutertee|Westcliff|1|0|0.2|0|0|0.1|0|0||
-4061462402067|Flatbread Sandwich Vollkorn (|Goldähren|296|11.2|41.5|7.9|7.3|2.9|1.4|0.93|35|210
+4061462402067|Flatbread Sandwich Vollkorn|Goldähren|296|11.2|41.5|7.9|7.3|2.9|1.4|0.93|35|210
 4061462453267|Bio-Kimchi - Würzig|Complete Organics|48|1.3|8.9|0.1|2.9|0|0|2.07||230
 4061462501395|Szensavas almale|
 4061462631955|Medjoul Datteln|Bio Natura|279|2.6|67|0.5||62|0.1|0.01||300
@@ -1169,7 +1169,7 @@
 4311501389331|Zwieback|
 4311501493779|Schlagsahne|
 4311501766675|Chocolate Cream Cookies|Edeka Herzstücke|504|4.2|57.8|27.6|3.9|44|14|0.44|35|210
-4311501768211|Edeka hayunga Herzstücke Roggenmehl Typ 1150 1 kg 1.19€|Edeka Herzstücke|334|9|67.8|1.3|7.7|1.5|0.2|0||1000
+4311501768211|Edeka hayunga Herzstücke Roggenmehl Typ 1150|Edeka Herzstücke|334|9|67.8|1.3|7.7|1.5|0.2|0||1000
 4311504010003|Bayerischer Pfundskerl Roggenvollkornbrot|Edeka Heimatliebe|178|4.6|32|1.2|9.4|1.6|0.1|1|63|500
 4311536091155|Müllbeutel 60 Liter mit Zugband|Priva
 4311536138003|3 L Gefrierbeutel Ziptec|Priva
@@ -1190,7 +1190,7 @@
 4316268686099|Blattsalat Mix|Take Away|16|1.7|1.3|0.2||1.3||||
 4316268692243|Hühnerfrikassee|Genusswelt
 4316268693011|Mehrkornbrot|Korn Mühle
-4316268708883|Rote und Grüne Paprikaglocken 300g 3.49€ 1kg 11.63€|Genusswelt|194|3.8|3.6|18||1.7|9.3|2.1||300
+4316268708883|Rote und Grüne Paprikaglocken|Genusswelt|194|3.8|3.6|18||1.7|9.3|2.1||300
 4316268714259|Western Pfanne|Genusswelt|131|5.6|13.7|5.4||0.4|2.2|0.72|750|
 4316268720915|Chips|Clarkys|502|4.9|59.7|26.1|3.6|2|2.2|1.8||100
 4316268739603|High Protein Eis Peanut|Romanza|191|10.3|18.8|8.7|4|10.7|2.9|0.34||
@@ -1372,7 +1372,7 @@
 5060929632275|Black Edition Powder - Cinnamon Swirl|Huel
 5060947549715|Monster Energy Zero Sugar|Monster Energy|3|0|1|0||0|0|0.19|500|500
 5061013945363|Ultra Peachy Keen|Monster|3|0|0.7|0|0|0|0|0.16||500
-5061126119699|Jumbo-Erdnüsse XXL In der Schale geröstet 4.49€ 1-kg-Packung 1kg 4.49€|Aldi Trader Joe's
+5061126119699|Jumbo-Erdnüsse XXL In der Schale geröstet|Aldi Trader Joe's
 5063250532115|Two Bird Roast|Tesco Finest|181|21|3.8|8.9|0.7|3|2.7|0.52||
 5063250549267|Breaded Southern Fried Prawns|Tesco|256|13.1|23.7|11.6|2.3|1.2|0.8|1.1||
 5063250554643|Japanese Fried Chicken Flavour Hand Cooked Crisps|Tesco Finest|492|6.5|53.7|26.3|7.1|1.7|3.2|1.03|30|150
@@ -2008,11 +2008,11 @@
 8480000101907|Zumo tropical|Hacendado|22|0.4|4.9|0|0.2|4.8|0|0||
 8480000650771|Moras|Mercadona|352|4|84|0||71|0|0.13||200
 8583054821651|Belvita fruit rouges|
-8584002009619|383016 Zlatý klas|
+8584002009619|Zlatý klas|
 8584004042003|OGYOROS MoMENTS|
 8585002433299|Francouzská polévka|Maggi
 8586000984851|Zlatý Bažant 0,0° Skl|Zlatý Bažant
-8586004537107|233140 čaj pankreas|
+8586004537107|Čaj pankreas|
 8586005330707|Vodka|Göral
 8586011332115|Mineralwasser|Klastorna
 8586028764435|Gymbeam cleat whey hydrate|
@@ -2025,7 +2025,7 @@
 8594003211027|Choceňský smetanový jogurt broskvový|Choceňská mlékárna
 8594006828307|Zahradní mix|Poděbradka
 8594008332819|Essa canned chopped tomatoes|
-8594008554259|Rulandské Bílé|Habánské
+8594008554259|Rulandské bílé|Habánské
 8594009166611|JamFix 3:1|Labeta
 8594012280083|Rebel Original Premium|reBEL
 8594014861075|Flexit gold|

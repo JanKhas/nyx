@@ -362,7 +362,7 @@
 3850108037111|Smoothies|Freska|79|3.2|11.8|1.7||0.9|0|0.1||
 3850322014967|Crvena naranča|Cedevita
 3850354017783|Stay Strong Protein drink|Stay Strong|50|6|5.6|0.3|0.2|4.6|0.2||500|
-3856020248567|Podravka Borůvka|Podravka|202|0.5|50|0||50|0|0.03||220
+3856020248567|Podravka borůvka|Podravka|202|0.5|50|0||50|0|0.03||220
 3856020249847|O'Plant Oat|Podravka|45|1.3|7.7|0.8|0.7|5|0.2|0.1||1000
 3858890176759|Cipiripi|Cipiripi|542.4|5.6|57.9|31.6|2|56.3|13.5|0.25|20|400
 3858890477047|Boom Box Forest Berries & Almonds|Atlantic Grupa|365|13|58|6.6|11|1.8|2.7|0.35||300
@@ -472,7 +472,7 @@
 4007749010167|Alufolie|
 4007831321591|10 frische Eier aus Freilandhaltung|Hühnerhof Willburger
 4008077741815|Sirop Matcha Grüner Tee|Monin|295|0|73.8|0||73.6|0|||700
-4008100168695|Famila Nord Oro di Parma Tomatenmark scharf 200g 1.29€ 1kg 6.45€ Gtin|Oro di Parma|83|0.05|22|1.1||12|0.2|1.4||200
+4008100168695|Famila Nord Oro di Parma Tomatenmark scharf|Oro di Parma|83|0.05|22|1.1||12|0.2|1.4||200
 4008122021879|Frucht Porridge Hafer und Apfel Mango|Odenwald|89|1.7|17.2|0.9|0|11.6|0.2|0.01||190
 4008167010807|Decaffeinato espresso|Dallmayr
 4008167154679|Espresso d'Oro|Dallmayr
@@ -1894,7 +1894,7 @@
 8593085137911|Tsukemen nudle|Tydle nudle
 8593837273591|Masové kuličky v rajské|Hamé
 8594001660407|Classic s citronem|Zlatý šálek
-8594005810167|Sirup Bonny Malina|Viseta
+8594005810167|Sirup Bonny malina|Viseta
 8594006668279|Proszek do pieczenia|Amylon
 8594008045047|Toma Natura|
 8594008981239|Fruit tea zahradní směs|Siembra

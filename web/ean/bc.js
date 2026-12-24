@@ -722,7 +722,7 @@
 4048952359100|Frische Putenschnitzel|Purland|106|24|0|1.1|||0.32|0.1||
 4049346060220|Gemüse Gelb|Dog Reform
 4049733084860|Chicoree|
-4049768007100|the Candy Kaugummi White Mint|the Candy
+4049768007100|The Candy Kaugummi White Mint|the Candy
 4050034304700|Whipped cream cheese|Philadelphia|227.3|4.5|9.1|18.2|||||22|
 4050034861500|Smoked salmon cream cheese|Philadelphia|193.5|9.7|6.5|16.1||6.5|11.3||31|
 4051895031484|Energy Drink Geschmack Schokolade|Fresubin
@@ -1898,7 +1898,7 @@
 8435492607932|Eisbergsalat|Penny
 8436535700924|Birnen Devoe|Clever
 8437004841148|Olivenöl|
-8437010008764|Peperoni Mix 50g 0.99€ 1kg 18.00€ 2024: 50g 0.79€ 1kg 15.80€|ALDI Gemüse
+8437010008764|Peperoni Mix|ALDI Gemüse
 8437017820604|Bio Zitronen|Eubio Ecofruits SL
 8445290223036|Energy Tea Guarana Mango Lemon|Nestea
 8445290396860|White mocha|Starbucks|433|13.9|49.8|16.6|13.4|42.7|9.1|0.59||123
@@ -1915,14 +1915,14 @@
 8480024358332|Paprikapulver Scharf|Vivo
 8490602089916|Thin spaghetti whole grain|Barilla|317|14.1|68.8|2.7|12.3|1.8|0|0|56.7|
 8520722593212|Cereales|Nesquik|380|8.5|75.2|2.8|8.6|22.4|0.6|0.22||
-8586000059580|Zlata studna s prichutov lesna jahoda|
-8586000922556|401284 grilovacie korenie|
-8586014356156|401432 kor. kurkuma zázvor|
-8586014358204|401397 grilovacie korenie s ud. paprika|
+8586000059580|Zlata studna s prichutov lesná jahoda|
+8586000922556|Grilovacie korenie|
+8586014356156|Korenie kurkuma zázvor|
+8586014358204|Grilovacie korenie s ud. paprika|
 8586024470460|Kokosové chipsy natural|Bonitas
 8586024620988|Protein Break BAR milk chocolate|GymBeam
 8592784901564|Mozzarella|Boni
-8593868008124|Mandarinka a Zázvor 0,0%|Cool
+8593868008124|Mandarinka a zázvor 0,0%|Cool
 8594006844604|Mléko kravík banán|Tatra
 8594030010044|Svijanský máz|Svijany
 8594062020028|Chocomaze fruche 97231|
@@ -1930,7 +1930,7 @@
 8594181462716|Monarch Kerne|
 8594184272060|Miso rice bread|Koláček řemeslná pekárna
 8595139789756|Különleges marhavagdalt|
-8595139794620|Svíčková s Houskovými Knedlíky|Hamé
+8595139794620|Svíčková s Houskovými knedlíky|Hamé
 8595566405052|Pocket tissues|Dr. Max
 8595717709244|Meal shake vanilla|Vilgain
 8600037999036|Maximum Taste Zero Sugar|Pepsi|1|0|0|0|0|0|0|0.01||1500
@@ -1979,7 +1979,7 @@
 8712857979324|Sparkling Grape||49|0|12.2|0|0|11.9|0|||
 8712857984700|Kimchi|Noodlicious
 8713037217212|Ingwer|
-8713800119996|Famila Red Band Salzdiamanten Minis Premium Stehbeutel 200g 0.99€ 1kg 4.95€|Red Band|347|0|87|0|0|61|0|0.68||200
+8713800119996|Famila Red Band Salzdiamanten Minis Premium Stehbeutel|Red Band|347|0|87|0|0|61|0|0.68||200
 8713913090236|Butterfly Shrimps|Fischmans Choice|174|11|24|2.8|4.3|0|1.2|0.75||
 8714100397756|Potato Wedges Sauce|Kuner|395|0.7|8.5|41||5.5|3.1|1.8||250
 8714100775868|Thé Noir Caramel Vanille 12 Capsules|Lipton|4|0|0.5|0.5|0|0|0.5|0||33

@@ -660,7 +660,7 @@
 4047247144865|Shake|Vitalis|335|51|18|3.1|16|3.4|1.7|1.6||
 4047247221665|Wave Chips -BBQ-Geschmack|Sun Snacks|486|6|54|26||3.8|2.4|1.3||
 4047247250849|Kartoffeltopf||68|2.4|7|3||0.7|1.2|0.63||
-4047247300001|Würzsaft 100% Saft aus Konzentrat Limette 0.69€ 0,2 l Flasche 1. Liter 3.45€|ALDI Rio d'Oro|27.7|0.5|1.8|0.5||1.8|0.1|||200
+4047247300001|Würzsaft 100% Saft aus Konzentrat Limette|ALDI Rio d'Oro|27.7|0.5|1.8|0.5||1.8|0.1|||200
 4047247521697|Schinkenrostwurst|Gut drei Eichen
 4047247696289|Ziegenkäse||417|22|0|36||||||
 4047247969697|Jumbo Flips|Jumbo Flips|489|14|55|23||2|2.8|2||450
@@ -776,7 +776,7 @@
 4061458162593|Beste Freunde|Choco Bistro|413|8.9|70|9.1||15|5.5|1.18||150
 4061458165921|Gourmet Schokocreme Minzgeschmack||567|3.9|49|38||47|10|||
 4061458188449|Melkfett Soft|Ombia
-4061458215329|Aldi Nord Back Family Haselnusskerne gemahlen 200g 2.00 1kg 10.00€|Back Family|664|16|6|63||3.9|5.3|0.01||200
+4061458215329|Aldi Nord Back Family Haselnusskerne gemahlen 200g 2.00|Back Family|664|16|6|63||3.9|5.3|0.01||200
 4061458240673|Dattel Tomaten|Natur Lieblinge
 4061458241441|Einlegegurken|
 4061458241953|Pflaumenerlebnis|Natur Lieblinge
@@ -1981,9 +1981,9 @@
 8480000864673|Pan de molde natural trigo espelta 100% integral|Hacendado|240|12|38|4.1|7.4|3.7|0.8|1.1|40|400
 85652897|Miel|enerBiO|302|0.4|75|0.5||75|0.1|||350
 8585067201697|Ginger shot|
-8586000924833|401210 guľášove korenie|
-8586009417633|366007 Mistrál classic|
-8586014358945|401435 segedínsky guláš|
+8586000924833|Guľášove korenie|
+8586009417633|Mistrál classic|
+8586014358945|Segedínsky guláš|
 8590764011937|Hovädzí burger čierne korenie a soľ ochr. atmosféra|
 8592601121441|Fruit Flavoured Candies|
 8594000785057|Tvaroh měkký|

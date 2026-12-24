@@ -785,9 +785,9 @@
 4061289001528|Protein Bar - White Chocolate Peanut|Maxi Nutrition|408|33|32|20||4.2|10|0.7|45|45
 4061443550008|Blanc de Blancs|1112 Einhundertzwölf
 4061445250104|Crema Intense káva zrnková|Davidoff
-4061458015288|Lachsschinken geräuchert 150g 2.49€ 1kg 16.60€|Gut drei Eichen|134|27.9|1|2|0.1|0.8|0.8|3.75||150
+4061458015288|Lachsschinken geräuchert|Gut drei Eichen|134|27.9|1|2|0.1|0.8|0.8|3.75||150
 4061458016056|Rinder Saftschinken|Böklunder|102|21|1|1.5||1|0.7|2.5|20|100
-4061458016568|Aldi Schwein Tesoros DEL SUR Jamón Serrano XXL 3.59€ 240-g-Packung 1kg = 14.96€||230|30|0.5|12|0|0.5|4.5|5|29|209
+4061458016568|Aldi Schwein Tesoros DEL SUR Jamón Serrano XXL||230|30|0.5|12|0|0.5|4.5|5|29|209
 4061458017336|Kuchen|
 4061458017848|Sternanis|
 4061458018616|Rotwein Faustino Rioja|
@@ -817,7 +817,7 @@
 4061461310776|Backfeste Puddingcreme Vanillegeschmack|Back Family|96|2.9|17.7|1.4|0.2|13.3|0.9|0.22||50
 4061461379384|Pizza taler|
 4061461383992|Kartoffelkrüstchen|Goldähren|253|7.9|52|0.8|3.1|4.6||1.28|80|480
-4061461479480|Premium-Cookies White Chocolate 200g 1.49€ Packung 1 kg 7.45€|Biscotto|471|5.6|61|23|1.5|33|11|0.5|26|210
+4061461479480|Premium-Cookies White Chocolate|Biscotto|471|5.6|61|23|1.5|33|11|0.5|26|210
 4061461634360|Bunte Gemüsemischung|All Seasons|54|2.8|6.7|1.1||4|0.2|0.02|200|1000
 4061461661496|Schokopudding|Milsani (Hofer)|152|3.2|14|8.9||11|6|0.1|500|
 4061462073144|Fruchtdessert Apfel-Ananas-Birne|Gourmet Finest Cuisine|91|0.5|20|0.5|1.6|19|0.1|||
@@ -1268,7 +1268,7 @@
 5000396037944|Digestives The Original|McVitie's|483|6.9|62.9|21|2.9|16|10|1.3||250
 5010029000504|Whole wheat cereal with added vitamins and iron. 12 Biscuits|Weetabix Limited|354|12|69|2|9.7|4.1|0.51|0.25|39|225
 5010034006584|Riz au goût raffiné de poulet|Uncle Ben's|156|3.5|30|2.3||0.7|0.3|0.44||
-5010034515000|Pilau rice (|Uncle Ben's|167|3.6|29.7|3.6|0.8|0.5|0.5|0.46|125|250
+5010034515000|Pilau rice|Uncle Ben's|167|3.6|29.7|3.6|0.8|0.5|0.5|0.46|125|250
 5010204699448|Parmigiano Reggiano|Tesco|402|32.4|0|29.7|0|0|19.6|1.6||
 5010482565176|Sweet & sour chicken|MyProtein|102.7|16.1|6.2|1.5|0.48|5.7|0.37|0.31|375|
 5010482950200|Ostrich Steak My Protein|MyProtein|129.6|26.2|1.8|1.8|0.48|0.4|0.72|1.18|125|
@@ -1976,18 +1976,18 @@
 8445292529464|Cat Chów kurczak z cukinią 7+3 gratis|
 8480000141880|Galletas maría|Hacendado|426|7|78|9|2.5|22|1|0.7||800
 8480000171320|Tomate Frito|Mercadona|81|1.4|11.6|3|0|7.2|0.4|1|400|400
-8584008192056|Morca-Della Veggie Omáčka na špagety|Tatrakon
+8584008192056|Morca-Della Veggie omáčka na špagety|Tatrakon
 8585002510136|Mlieko|
-8586004535608|361095 čaj žalúdok črevá|
+8586004535608|Čaj žalúdok črevá|
 8586010291512|Gemerka|
 8593837223480|Koprová omáčka|Vitana
 8593893756472|Lentilky|Nestlé
-8594008919096|Bio Ovesné Vločky|Billa
-8594024793656|Klobasa|
+8594008919096|Bio ovesné vločky|Billa
+8594024793656|Klobása|
 8594032600632|Mošt kořeněné jablko|Moštovna Lažany
 8594046809656|Pangasius filety semi trimed glazúra 20% cca 170- /ks|Frigoexim
 8594073173560|BCAA Blackberry 11er Pack|Nutrend
-8594176050744|Jordis Hořká čokoláda 77%|Jordis
+8594176050744|Jordis hořká čokoláda 77%|Jordis
 8594188135224|Quinoa červená|Šufan
 8594202260024|12° California APA|Matuška
 8595560612920|Ořechová náplň|
@@ -2028,7 +2028,7 @@
 8710908942136|Soupe Japonaise Miso 69g 2 Portions|Knorr
 8710912142904|Semihard Gouda Cheese|Noynoy|364|23|0|30|0|0|21|1.8||
 8711000277560|Schwarzer Tee|Pickwick
-8711000557624|368364 Jacobs|Jacobs
+8711000557624|Jacobs|Jacobs
 8711000891704|Barista Crema|Jacobs
 8711200300600|Stroganoff saus|Knorr
 8711327594296|Klassiker Mix|Langnese

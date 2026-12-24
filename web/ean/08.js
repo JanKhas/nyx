@@ -919,7 +919,7 @@
 4068706546952|Kürbiskerne gesalzen|Aldi Bio|582|37|2|46|6|1.4|9.4|1.3||200
 4068706630408|Oliwki Czarne|All Seasons|125|0.5|0|13|3||2.2|1.48||
 4068706649608|Bio Fruchtriegel Mango|Aldi Bio|356.7|3|63.3|8.7|7|56.7|3|0.07|30|
-4068706897672|Antipasti Gegrillte Paprika hergestellt in Italien Füllmenge 314 ml 1.79€|Aldi Cucina Nobile
+4068706897672|Antipasti Gegrillte Paprika hergestellt in Italien Füllmenge|Aldi Cucina Nobile
 4069365086728|Suppennudeln Muscheln|Landfreude|367|14|69|3.2|3.2|3|1.1|0.05||
 4069365111048|Kassler Nacken|
 4069365186312|Wildpreiselbeeren Vanillegeschmack|Gourmet Finest Cuisine|174|0.1|41.8|0.2|1.6|41.3|0|0.01||200
@@ -1231,7 +1231,7 @@
 4316268505352|Wiener Würstchen|Hofmaier|281|13|1|25|0|1|10.3|2.3||400
 4316268583688|Kaffeekapseln - Vanille|Cafèt
 4316268632584|Zitronensaft|Frucht Stern|27|0.4|1.6|0.1||1.6|0.1|0.01||750
-4316268633352|Nussnougat Creme 400g 2.49€ 1kg 6.23€|Lieblings|559|7|49.5|35.9|4.1|47|5.8|0.1||400
+4316268633352|Nussnougat Creme|Lieblings|559|7|49.5|35.9|4.1|47|5.8|0.1||400
 4316268635400|Karamell Intense 3|Netto cafèt|239|14.6|15.8|12.2|4|0.6|5.7||40|
 4316268659208|Senf scharf mit Chili|Haidhofer|172|5.3|3|13|7|2.7|0.9|5.2||200
 4316268683272|Veganes Chili sin Carne|Netto MD|76|4.9|7.5|2|4.1|1|0.3|0.88||800
@@ -2044,7 +2044,7 @@
 8445292586504|Truffes au chocolat Lait noisettes|Dessert truffles|501|6.4|51.5|26.2|5.4|39|15.3|0.08|24|250
 8480000336392|Tiras fritas sabor barbacoa|Mercadona|535|6.3|53.3|32|4.3|0.8|2.8|1.3||150
 8585067203592|Extra scott|
-8586004531464|233111 čaj pečeň žlčník|
+8586004531464|Čaj pečeň žlčník|
 8586018316040|Chlieb Centrálny Krajiny|
 8588006124552|Pečený čaj citron-zázvor|Včelí produkty
 8588008280072|Brown&co.syrups|
@@ -2055,7 +2055,7 @@
 8594018433544|Cannabis tea with cbd|Euphoria
 8594031511304|Šmakoun uzený|Adler
 8594181462280|Kuerbiskerne XXL 12|Slco
-8594403707656|Budvar Vycepni 0,5|Budvar
+8594403707656|Budvar výčepní 0,5|Budvar
 8594404023304|Alkoholfrei|Peroni
 8595229924104|Emco|Emco
 8595602558728|Brit care junior Large chicken insekt|

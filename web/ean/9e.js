@@ -104,7 +104,7 @@
 0619915375518|Kartoffel- Lauchsuppe|Strecker
 0629172041118|Chicken Quesadillas|Quesada|209.1|14.6|20.9|7.3|1.8|1.8|4.1|1.05|110|1320
 0634158722974|Vegan-PRO Plant based protein blend Vanilla|Applied Nutrition|360.9|84.4|6.4|2.5|1.6|0.36|0.82|0||2100
-0662834502046|Brillen-Reinigungstücher-13,99€/10.1.18-aber 15,49€ am30.6.22|Amazon + Zeiss
+0662834502046|Brillen-Reinigungstücher-13,99€/10.1.18-aber|Amazon + Zeiss
 06671006|Chips Ahoy originaux|Chips Ahoy!|482.8|3.4|65.5|24.1|3.4|31|8.6|0.74|29|300
 0688267577246|Plant-based Breakfast Patties|Nature's Promise|232|19.6|8.9|14.3||1.8|1.8|0.43|56|
 0688267580574|Vegetable Chips|Nature's Promise|464.3|3.6|60.7|21.4||3.6|1.8|3.75||
@@ -739,7 +739,7 @@
 4047247274142|Apfelsaft|Rio d'Oro|43|0.5|10|0.5|0|9.7|0.1|0.01|330|330
 4047247450782|Iso Light - Grapefruit-Citrus|TopSport|19|0|4.4|0||4.3|0|0.02|500|500
 4047247477918|Maxi Lichter|Casa Deco
-4047247497374|Aldi Käse Irischer Cheddar-Stück 200g 2.49€ 1kg 12.45€|Meine Käsetheke|392|26|0|32|1.9|0|20|1.9||
+4047247497374|Aldi Käse Irischer Cheddar-Stück|Meine Käsetheke|392|26|0|32|1.9|0|20|1.9||
 4047247699358|Cevapcici|Metzgerei
 4047247831710|Erdnusskerne|Back Family
 4047777092254|MF Chrupki Knuspys kurczak|
@@ -1283,7 +1283,7 @@
 4820160580510|Plötze|Frostix|111.4|25.6|0.5|1|0|0|0.9|||150
 4820179257502|Instant-Nudelgericht Rindgeschmack|Reeva|67|1.2|9.2|2.8||0.9|1.3|1|60|60
 4823063702942|Jana Shewlakow|
-4823088408478|Zuckerwarenmischung und Backware "Nikolaus|
+4823088408478|Zuckerwarenmischung und Backware Nikolaus|
 4840008028318|Waffeln mit Schokogeschmack|Franzeluta|528|8|54|30|3.4|32|24|0.8|50|
 48505246|Iced Espresso Vanilla Latte|Starbucks|55.9|2.1|9.4|1.2|0|8.8|||340.2|
 4895261110430|Kiwi Passionsfrucht Guave|Elfliq
@@ -1628,7 +1628,7 @@
 65663646|Southern fried chicken wrap|Tesco|227|8.5|29.9|7.9|1.3|3.4|2.4|0.72||
 6920444296606|Shiitake getrocknet|
 6923818821022|Chakour Tea||0|0|0|0||0|0|0||200
-6925425474462|17002064 chupa chups pinkis mini|Chupa Chups
+6925425474462|Chupa chups pinkis mini|Chupa Chups
 6961789632414|Champions|
 7001973540510|Boost|Nestlé|90.9|7.3|11.3|2.2|1.1|3.6|0.36|0.2|275|
 7014017012638|Barcadi Rum|Barcadi
@@ -1950,10 +1950,10 @@
 8586000750494|Bifidové mlieko|
 8586001163422|Sarisan Vanilla|Sarisan
 8586001763998|Pilsner Urquell světlý ležák 12%|Plzeňský prazdroj
-8586004530078|361056 čaj repík|
-8586014358686|401162 paradajky s cesnakom a bazalkou|
+8586004530078|Čaj repík|
+8586014358686|Paradajky s cesnakom a bazalkou|
 8586022217630|Magnesium Chelate Bisglycinate|GymBeam
-8588000916382|142170 cukor trstinový porciovany|
+8588000916382|Cukor trstinový porciovany|
 8588001962654|Rostlinný sendvič Praženica|Grotto
 8588003558046|Aloe Vera Lime|Sappé
 8588006751390|L-Carnitine|GymBeam

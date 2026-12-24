@@ -1510,7 +1510,7 @@
 65251454|Petit|Nestlé|160|4.2|21.6|6.1|0.5|17.8|4|0.54||
 66591870|Sorbetto al mojito|Milbona
 6795212128126|Mints snack-size energy bar|Clif
-6901668936318|17001255 Oreo cocoa wafer rolls matcha|Mondelez|470|5|70|19|0|10|0|0.62||50
+6901668936318|Oreo cocoa wafer rolls matcha|Mondelez|470|5|70|19|0|10|0|0.62||50
 69024894|Snickers|Snickers|457.1|8.6|57.7|24|2.6|50.3|8.9|0|35|35
 6918678310014|Oyster sauce|
 6921294344318|MasterKong Oolongtee Pfirsich / Đào|
@@ -1850,23 +1850,23 @@
 8480000635518|Pizza Fresca Serrana|Hacendado|261|15.5|28.6|9.4|2.6|2.4|4.9|1.8|400|400
 8480000807038|Patatas bravas|Hacendado|179|2.2|16.8|11||2.8|1.3|0.45||490
 8585002445438|Nouilles à Poêler Saveur Canard - Sachet de|Maggi
-8586009413758|233309 čaj melón|
-8586009415806|361573 čaj pu erh|
-8586014355838|401189 polievkové bylinky|
-8586020410750|07994 nerob rybe zle|
+8586009413758|Čaj melón|
+8586009415806|Čaj pu erh|
+8586014355838|Polievkové bylinky|
+8586020410750|Nerob rybe zle|
 8588006969214|Malinový jogurt|Farma
 8590311206526|Wassereis|
 85925502|Tvaroháček vanilka 10%|Milko
 8593868005246|Granatų skonio alus|Staropramen
 8593868006014|Belgian White Belgian-Style Wheat Ale|Blue Moon
-8593894809726|Miňonky Smetanové|Opavia
+8593894809726|Miňonky smetanové|Opavia
 8594001693054|Čočka s uzeninou|Hamé
 8594029650558|Pomazánka salámová pikantní|Karlova Koruna
 8594060008318|Whey-Pro Fusion Protein|Amix
 8594160220030|Kukuřičné tyčky|Pan křupka
 8595008103294|Pektogel|Alibona
 8595012061054|Würzmischung für Schweinefleisch|
-8595072600958|478028 vanilínový cukor|
+8595072600958|Vanilínový cukor|
 8595241522814|Rosii decojite cutie|Gaston
 8595566402174|Panthenol 100|
 8595602520190|Brit Yorkshire|
@@ -1910,7 +1910,7 @@
 8712100831102|Feinschmecker Steinpilz Cremesuppe|Knorr|66|1.1|6.2|4||0.7|2.3|0.75||
 8712566246526|Cornichons Extra-Fins L'Original Bocal|Maille
 8712566472574|Ice tea Sparkling|Lipton|51|0|12|0||11|0|0.28|250|1000
-8713800119934|Fruchtgummi Schuhe Premium Stehbeutel 200g 0.99€ 1kg 4.95€|EDEKA Red Band|341|5|82|0.2|0|56|0.2|||200
+8713800119934|Fruchtgummi Schuhe Premium Stehbeutel|EDEKA Red Band|341|5|82|0.2|0|56|0.2|||200
 8714100270974|Pro activ|Flora|316|0.5|1.4|35||0.5|8|0.23||260
 8714100697726|Knorr professional|Knorr|13|0.5|0.6|0.6|0.5|0.5|0.1|0.68||
 8714100766590|Soupe Liquide Velouté de 9 Légumes Lot|Knorr|48|0.6|6.3|1.9|0.9|2.1|0.2|0.65|97|2000

@@ -840,7 +840,7 @@
 4061458007610|Pflasterstrips|Vitals
 4061458058810|Studentenfutter exotic|Farmer|446|4.7|53|22||43|8.4|0.03|30|200
 4061458128698|Thunfischfilets|Armada
-4061458133562|Puten-Geschnetzeltes Frisch aus dem Brustfilet zum Braten Aus der Kühlung 4.29€|Aldi Meine Metzgerei Pute|110|23|0|2||0||0.2||400
+4061458133562|Puten-Geschnetzeltes Frisch aus dem Brustfilet zum Braten Aus der Kühlung|Aldi Meine Metzgerei Pute|110|23|0|2||0||0.2||400
 4061458134842|Adventskalender|
 4061458205498|High Protein Kakao Drink||63|10|4.9|0.5||4.8|0.2|0.13||
 4061458240826|Paprika Rot|Natur Lieblinge
@@ -870,7 +870,7 @@
 4061462307386|Eiweißbrot|Goldähren|264|22|7.5|13|14|2.6|1.4|1.1||
 4061462342202|Bourbon Vanille Zucker|Bio Natura
 4061462487866|Sardellenfilets Knoblauch-Petersilie|Almare Seafood|456|16|1.3|43||||9||
-4061462491450|Cucina Nobile Essig hergestellt in Italien; vegan 1.69€ 0.5-Liter-Flasche Liter|Aldi Cucina Nobile|110|0.2|23|0.5|0.5|22|0.1|||500
+4061462491450|Cucina Nobile Essig hergestellt in Italien; vegan|Aldi Cucina Nobile|110|0.2|23|0.5|0.5|22|0.1|||500
 4061462538810|Lachsfilet mit Haut|Bio Natura|185|21|0|12|0.13|0|2.2|0.1||200
 4061462694202|Windbeutel Kirsch-Sahne||266|3.7|19|19||14|7.6|0.22||400
 4061462993978|Bio Vollkorn Emmer Spirale|Franz Tress|355|13.1|63.5|3.3|9.4|4.3|0.7|0||500
@@ -1988,13 +1988,13 @@
 8480000290618|Cola zero azúcar|Hacendado|0.5|0|0.1|0||0|0|0.02||500
 8480000612410|Maíz dulce|Hacendado|79|2.9|12|1.3|3.3|5.5|0.3|0.01||450
 85420090|Lindor Coconut|Lindt|639|5.6|41.7|50|0|38.9|36.1|0.17|36|
-8586009415738|233312 čaj jahoda malina|
-8586014357818|401349 zálievka sopska|
+8586009415738|Čaj jahoda malina|
+8586014357818|Zálievka šopská|
 8586021102906|Kuracia polievková zmes individuálne rýchlo zmazená|
 8586022213946|Crea7in - Sour Green Apple|GymBeam
-8588000032570|366019 Extra Špeciál originál|Popradská
+8588000032570|Extra špeciál originál|Popradská
 8588000133178|Miss|Miss
-8588000458554|094030 oblátky syrové|
+8588000458554|Oblátky syrové|
 8588010117434|Mrkva olúpaná celá|Metro Chef
 8591119000378|BoboVita baby food|Babovita
 8594001214266|Crunchy Granola Dr. Oetker Banana|
@@ -2004,8 +2004,8 @@
 8594060006970|Protein porridche|
 8594165211194|Cabernet Sauvignon|Bonvin
 8594403703610|Budweiser Bier|
-8595072600378|413041 pomôcka na konzervovanie|
-8595121820986|Smetanový Jogurt|Krajanka
+8595072600378|Pomôcka na konzervovanie|
+8595121820986|Smetanový jogurt|Krajanka
 8595221801274|Cz bread 70%|Cvrčovická pekárna
 8606015711034|Vanila Puding|Dr. Oetker|85|3|15|1.3||9.3|0.9|0.13||
 8610876012858|Die Gute Schokolade|Plant-for-the-Planet

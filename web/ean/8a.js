@@ -716,7 +716,7 @@
 4047777195658|Wildernes junior pure duck|
 4048517689482|Trinkgenuss Äpfel Naturtrüb|Granini|44|0.5|10|0.5||9.9|0.1|0.1||
 4048517715082|SuperShots Bauchgefuhl||48|0.4|11|0.4|1.4|9.6|0.09|0.01||
-4049727716234|Brambůrky Solené|Jarmark
+4049727716234|Brambůrky solené|Jarmark
 4051009024906|Oma's Krautsalat 4051009024906 Omas Krautsalat mit frischer Paprika|Kühlmann
 4052600012170|Koriander|Biolotta
 4052600014730|Rosmarin Kartoffeln|Hartkorn
@@ -823,7 +823,7 @@
 4061458023818|Hähnchen Brustfilet Teilstücke|Jack's Farm|92|18.8|0.8|1.4|0|0.1|0.5|0.84|500|500
 4061458039178|Mini knusper Schnitzel|Jack's Farm|218|14|17.5|10|1.1|1.5|2|1.3||400
 4061458043274|Der französische Camembert (Würzig)|Roi de trefle|256|19|0.5|20||0.5|14|1.4||250
-4061458045322|Tk- Pilze Pfifferlinge 300g 3.99€ 1kg 13.30€|All Seasons|27|2.5|1.1|0.6||0.5|0.2|||300
+4061458045322|Tk- Pilze Pfifferlinge|All Seasons|27|2.5|1.1|0.6||0.5|0.2|||300
 4061458045834|Enjoy glutenfreies Brot hell||216|5.8|40|2.5||4.1|0.2|1.3||400
 4061458046602|Grand Classique, französischer Schnittkäse|Roi de trefle|343|25|0.5|27|0|0.5|19|1.3|20|200
 4061458119306|Zwieback 150|Goldähren|390|11|74|4.8||14|2.1|0.65|9.4|450
@@ -1554,7 +1554,7 @@
 5997380351370|Tere-fere|Detki|464.6|8.2|65.3|17.8||20.3|8.4|0||200
 5997381363594|Dzsemfix 4:1|Dr. Oetker
 5997393100682|Jalapeno szeletelt paprika|Green house
-5997603563146|812274 eco 19 J C+C|
+5997603563146|Eco 19 J C+C|
 5997848513418|Hajdinapehely||339|8.2|65.5|1.8||0.2|0.3||250|
 5997956700298|Mandula natúr|Kalifa|564|21.2|6.8|49.4||3.9||||100
 5997956701066|Dried Apple Crisps|Kalifa|346|1.8|76.7|0.2||62.2|0.01|0.02||50
@@ -1803,7 +1803,7 @@
 8005110000010|Tomaten ganz geschält|Mutti
 8005110001802|Passata emiliana l'armoniosa|Mutti|44|1.8|8|0.5||7|0.1|0.23||400
 8005153005706|Carne al fuoco hamburger|Aia|185|18|3.6|11||0.7|4.2|1.2||
-8005360006282|K-Konfitüre Quitten - 3,26€/13.7.22|Fini|239|0.7|57|0||57|0|0||350
+8005360006282|K-Konfitüre Quitten -|Fini|239|0.7|57|0||57|0|0||350
 8005500120458|Zafferano|Aromatica
 8005840002698|Barattolino panna cotta|Sammontana|233|3.4|25|11|0|25|8.4|0||
 8005912011146|Castagne|Selezione Natura|200|3.2|41|1.5|5.6|9.2|0.2|0||100

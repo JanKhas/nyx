@@ -1815,7 +1815,7 @@
 8003100974624|Composta biologica frutti di bosco|Vale|156|0.6|36|0.3|2.2|36|0|0.1||
 8003170006560|Yogurt Erdbeere|Conad|101|3.4|13|3.7|1|12|2.6|0.1||125
 8003170035232|Freschi e Soffici Salame Milano|Conad|344|23|0|28||0|11|4.1||60
-8003170057760|Latte Parzialmente Scremato Biologico (|Conad|47|3.2|5.1|1.6|0|5.1|1.1|0.1||1000
+8003170057760|Latte Parzialmente Scremato Biologico|Conad|47|3.2|5.1|1.6|0|5.1|1.1|0.1||1000
 8003170061088|Waferini|Conad|529|6.5|57|30|2.5|40|21|0.18||100
 8003170087200|Pandoro incartato a mano|Conad|395|7.6|48|19|0.9|23|13|0.64||
 8003340047904|Uovo di finissimo cioccolato al latte|Lindt|539|7|57|31||55|19|0.26||
@@ -1967,7 +1967,7 @@
 8445291824928|Damak|Nestlé|543.3|10.3|53.3|32.3|1.3|36.7|14.7|0.26|30|
 8445291897120|Espresso barista neo|Nescafé|341|13.9|20.3|13.9|39.7|||0.1||69.6
 8445291917088|Asia Nudelsnack|
-8445292735520|367068 káva crema|
+8445292735520|Káva crema|
 8480000213280|Yogurt Bifidus 0% Muesli cereales|Hacendado|54|3.9|8.2|0.3||5.5|0.1|0.15||
 8480017318688|Crema de Pollo con verduras|Día|37|1|5.2|1.2|0.7|1.4|0.2|0.6|500|500
 8584002005024|Extra karamelový pudink|Dr. Oetker
@@ -2114,7 +2114,7 @@
 9001408090656|Jausen-Eier gefärbt|
 9001414014752|Vanilla bourbon sugar|Kotányi|398|0.1|99|0.1||97|||10|
 9001414015520|Salbei geschnitten|Kotányi|36.7|4|0.97|0.25|7|0.3||0.03||7
-9001414314784|483395 posilka kar. van|
+9001414314784|Posilka kar. van|
 9001455022624|Krenschinken|Berger|147|19|1.5|7||1.2|2.9|1.97|100|100
 9001563206176|Eier|
 9001580207392|Räucherlachs für Genießer|Elfin|182|20|0.2|11||0.1|2.7|3.35|35|150

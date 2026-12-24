@@ -556,7 +556,7 @@
 4013752079145|Mini Zwieback Happy Lemon|Brandt|488|7|69|20||36|15||95|
 4013900976425|Oberlausitzer Schoko-Becher|Bergland|539|7.8|44|34||39|21|0.05||125
 4014086011689|Glorietta Ace, Orange Karotte|Oettinger|12|0.5|2.2|0.5||2.2|0.1|0.01||
-4014400912425|Storck Outlet Retail Riesen 900g 5.49€ 1kg 6.10€|STORCK Outlet Retail|449|4.1|66.3|18.3||43.9|10.8|||900
+4014400912425|Storck Outlet Retail Riesen|STORCK Outlet Retail|449|4.1|66.3|18.3||43.9|10.8|||900
 4014500516905|Monte Hotwheels|Zott
 4014689000233|Hausgemachte Eiernudeln Makkaroni|Rhönland
 4014689000745|Hausgemachte Eiernudeln Sternchen|Rhönland
@@ -804,7 +804,7 @@
 4061458006057|Holunderwein|
 4061458007337|Thunfisch Filets|Almare Seafood|118|26|5|1.5||5|0.3|0.86||
 4061458028073|Doppelkeks|Choco Bistro|469|5.8|67|19||31|11|0.33|28|500
-4061458058537|Aldi SUN Snacks Tortilla Chips Salz 300g 1.59€ 1kg 5.30€|Roger & Roger|494|5|61.5|24|6|2|2|0.9||300
+4061458058537|Aldi SUN Snacks Tortilla Chips Salz|Roger & Roger|494|5|61.5|24|6|2|2|0.9||300
 4061458061865|Quark Vanille|Bio Aldi|107.3|7|12.1|3.4|0|11.7|2.3|0.09||150
 4061458105385|Bacon milder Frühstücksspeck||289|16|0|25|0|0|9.5|||
 4061458106153|Gelbwurst Klassik|Gut drei Eichen|251|12|1|22||0.5|8.8|2.2||350
@@ -1950,7 +1950,7 @@
 85649705|Coffee ice cream|Häagen-Dazs|234.4|3.9|19.5|16.4|0|18.8|10.2|0.13||
 8585002417961|Papillotes Spécial Poêle Poulet Herbes de Provence|Maggi
 8585002523945|Active proteine chocolate|Meggle
-8586000920873|401179 kor. perník|
+8586000920873|Korenie perník|
 8588004566057|Maxx|
 8588009184041|Foco lichee|
 8593837270569|Dýňové koření|Vitana

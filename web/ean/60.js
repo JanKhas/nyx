@@ -911,7 +911,7 @@
 4068262057312|Penne aux 2 saumons|Daylicious|157|6.3|16|7.3|0.9|1.1|2.8|0.55||
 4068706241376|Waffel Würfel|Biscotto|531|5.5|56.5|30.6||29.5||||250
 4068706309472|Quetschi|
-4068706414688|Brat Olivenöl Spray 200 ml 2.79€ 200 ml (13.95 € le L) 4068706414688|ALDI Bellasan|828|0|0|92|0|0|15|0||200
+4068706414688|Brat Olivenöl Spray|ALDI Bellasan|828|0|0|92|0|0|15|0||200
 4068706417504|Berglinsen||303|21|35.4|1.6|31.6|1.4|0.6|0.08||500
 4068706566752|Graines de tournesol||574|24|8|48|7|2.8|7.1|||650
 4068706773600|Mild mouthwash|Dentitex
@@ -1988,7 +1988,7 @@
 8592711006560|Zakysaná smetana|Globus
 8594001246816|Tvaroh polotučný|Kapucín
 8594040451424|Věnečky žloutkové|Sladká Tečka
-8594046806624|Lahôdková Zmes|aro
+8594046806624|Lahôdková zmes|aro
 8594159720800|Polévková směs|Arax
 8594172390752|Shirataky tagliatelle|
 8594194360160|IPA Kamenice|Pivovar Kamenice

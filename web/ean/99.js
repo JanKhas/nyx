@@ -1224,7 +1224,7 @@
 4335619328921|Wafer Eggs Raspberry & Yoghurt|Favorina
 4335619332249|Pizza-Mix Geraspt|Milbona|332|28|2|23.5|0|0.5|15.7|1.7|50|250
 4335619355545|Pizza Margherita|Chef Select|225|11|33|5|||||150|
-4335619378841|Trhane kuřecí maso|McEnnedy|121|15.5|4|4.5|1|2|1.3|1.6||
+4335619378841|Trhané kuřecí maso|McEnnedy|121|15.5|4|4.5|1|2|1.3|1.6||
 4335619403673|Salmon Fillets|Deluxe|213|20.2|3.2|13.2||3.2|13.2|0.46||
 4335619411609|Galettes bretonnes de blé noir|Lidl|190|7.7|34|1.9|3|1.7|0.3|1.2||
 4335619481497|Dv Aardbeien|Lidl|35|0.8|5.5|0.4|1.6|5.5|0.1|0||
@@ -1627,7 +1627,7 @@
 6902952886937|Moutai Prince Treasure Baijiu|Kweichow
 6934848090265|Pflaumen Chiew|
 6934848966553|Pilze getrocknet chinesisch|
-6955778000025|Honey Pomelo 1St. 2.39€|Aldi Obst
+6955778000025|Honey Pomelo 1St.|Aldi Obst
 6970266961305|Ffp2 Masken|
 6972702250905|Dreieckskuchen Strawberry|KK
 6978838100121|Hibiscus Tea Bags|Wotihq
@@ -2001,9 +2001,9 @@
 8585002438041|Fiskebuljong Klar 5l Maggi|Nestle norge
 8586000412057|Syr na panvicu a gril|Karička
 8586000988569|ZB baz. r. pl|
-8586009413017|233278 čaj tlak|
-8586011333785|Materina Dúška|Rajec
-8586011411865|397165 paprika|
+8586009413017|Čaj tlak|
+8586011333785|Materina dúška|Rajec
+8586011411865|Paprika|
 8586022210969|Rhodiola Rosea|GymBeam
 8594004582041|Grapefruit|Hanácká Kyselka
 8594009923993|Bohém SK|Krušovice

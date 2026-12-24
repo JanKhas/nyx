@@ -205,7 +205,7 @@
 29029815|Coconut Bits|Orocelli
 29030583|Corn flakes|Gletscherkrone|385|8.3|83.5|1.2||4.8|0.6|1.2|50|500
 29033911|Trink Schokolade|Combo|78|2.7|10|2.7|0|9.3|1.7|0.24|150|275
-29061303|Granatapfel Klein 1.St. 0.89€ Granatapfel Klasse 1; Spanien, Türkei 0.89€ 0.99€|Aldi Nord Obst|80.6|1.4|14.3|1.2|2.3|13.3|0.07|0.01||
+29061303|Granatapfel Klein 1.St.|Aldi Nord Obst|80.6|1.4|14.3|1.2|2.3|13.3|0.07|0.01||
 3011269190071|Peperoni grigliati|
 3011360021175|Couronnement Des Légumes Oignon Et Fines Herbes|Knorr|400|2.5|54|19||8.9|11|||
 3013160000695|Vinaigrette Dijon Miel|Tête noire|499|0.8|7.5|51|0|7.3|5.3|2.6||550
@@ -421,7 +421,7 @@
 4002624004279|Gewürze - Insula - Gulaschgewürz|Insula (Globus)|314|13.7|36|10.1||26.4||||100
 4002627400887|Ilis Brause|Ileburger|15|0.5|3.5|0.5||3.5|0.1|||1500
 4002627803831|Medium + Orange|Frankenbrunnen|1|0|0|0|0|0|0|0.02||
-4002674054071|Ostmann Paprika edelsüß Zum Nachfüllen der Streudose 50g 2.49€ im Beutel 1kg|EDEKA OSTMANN Fuchs-Gruppe|22.6|0.8|3.5|0.27|1.5|1.5||0.02||50
+4002674054071|Ostmann Paprika edelsüß Zum Nachfüllen der Streudose|EDEKA OSTMANN Fuchs-Gruppe|22.6|0.8|3.5|0.27|1.5|1.5||0.02||50
 4002674055863|Tomatengewürz|Ostmann
 4002757010871|Dose Sauerbraten in süß-saurer Sauce|Simon|72|9|5.5|1.5||2.4||1.18||400
 4002809019319|Engels Creme Marzipan|Ruf
@@ -537,7 +537,7 @@
 4013189482679|Bratwurst mit Püree und Gemüse|Dornseifer Frischeküche
 4013200255671|Kokos-Agave-Vanille-Aufstrich|Rinatura
 4013200256951|Tomatenmark|Rinatura|68|3.7|12|0.3||12|0|0.55||
-4013200888503|Ramen Bouillon 140g 3.29€ 1kg 23.50€|EDEKA Lien Ying
+4013200888503|Ramen Bouillon|EDEKA Lien Ying
 4013256642487|Wasser mit Kirsche||15|0|3.5|0||3.5|0|0||
 4013256642999|Mate Mango|Fresh'n FruiTea|19|0|4.5|0|0|4.3|0|0||1500
 4013265007543|Sauerkirschnektar|K-Classic
@@ -769,7 +769,7 @@
 4061458018487|Fresh & Free Xylit-Pro|Fresh & Free
 4061458023351|Buttermilch-Dessert zitrone|Desira|113|3.4|15|4||14|2.7|0.15|200|200
 4061458023863|Chicken Nuggets - Curry-Dip|Allfein Feinkost|190|10|20|7.6||1.5|0.6|1.1||300
-4061458024631|Aldi SUN Snacks Chips Salz 200g Beutel 1.09€ 1kg 5.45€|Sun Snacks|535|6.5|51|33|0|0.5|3|1.2||200
+4061458024631|Aldi SUN Snacks Chips Salz 200g Beutel|Sun Snacks|535|6.5|51|33|0|0.5|3|1.2||200
 4061458030007|Eiskalte Kiste|Mucci|111|0.5|21|2.6|0|18|1.9|0.02|51|561
 4061458047159|Ziegenkäse in Scheiben - Bockshornklee|Meine Käsetheke|367|22|0.1|31|0|0.1|19|1.6|25|125
 4061458048439|Kohl Rollladen|
@@ -779,7 +779,7 @@
 4061458102711|Bio-Penne aus grünen Erbsen|Andriani|343|21|56|2|8|3|0.4|0.01||250
 4061458119863|Choco-Lolly - Milchschokolade & weiße Schokolade|Wintertraum|544|6|58|32|0|57|19|0.25|15|150
 4061458125239|American Style Cookies White Chocolate Lemon|Choco Bistro|522|5.4|62|28||39|14|0.5||
-4061458197687|GUT BIO Gewürze Kurkuma-200g kontrolliert ökologische Erzeugung 3.99€ Packung|Aldi Gut Bio Gewürze|355|8.4|71|2.6|27.7|0.5|0.2|0.49||200
+4061458197687|GUT BIO Gewürze Kurkuma-200g kontrolliert ökologische Erzeugung|Aldi Gut Bio Gewürze|355|8.4|71|2.6|27.7|0.5|0.2|0.49||200
 4061458249911|Suppengemüse||40.2|0.63|7.6|0.5|2.7|6|0.01|0.28||
 4061458274999|Paprika-Sauce|Delikato|94|1.2|19|0.6||16|0.1|2.2||250
 4061458297783|Streichgenuss Kräuter-Knoblach|My Vay|229|4.1|3.5|22||0.6|12|1.3||
@@ -1931,8 +1931,8 @@
 8445292335287|Airfryer Cheese Crispy Chicken|Maggi|401|14|61.2|10.5||||||
 8480000877239|Salpicón|Hacendado|69|9.9|4.9|0.9||2.7|0.2|5.9||325
 8501110080439|Añejo 7 Años|Havana Club
-8586004536759|826005 silybum|
-8588000726967|000785 cukrarska poleva|
+8586004536759|Silybum|
+8588000726967|Cukrarska poleva|
 8588004656567|Chili Pasta|ADY
 8590421035191|Bio rýže pestrobarevná|Nature's Promise Bio
 8593837255863|Skořice mletá|Vitana
@@ -1943,10 +1943,10 @@
 8594045602999|Tavený sýr Ementál|Brick
 8594046796215|Tigger|Amid
 8594068263863|Ovocné želé mango|
-8594193711031|Kureci|Bujónka
+8594193711031|Kuřecí|Bujónka
 8594739023031|Framikoin|
 8595072608183|Gelfix extra 2:1|Dr. Oetker
-8595591003063|Žampiony Krájené|Dle Gusta
+8595591003063|Žampiony krájené|Dle Gusta
 8595643819703|Baked Beans with Chili|Kitchin
 8600947011255|Paprika Slatka|Aleva
 8606109068471|Hummus scharf|
@@ -1996,7 +1996,7 @@
 8712423019447|Danie makaron Voyage Fromage|Knorr
 8712436102327|Blue Curaçao|Toorank Distilleries
 8712566486199|Rundsbouillon vetarm|Knorr|262|14|23|12|0.8|5.9|8.5|43.7||
-8713800137655|Fruchtgummi Assortie Weingummis mit Fruchtgeschmack 350g Beutel 350g 1.99€ 1kg|Red Band|342|4.9|80|0.2||56|0.1|0.03||1000
+8713800137655|Fruchtgummi Assortie Weingummis mit Fruchtgeschmack 350g Beutel|Red Band|342|4.9|80|0.2||56|0.1|0.03||1000
 8714100889527|Salat kronung|Knorr|433|0|4.4|46||2.8|6.9|1.7||8
 8715035130807|Salzreduzierte Sojasauce|Kikkoman
 8716976016311|Lody czekoladowe|Marletto

@@ -623,7 +623,7 @@
 4017100408854|Pick-up|Bahlsen|510|6.6|63|25||36|14|0.48||
 4017350124054|Saalfelder Hell|
 4017773063190|Grappa Chianti|Villa Mazzolini
-4018077773334|098734 Crunchips X-cut, salted|Lorenz|518|5.4|50|32|4.3|0.5|2.3|1.5||75
+4018077773334|Crunchips X-cut, salted|Lorenz|518|5.4|50|32|4.3|0.5|2.3|1.5||75
 4018164000534|Gefrierbeutel|Heku
 4018332010006|Klosteig|Lindenhof
 4018462145302|Orecchiette Nudeln Pasta|Byodo|351|11|72|1.5||4.3||||500
@@ -1609,7 +1609,7 @@
 5997176737302|Blade iso rice||48.8|9.2|0.64|0.84|0.84||0.36|0.17|250|
 5997264104214|Mountain Dew|Mountain Dew|50.3|0|12.4|0||12.4|0|0.01|330|
 5997490116630|Durum levestészta||346|13|68|0.3|3.5|2.3||0.03||
-5997603563030|812200 eco 19 J|
+5997603563030|Eco 19 J|
 5997690711574|Apple crisps|Nobilis|360|2.6|79|0.6|14|77|0.1||40|
 5998003108630|Diákcsemege||456|19|0.5|42|4|0.5|17|||
 5998200570902|Cooking cream 21% fat|Alföldi Tej|216|2.9|3.8|21||3.1|15|0.16||
@@ -1996,7 +1996,7 @@
 8593807753238|Řecký jogurt meruňka|
 8593870000918|1795 Dark|
 8594001248278|Bobík s Bohušovic jahoda|Bohušovická mlékárna
-8594004172822|Jemča Jahoda se smetanova|Jemča
+8594004172822|Jemča jahoda se smetanová|Jemča
 8594004472854|Tavený sýr klasik|Boni
 8594004569110|Bzenecké okurky 6-9 cm|Rapa
 8594008800790|Hulled salted|Hos
@@ -2009,7 +2009,7 @@
 8594198371094|Rote Kidneybohnen|Swagat
 8594403110166|Czech Imported Lager|Budweiser Budvar
 8594404000022|Bière|
-8595054900502|042022 nápoj zajac pohanka|
+8595054900502|Nápoj zajac pohanka|
 8595241527062|Tyre pomid|
 8595241529110|Asia time noodles|
 8595564509974|Dobrá kaše ovesná lesní ovoce|Bona Vita

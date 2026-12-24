@@ -525,7 +525,7 @@
 4013182028010|Ravioli in Champignonsauce||82|2.1|8.5|4.2||0.9|2.2|1.2||
 4013182028522|Käse-Lauch-Suppe|Reichenhof|59|1.6|6.5|2.6||1.8|1|||380
 4013200254698|Bio Reiswaffeln|Bio Einsturz|380|8.4|79|2.7|1|0.6|0.6|0||100
-4013200256234|Velvare Feelgood Food Für Desserts Mandelöl 1l 27.96€ 250ml 5.49€|Rinatura
+4013200256234|Velvare Feelgood Food Für Desserts Mandelöl|Rinatura
 4013200257514|Wok wirfel|Rinatura
 4013200334314|Getrocknete Tomaten eingelegt1|Leverno|197|5|10|13||9.7|1.5|4.5||
 4013200334826|Bruschetta Olive|Leverno
@@ -1921,15 +1921,15 @@
 8480017104106|Digestive chocalat|Dia Retail España S.a.u|498|6|63|24||26|13|1.1||
 8480017232106|Pinta En Copas Fresco Viura Sauvignon Blanc|
 8584004042218|Napolitane cr. arahide|Ela
-8586004533994|233298 čaj zázvor CBA|
-8586004534250|233147 čaj srdce|
+8586004533994|Čaj zázvor CBA|
+8586004534250|Čaj srdce|
 8588002679018|Paprika sladká mletá|Coop Jednota
 8590132015338|Kmín drcený|Kotányi
 8590421165034|Okurky sterilované|Euro Shopper
 8592373031658|Maliny čerstvé vanička|
 8593837256938|Vepřová pečeně|Vitana
 8594003841514|Sirup citron|Jupí
-8594044440554|Segedinsky Gulas|Viva
+8594044440554|Segedínský guláš|Viva
 8595033212138|Luigi|Kleiner prinz
 8595149412842|Sägeblatt 300|Pilana
 8595229924074|Super nut ni sugar added chocolat banane|

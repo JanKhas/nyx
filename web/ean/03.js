@@ -321,7 +321,7 @@
 3396411221507|6 mini moelleux au chocolat|Bonneterre|440|6.3|46|25||39|5|0.13|33.4|200
 3415581311235|Ice Cream Vanilla & Cream|Häagen-Dazs|249|4.3|19.8|17|0|19.7|10.2|0.17||
 3415581312003|Strawberries&Cream||244|3.9|22.2|15.5||21|9.5|0.15||
-3415581533187|13000788 Belgian Chocolate|Häagen-Dazs
+3415581533187|Belgian Chocolate|Häagen-Dazs
 3415581587715|Sorbet collection mini cups|Häagen-Dazs|112|0.5|26.8|0.2|0.8|25.5|0|0.04||380
 3415582300931|Duo helado de chocolate belga y vainilla crunch|Häagen-Dazs|310|4.5|24.5|21.2||24|11.8|0.15||
 3415587543555|Glace Caramel Beurre Salé CheeseCake|Häagen-Dazs|275|4.3|28.9|15.8|0.2|25.1|9.9|0.45|86|500
@@ -708,7 +708,7 @@
 4045851013379|Onigiri|Shisu|137|4.1|27|1.1||6.6|0.4|||
 4046700008195|Bio Speisequark Halbfettstufe|Schwarzwaldmilch|99|11.1|3.7|4.2||3.7|2.8|0.11||250
 4047008000515|Preparado para muffins|Dr. Oetker|374|5.5|47|18||26|5.5|0.83||
-4047247012867|Aldi Speisezeit Fleischklößchen In Tomatensauce 540g 2.49€ 1kg 4.61€|ALDI La finesse|141|6.6|8.7|8.5|1.7|4.8|3.1|1.59|540|540
+4047247012867|Aldi Speisezeit Fleischklößchen In Tomatensauce|ALDI La finesse|141|6.6|8.7|8.5|1.7|4.8|3.1|1.59|540|540
 4047247265539|Sweet-land||242|0.1|98|0.5||0.1|0.5|||
 4047247343619|Gouda Protein|Hofburger|286|31|0.1|18||0.1|13|1.6||200
 4047247459075|Less & Tasty - Salted Caramel Milk Chocolate|Mucci|269|4.7|21|15|0|7.9|9.8|||300
@@ -1970,7 +1970,7 @@
 80830979|Kinder Chocolate|Kinder|566.7|8.6|53.3|35.2|||22.4|0|21|
 80931331|Mentos Xtreme - Chewing-gum goût fraise|Mentos|193|0|70|1||0|0.9|0.12||56
 81393923|Djon djon|Maggi
-8319640723715|GUT&Günstig Feta 200g 2.19€ 1kg 10.95€|
+8319640723715|GUT&Günstig Feta|
 8339490095107|Nature amande|Alpro|53|3.9|2.2|2.8|1|2.1|0.4||150|
 8402001032707|Almendra tostada sal|Hacendado|626|22.4|4.3|55|12|4.3|5.3|1.08||200
 8402001047299|Golden Pecan|Hacendado|258|4|29|14||||0.25||
@@ -2021,10 +2021,10 @@
 8480017314819|Potito Tres Frutas|Día|53|0.5|12|0||||||
 8585002442499|Bouillon Kub Or 128g Bio - 16 Cubes|Maggi
 8585047300099|Wasabi Nuts|Sansibar
-8586000920323|402008 rasca celá|
+8586000920323|Rasca celá|
 8586000921603|Majorán drvený|Thymos
 8586019223811|Vodka|Nicolaus
-8588000054275|233090 čaj dna|
+8588000054275|Čaj dna|
 8590421047811|Majoránka|
 8590421069059|Ceai verde și ceai alb aromatizat, cu ghimbir și coajă de portocală|Perla
 8592061078019|Hühnerbrühe|
@@ -2044,7 +2044,7 @@
 8594046798851|Evolution Isolate|
 8594053850115|Pelmeni Brokkoli Spinat|Povar
 8594159535107|Monster beef|
-8594166000131|Bensdorp Kakao|Bensdorp
+8594166000131|Bensdorp kakao|Bensdorp
 8594193390083|Sirup meduňka lékařská|Bartonik
 8594193920259|Bcaa+ glutamine maxxwin|
 8594196635907|Konjac Side Dish in the Shape of Penne in Brine|Usui
